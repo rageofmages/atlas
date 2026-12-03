@@ -1,0 +1,14 @@
+name: Rebuild Atlas Pages
+
+on:
+  push:
+    branches: [master]
+    paths-ignore:
+    - README.md
+    - LICENSE.md
+
+jobs:
+  dispatch:
+    uses: rageofmages/website/.github/workflows/dispatch-pages.yml@master
+    secrets:
+      dispatch_token: ${{ secrets.PAGES_DISPATCH_TOKEN }}
