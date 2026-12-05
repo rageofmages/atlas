@@ -32,7 +32,7 @@ Each pass adds the same distance regardless of how much real time has passed
 since the previous call. The more ``OnIdle()`` calls the computer can process
 per second, the faster the map scrolls.
 
-Verified releases
+Affected versions
 -----------------
 
 - `Rage of Mages <atlas:/mystery/>`_, Russian release 1.03.
