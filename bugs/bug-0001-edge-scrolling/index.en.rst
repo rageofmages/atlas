@@ -35,7 +35,7 @@ per second, the faster the map scrolls.
 Affected versions
 -----------------
 
-- `Rage of Mages <atlas:/mystery/>`_, Russian release 1.03.
-- `Rage of Mages <atlas:/mystery/>`_, English release 1.10.
-- `Rage of Mages II: Necromancer <atlas:/necromancer/>`_, Russian release 1.07.
-- `Rage of Mages II: Necromancer <atlas:/necromancer/>`_, English release 1.10.
+- `Rage of Mages <atlas:/mystery/>`_, Russian release 1.03
+- `Rage of Mages <atlas:/mystery/>`_, English release 1.10
+- `Rage of Mages II: Necromancer <atlas:/necromancer/>`_, Russian release 1.07
+- `Rage of Mages II: Necromancer <atlas:/necromancer/>`_, English release 1.10

@@ -50,5 +50,5 @@ stage on that map.
 Affected versions
 -----------------
 
-- `Rage of Mages <atlas:/mystery/>`_, Russian release 1.03.
-- `Rage of Mages <atlas:/mystery/>`_, English release 1.0.
+- `Rage of Mages <atlas:/mystery/>`_, Russian release 1.03
+- `Rage of Mages <atlas:/mystery/>`_, English release 1.0
