@@ -1,4 +1,5 @@
 Bugs
 ====
 
-- ``ROM-0001`` — `Map-edge scrolling is too fast <atlas:/bugs/bug-0001-edge-scrolling/>`_
+- ``ROM-0001`` — `Map-edge scrolling is too fast <atlas:/bugs/rom-0001-edge-scrolling/>`_
+- ``ROM-0003`` — `Videos can freeze on multicore computers <atlas:/bugs/rom-0003-smackw-video-freeze/>`_
