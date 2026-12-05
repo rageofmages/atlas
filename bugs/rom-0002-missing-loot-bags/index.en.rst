@@ -1,5 +1,5 @@
-Loot bags do not drop for players who connect before the map loads
-==================================================================
+Players can die without dropping a loot bag
+===========================================
 
 ``ROM-0002``
 ------------
