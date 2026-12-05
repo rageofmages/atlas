@@ -8,15 +8,15 @@ About seven seconds into “Astral travel”, squares and streaks appear
 across the image. They are most visible in the lower half of the frame.
 The picture returns to normal after about 0.4 seconds.
 
-**Russian copy, clean frame 105**
-
-.. image:: ./teleport-frame-105-ru.png
-   :alt: A purple flash with no distortion across the frame.
-
 **English copy, glitched frame 105**
 
 .. image:: ./teleport-frame-105-en.png
    :alt: A purple flash with squares and streaks across the lower half.
+
+**Russian copy, clean frame 105**
+
+.. image:: ./teleport-frame-105-ru.png
+   :alt: A purple flash with no distortion across the frame.
 
 Why it happens
 --------------
