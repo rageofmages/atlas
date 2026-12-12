@@ -5,6 +5,8 @@ Campaign missions
    Reach Rakhl-Uimoir tower and speak to Skrakan.
 2. `The Road to Kaarg <atlas:/necromancer/missions/road-to-kaarg/>`_ —
    Find the road to the capital of Yases.
+3. `Lyrisha Village <atlas:/necromancer/missions/lyrisha-village/>`_ —
+   Help Igles rescue the headman's son and defend the village.
 
 See also
 --------

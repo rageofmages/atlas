@@ -55,3 +55,6 @@ Dialogue
 - **At the guard post.** Male heroes say they are on their way to enlist,
   and the mage adds that he will give up magic. Female heroes say they are
   visiting a fiancé in the guard. The guards let the hero pass
+
+In Kaarg, speak to Igles at the inn to open
+`Lyrisha Village <atlas:/necromancer/missions/lyrisha-village/>`_.
