@@ -9,7 +9,8 @@ Mission objectives
 ------------------
 
 - Cross the bridge and approach Skrakan outside his tower. The meeting
-  completes the mission and opens **The Road to Kaarg**
+  completes the mission and opens
+  `The Road to Kaarg <atlas:/necromancer/missions/road-to-kaarg/>`_
 - Keep the hero alive and avoid provoking Skrakan. Turning him hostile
   causes the mission to fail
 
