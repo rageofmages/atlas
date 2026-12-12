@@ -51,3 +51,6 @@ Dialogue
   and thanks the hero for getting him and his cargo through. The escort
   pays 500 gold. Sarindar also promises a brooch that the completion
   script leaves unawarded
+
+In Plagat, the inn conversation opens
+`The Cure <atlas:/mystery/missions/cure/>`_.

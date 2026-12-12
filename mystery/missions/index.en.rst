@@ -5,6 +5,8 @@ Campaign missions
    reach her village and find a way to Plagat.
 2. `The Way to the Capital <atlas:/mystery/missions/way-to-the-capital/>`_ —
    Escort Sarindar to Plagat.
+3. `The Cure <atlas:/mystery/missions/cure/>`_ — Deliver the plague cure to
+   the healer in Biliewell.
 
 See also
 --------
