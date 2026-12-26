@@ -25,129 +25,13 @@ Goblins are dim-witted and cowardly. They usually live near orc settlements.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. monster-characteristics:: ./characteristics.yaml
 
-   * - Level
-     - 1
-     - 2
-     - 3
-     - 4
-   * - Body
-     - 20
-     - 25
-     - 30
-     - 36
-   * - Agility
-     - 60
-     - 67
-     - 74
-     - 82
-   * - Mind
-     - 10
-     - 15
-     - 19
-     - 24
-   * - Spirit
-     - 10
-     - 15
-     - 19
-     - 24
-   * - Health
-     - 40
-     - 64
-     - 102
-     - 164
-   * - Mana
-     - —
-     - —
-     - —
-     - —
-   * - Damage
-     - 4–8
-     - 6–13
-     - 10–20
-     - 16–33
-   * - Attack
-     - 15
-     - 105
-     - 195
-     - 285
-   * - Absorption
-     - 0
-     - 1
-     - 3
-     - 5
-   * - Defense
-     - 30
-     - 100
-     - 170
-     - 240
-   * - Spells
-     - —
-     - —
-     - —
-     - Slow
-   * - Sight
-     - 6.0
-     - 7.0
-     - 7.0
-     - 8.0
-   * - Speed
-     - 24
-     - 25
-     - 26
-     - 27
-   * - Blade resistance
-     - 0
-     - 0
-     - 0
-     - 0
-   * - Axe resistance
-     - 0
-     - 0
-     - 0
-     - 0
-   * - Bludgeon resistance
-     - 0
-     - 0
-     - 0
-     - 0
-   * - Pike resistance
-     - 0
-     - 0
-     - 0
-     - 0
-   * - Shooting resistance
-     - 0
-     - 0
-     - 0
-     - 0
-   * - Fire resistance
-     - 0
-     - 30
-     - 65
-     - 83
-   * - Water resistance
-     - 0
-     - 0
-     - 50
-     - 75
-   * - Air resistance
-     - 0
-     - 0
-     - 0
-     - 0
-   * - Earth resistance
-     - 0
-     - 0
-     - 50
-     - 75
-   * - Astral resistance
-     - 0
-     - 0
-     - 50
-     - 75
+Hidden characteristics
+----------------------
+
+.. monster-characteristics:: ./characteristics.yaml
+   :type: hidden
 
 Behavior
 --------
@@ -167,30 +51,15 @@ Rewards
      - 3
      - 4
    * - Item in sack
-     - Bronze Pike
-     - Bronze Pike
-     - Iron Pike
-     - Steel Pike
-   * - Pike value
-     - 150
-     - 300
-     - 600
-     - 3,600
+     - `Bronze Pike (Common) <~:/items/common-bronze-pike/>`_
+     - `Bronze Pike (Uncommon) <~:/items/uncommon-bronze-pike/>`_
+     - `Iron Pike <~:/items/common-iron-pike/>`_
+     - `Steel Pike <~:/items/uncommon-steel-pike/>`_
    * - Gold in sack
      - 0
      - 0
      - 0
      - 0
-   * - Base kill XP
-     - 5
-     - 42
-     - 356
-     - 3,006
-   * - Gold per kill
-     - 10
-     - 84
-     - 712
-     - 6,012
 
 Campaign encounters
 -------------------
@@ -203,4 +72,4 @@ Campaign encounters
 See also
 --------
 
-- `Goblin <atlas:/necromancer/monsters/goblin-pikeman/>`_ in Necromancer
+- `Goblin in Necromancer <atlas:/necromancer/monsters/goblin-pikeman/>`_

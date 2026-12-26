@@ -3,7 +3,17 @@
 
 .. menu: true
 
-- `Миссии кампании <atlas:/mystery/missions/>`_
+- `Миссии <atlas:/mystery/missions/>`_
 - `Монстры <atlas:/mystery/monsters/>`_
+- `Люди <~:/humans/>`_
+- `Предметы <~:/items/>`_
+
+  - `Качество предметов <~:/qualities/>`_
+  - `Материалы предметов <~:/materials/>`_
+  - `Формы предметов <~:/shapes/>`_
+  - `Ячейки экипировки <~:/equipment-slots/>`_
+
+- `Магические предметы <~:/magic-items/>`_
+- `Заклинания <~:/spells/>`_
 - `Справочник по скриптам <scripting:/mystery/>`_
-- `Известные ошибки <atlas:/mystery/bugs/>`_
+- `Ошибки <atlas:/mystery/bugs/>`_

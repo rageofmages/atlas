@@ -1,7 +1,8 @@
 Great Mage Skrakan
 ==================
 
-Skrakan's messenger is looking for an envoy at the inn in Plagat.
+`Skrakan's messenger <~:/humans/skrakan-messenger/>`_
+is looking for an envoy at the inn in Plagat.
 Speak to her for directions to Rakhl-Uimoir tower and to open the first
 mission. Skrakan will explain the assignment when you reach him.
 

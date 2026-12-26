@@ -1,0 +1,36 @@
+class: warrior
+sex: male
+body: 35
+agility: 29
+mind: 24
+spirit: 17
+health: 120
+damage:
+  min: 10
+  max: 16
+  type: bludgeon
+attack: 82
+absorption: 1
+defense: 37
+skill:
+  blade: 6
+  axe: 7
+  bludgeon: 24
+  pike: 3
+  shooting: 1
+resistance:
+  fire: 8
+  water: 8
+  air: 8
+  earth: 8
+  astral: 8
+vision: 6.1
+speed: 17
+
+id: 58
+typeId: 10
+serverId: 114
+rotationSpeed: 17
+attackChargeTime: 7
+attackRelaxTime: 4
+dyingTime: 8

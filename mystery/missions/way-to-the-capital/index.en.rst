@@ -2,15 +2,16 @@ The Way to the Capital
 ======================
 
 After taking the job in `The First Contact <atlas:/mystery/missions/first-contact/>`_,
-the hero escorts Sarindar's caravan to Plagat. The merchant calls the
-well-traveled road the most dangerous and suggests a detour to outwit
-the bandits.
+the hero escorts `Sarindar <~:/humans/sarindar/>`_ and his caravan to
+Plagat. The merchant calls the well-traveled road the most dangerous
+and suggests a detour to outwit the bandits.
 
 Mission objectives
 ------------------
 
-- Move the caravan toward Plagat. Sarindar and his three guards
-  come under your control at the start
+- Move the caravan toward Plagat. Sarindar and his
+  `three guards <~:/humans/caravan-guard/>`_ come under your control at
+  the start
 - Keep Sarindar alive. The mission ends when he reaches the exit in the
   southeast. His death ends the mission in defeat
 
@@ -30,7 +31,10 @@ which groups to fight and which to go around.
   starting point. This is the first bow placed in a ground sack in the
   campaign. Warriors who choose Shooting start the campaign with a bow
 - **C — Bandit settlement (68, 63).** The buildings stand
-  east of the main road, just south of the central ponds
+  east of the main road, just south of the central ponds.
+  `Bandit archers <~:/humans/bandit-archer/>`_ are stationed nearby and
+  farther south. Their `leader <~:/humans/bandit-axeman/>`_ starts
+  southwest of the settlement
 - **D — Road by the goblin village (79, 95).** The goblins' huts lie
   southwest of this bend
 - **E — Exit to Plagat (111, 132).** Bring Sarindar within three tiles of

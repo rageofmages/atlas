@@ -1,0 +1,36 @@
+class: warrior
+sex: female
+body: 30
+agility: 35
+mind: 20
+spirit: 20
+health: 89
+damage:
+  min: 7
+  max: 10
+  type: shooting
+attack: 71
+absorption: 5
+defense: 39
+skill:
+  blade: 0
+  axe: 0
+  bludgeon: 0
+  pike: 0
+  shooting: 20
+resistance:
+  fire: 10
+  water: 10
+  air: 10
+  earth: 10
+  astral: 10
+vision: 6.1
+speed: 19
+
+id: 223
+typeId: 15
+serverId: 2114
+rotationSpeed: 19
+attackChargeTime: 8
+attackRelaxTime: 16
+dyingTime: 8

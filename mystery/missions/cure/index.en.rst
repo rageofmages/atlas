@@ -8,13 +8,14 @@ for the plague in Biliewell, and the companion offers to help deliver it.
 Mission objectives
 ------------------
 
-- Carry the plague cure to Biliewell. The hero starts with **Cure for
-  Plague** in their inventory
-- Find the healer by the village well. Approach him to hand over the
-  cure and complete the mission
+- Carry the plague cure to Biliewell. The hero starts with
+  `Cure for Plague <~:/items/quest-item-30/>`_ in their inventory
+- Find the `healer <~:/humans/healer/>`_ by the village well. Approach him
+  to hand over the cure and complete the mission
 
 The mission pays 1,000 gold on the return to town. The healer's tip about
-the Rotten Forest leads to **The Treasure**.
+the Rotten Forest sets up the search for `treasure <~:/items/quest-item-31/>`_
+in the next mission.
 
 Map
 ---
@@ -34,9 +35,12 @@ east bank to Biliewell.
   eastern bank
 - **D — Ruined crossing.** The sign points toward Biliewell. The hero
   comments on the destroyed bridge and wonders how to get around it
-- **E — Village guard.** The guard warns that plague has struck the
-  village and directs the party to the well when they mention the cure
-- **F — Healer.** He waits by the well among the houses in the northeast
+- **E — Village guard.** The `archer <~:/humans/village-archer/>`_ warns
+  that plague has struck the village and directs the party to the well
+  when they mention the cure
+- **F — Healer.** He waits by the well among the houses in the northeast,
+  with `village women <~:/humans/peasant-woman/>`_ and
+  `men <~:/humans/peasant-man/>`_ nearby
 
 Dialogue
 --------

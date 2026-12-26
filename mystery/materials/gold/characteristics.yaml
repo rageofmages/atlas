@@ -1,0 +1,8 @@
+id: 4
+baseValueMultiplier: 6
+weightMultiplier: 0.8
+damageMultiplier: 0.624195
+attackBonusMultiplier: 1
+defenseMultiplier: 0.624195
+absorptionMultiplier: 1
+baseMagicPower: 100

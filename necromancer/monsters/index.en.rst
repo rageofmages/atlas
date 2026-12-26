@@ -1,4 +1,4 @@
 Monsters
 ========
 
-- `Goblin <atlas:/necromancer/monsters/goblin-pikeman/>`_ — levels 1–5
+- `Goblin <atlas:/necromancer/monsters/goblin-pikeman/>`_

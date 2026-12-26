@@ -7,11 +7,12 @@ who can help you reach Plagat, the allod's capital.
 Mission objectives
 ------------------
 
-- Defeat the bandits and speak to the healer they held at their house
+- Defeat the `bandits <~:/humans/club-bandit/>`_ and speak to the
+  `healer <~:/humans/witch/>`_ they held at their house
 - Escort her through the swamps to her village. Keep her and the merchant
   Sarindar alive
-- After the escort, speak to Sarindar. He hires you to guard his caravan,
-  which completes the mission and opens
+- After the escort, speak to `Sarindar <~:/humans/sarindar/>`_. He hires
+  you to guard his caravan, which completes the mission and opens
   `The Way to the Capital <atlas:/mystery/missions/way-to-the-capital/>`_
 
 Map
@@ -25,8 +26,9 @@ Map
   The healer joins you here
 - **C — Village (56, 21).** The escort ends when the healer reaches this
   area. She gives you healing supplies and tells you where to find work
-- **D — Sarindar (66, 16).** Approach the merchant after the escort to
-  start the hiring conversation
+- **D — Sarindar (66, 16).** The merchant waits with his
+  `three guards <~:/humans/caravan-guard/>`_. Approach him after the
+  escort to start the hiring conversation
 
 Dialogue
 --------

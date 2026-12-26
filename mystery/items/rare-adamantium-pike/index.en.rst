@@ -1,0 +1,49 @@
+Adamantium Pike (Rare)
+======================
+
+.. image:: ./picture.png
+   :alt: Adamantium Pike (Rare) in an inventory cell.
+
+Characteristics
+---------------
+
+.. list-table::
+   :header-rows: 1
+
+   * - Characteristic
+     - Value
+   * - Identifier
+     - 24911
+   * - Quality
+     - `Rare <~:/qualities/rare/>`_
+   * - Material
+     - `Adamantium <~:/materials/adamantium/>`_
+   * - Shape
+     - `Pike <~:/shapes/pike/>`_
+   * - Equipment slot
+     - `Weapon <~:/equipment-slots/weapon/>`_
+   * - Required class
+     - Warrior
+   * - Handling
+     - One-handed
+   * - Base value
+     - 48000 gold
+   * - Weight
+     - 24
+   * - Attack type
+     - Pike
+   * - Physical damage
+     - 18–35
+   * - Attack bonus
+     - 3
+   * - Defense
+     - 5
+   * - Enchantment capacity
+     - 150
+   * - Range
+     - 1
+
+See also
+--------
+
+- `Adamantium Pike (Rare) in Necromancer <!:./>`_

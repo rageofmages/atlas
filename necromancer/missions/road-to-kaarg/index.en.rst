@@ -36,10 +36,14 @@ with the zombies lies to the northeast, off the road to Kaarg.
   on whether they have already heard about the village from the peasant at B
 - **D — Reluctant brigand.** Approach him by the western bridge to learn
   where the chief's treasure is hidden
-- **E — Outlaw camp.** Defeat the six brigands here to complete the
-  optional objective
-- **F — Guard post.** The captain stops the hero on the approach to the
-  northern bridge and points out the road beyond it
+- **E — Outlaw camp.** Defeat all six brigands to complete the optional
+  objective. The `Ataman <~:/humans/ataman/>`_ leads two
+  `brigands with axes <~:/humans/axe-brigand/>`_ and three
+  `brigands with bows <~:/humans/bow-brigand/>`_
+- **F — Guard post.** A `knight <~:/humans/knight/>`_ stops the hero
+  on the approach to the northern bridge. The
+  `captain <~:/humans/leader/>`_ grants passage, and the knight points
+  out the road beyond the bridge
 - **G — Road to Kaarg.** Continue past the far end of the bridge to
   finish the mission
 
@@ -54,7 +58,7 @@ Dialogue
   the gang to survive and offers to reveal the chief's treasure
 - **At the guard post.** Male heroes say they are on their way to enlist,
   and the mage adds that he will give up magic. Female heroes say they are
-  visiting a fiancé in the guard. The guards let the hero pass
+  visiting a fiancé in the guard. The captain lets the hero pass
 
 In Kaarg, speak to Igles at the inn to open
 `Lyrisha Village <atlas:/necromancer/missions/lyrisha-village/>`_.

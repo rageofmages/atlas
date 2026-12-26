@@ -1,0 +1,47 @@
+Meteoric Two Handed Sword (Very Rare)
+=====================================
+
+.. image:: ./picture.png
+   :alt: Meteoric Two Handed Sword (Very Rare) in an inventory cell.
+
+Characteristics
+---------------
+
+.. list-table::
+   :header-rows: 1
+
+   * - Characteristic
+     - Value
+   * - Identifier
+     - 29030
+   * - Quality
+     - `Very Rare <~:/qualities/very-rare/>`_
+   * - Material
+     - `Meteoric <~:/materials/meteoric/>`_
+   * - Shape
+     - `Two-Handed Sword <~:/shapes/two-handed-sword/>`_
+   * - Equipment slot
+     - `Weapon <~:/equipment-slots/weapon/>`_
+   * - Required class
+     - Warrior
+   * - Handling
+     - Two-handed
+   * - Base value
+     - 307200 gold
+   * - Weight
+     - 78
+   * - Attack type
+     - Blade
+   * - Physical damage
+     - 39–78
+   * - Attack bonus
+     - 13
+   * - Enchantment capacity
+     - 400
+   * - Range
+     - 1
+
+See also
+--------
+
+- `Meteoric Two Handed Sword (Very Rare) in Necromancer <!:./>`_

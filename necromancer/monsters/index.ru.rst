@@ -1,4 +1,4 @@
 Монстры
 =======
 
-- `Гоблин <atlas:/necromancer/monsters/goblin-pikeman/>`_ — уровни 1–5
+- `Гоблин <atlas:/necromancer/monsters/goblin-pikeman/>`_

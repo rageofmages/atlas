@@ -9,13 +9,14 @@ hero to come with him.
 Mission objectives
 ------------------
 
-- Bring Igles to Lyrisha's headman. He tells Igles that a royal draft
-  detachment led by a necromancer took his son
+- Bring Igles to `Lyrisha's headman <~:/humans/elder/>`_. He tells Igles
+  that a royal draft detachment led by a necromancer took his son
 - Bring Igles to the detachment commander to demand the son's release.
   Defeat the escort, then bring Igles up to the son so he follows.
   Escort him back to Lyrisha
-- Repel the punitive squad that advances from the southwest after the
-  reunion. Then bring Igles back to the headman to finish the mission
+- After the reunion, repel the punitive squad advancing from the southwest,
+  including its `crossbow knights <~:/humans/crossbow-knight/>`_. Then bring
+  Igles back to the headman to finish the mission
 - Keep the hero, Igles, the headman, and his son alive. Attacking villagers
   or provoking the detachment before the headman's request causes defeat
 
