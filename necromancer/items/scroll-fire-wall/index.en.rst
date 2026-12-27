@@ -19,6 +19,6 @@ Characteristics
    * - Weight
      - 1
    * - Spell
-     - Wall of Fire
+     - `Wall of Fire <~:/spells/wall-of-fire/>`_
    * - Spell power
      - 50
