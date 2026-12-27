@@ -9,6 +9,8 @@ Campaign missions
    Help Igles rescue the headman's son and defend the village.
 4. `The Astrologer <atlas:/necromancer/missions/astrologer/>`_ — Rescue Dina
    and recover the Astrologer's notes on the Fallen Stars.
+5. `The Ancient Forest <~:/missions/ancient-forest/>`_ — Find the druids
+   and help them repel the undead.
 
 See also
 --------

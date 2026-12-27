@@ -36,4 +36,5 @@ Characteristics
 See also
 --------
 
+- `Gold Amulet (+1 Spirit) <~:/magic-items/very-rare-gold-amulet-0501/>`_
 - `Gold Amulet (Very Rare) in Necromancer <!:./>`_

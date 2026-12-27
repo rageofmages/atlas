@@ -52,4 +52,5 @@ Dialogue
 - **With the notes.** Dina can read the Astrologer's symbols and identify
   the places where the Stars fell. She decides to join the party
 
-The campaign opens **The Ancient Forest** and **The Desert Star**.
+The campaign opens `The Ancient Forest <~:/missions/ancient-forest/>`_
+and **The Desert Star**.

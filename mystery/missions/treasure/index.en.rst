@@ -43,4 +43,4 @@ Dialogue
   the grave. The hero reminds them the villagers gave permission to take
   the treasure
 
-The next main mission is **The Sage Khima**.
+The next main mission is `The Sage Khima <~:/missions/sage-khima/>`_.

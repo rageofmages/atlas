@@ -9,6 +9,8 @@ Campaign missions
    the healer in Biliewell.
 4. `The Treasure <atlas:/mystery/missions/treasure/>`_ — Rescue a knight and
    recover the treasure of the Rotten Forest.
+5. `The Sage Khima <~:/missions/sage-khima/>`_ — Guide the villagers through
+   the mountains and hear the sage's request.
 
 See also
 --------
