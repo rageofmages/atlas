@@ -62,4 +62,5 @@ A Book of Fire Magic found in *Down with Orcs* teaches this spell.
 See also
 --------
 
+- `Scroll of Wall of Fire <~:/magic-items/scroll-fire-2903320a/>`_
 - `Wall of Fire in Necromancer <!:./>`_

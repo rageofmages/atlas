@@ -19,6 +19,6 @@ Characteristics
    * - Weight
      - 1
    * - Spell
-     - Protection from Fire
+     - `Protection from Fire <~:/spells/protection-from-fire/>`_
    * - Spell power
      - 100

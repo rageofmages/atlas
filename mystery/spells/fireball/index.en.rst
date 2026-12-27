@@ -59,4 +59,5 @@ See also
 --------
 
 - `Boulder Thrower <~:/shapes/boulder-thrower/>`_
+- `Scroll of Fire Ball <~:/magic-items/scroll-fire-2902320a/>`_
 - `Fireball in Necromancer <!:./>`_

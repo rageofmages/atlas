@@ -4,6 +4,7 @@
 - `Огненная стрела <~:/spells/fire-arrow/>`_
 - `Огненный шар <~:/spells/fireball/>`_
 - `Огненная стена <~:/spells/wall-of-fire/>`_
+- `Защита от магии огня <~:/spells/protection-from-fire/>`_
 
 См. также
 ---------
