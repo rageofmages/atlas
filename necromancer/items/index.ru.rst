@@ -568,8 +568,8 @@
 - `Две части короны (3664) <~:/items/quest-crown-12/>`_
 - `Две части короны (3665) <~:/items/quest-crown-13/>`_
 - `Загадочный Амулет <~:/items/quest-amulet/>`_
-- `Записки Звездочета <~:/items/quest-map/>`_
-- `Знамя <~:/items/quest-banner/>`_
+- `Записки Звездочёта <~:/items/star-maps/>`_
+- `Знамя <~:/items/banner-of-rights/>`_
 - `Ингредиент <~:/items/quest-ingredient/>`_
 - `Кольцо <~:/items/quest-ring/>`_
 - `Кристалл <~:/items/quest-stone/>`_

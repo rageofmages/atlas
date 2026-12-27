@@ -4,6 +4,8 @@ Cure for Plague
 .. image:: ./picture.png
    :alt: Cure for Plague in an inventory cell.
 
+The hero delivers this plague cure to Biliewell.
+
 Characteristics
 ---------------
 

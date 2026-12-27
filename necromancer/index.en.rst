@@ -3,7 +3,7 @@ Necromancer
 
 .. menu: true
 
-- `Campaign missions <atlas:/necromancer/missions/>`_
+- `Missions <atlas:/necromancer/missions/>`_
 - `Monsters <atlas:/necromancer/monsters/>`_
 - `Humans <~:/humans/>`_
 - `Items <~:/items/>`_

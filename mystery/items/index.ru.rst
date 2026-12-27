@@ -486,7 +486,7 @@
 
 - `Амулет <~:/items/quest-item-35/>`_
 - `Брошь Посланника <~:/items/quest-tensers-fistula/>`_
-- `Вакцина <~:/items/quest-item-30/>`_
+- `Вакцина <~:/items/plague-cure/>`_
 - `Доспех Лорда Сэйдэна <~:/items/quest-lords-plate/>`_
 - `Дубина Людоеда <~:/items/quest-item-43/>`_
 - `Живая вода <~:/items/quest-item-34/>`_
@@ -507,7 +507,7 @@
 - `Плащ Мага Тенсиса <~:/items/quest-tensers-cloak/>`_
 - `Поножи Лорда Сэйдэна <~:/items/quest-lords-boots/>`_
 - `Свиток Мага Тенсиса <~:/items/quest-tensers-scroll/>`_
-- `Сокровище! <~:/items/quest-item-31/>`_
+- `Сокровище! <~:/items/treasure/>`_
 - `Утерянный Меч <~:/items/quest-lords-sword/>`_
 - `Шлем Лорда Сэйдэна <~:/items/quest-lords-helm/>`_
 

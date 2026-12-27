@@ -1,8 +1,10 @@
-Treasure!
+Star maps
 =========
 
 .. image:: ./picture.png
-   :alt: Treasure! in an inventory cell.
+   :alt: Star maps in an inventory cell.
+
+The notes record where the Three Stars fell.
 
 Characteristics
 ---------------
@@ -13,8 +15,11 @@ Characteristics
    * - Characteristic
      - Value
    * - Identifier
-     - 3615
-   * - Base value
-     - 10000 gold
+     - 3669
    * - Weight
      - 1
+
+See also
+--------
+
+- `The Astrologer <~:/missions/astrologer/>`_

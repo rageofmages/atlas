@@ -28,3 +28,5 @@ Campaign encounter
 - In `Lyrisha Village <~:/missions/lyrisha-village/>`_, the northern
   village's elder warns Igles about a dragon, while Lyrisha's headman
   tells him that his son was conscripted
+- In `The Astrologer <~:/missions/astrologer/>`_, the mayor of Ushut tells
+  the party that a gang has already gone to see the Astrologer

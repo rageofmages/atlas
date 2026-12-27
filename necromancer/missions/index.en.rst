@@ -7,6 +7,8 @@ Campaign missions
    Find the road to the capital of Yases.
 3. `Lyrisha Village <atlas:/necromancer/missions/lyrisha-village/>`_ —
    Help Igles rescue the headman's son and defend the village.
+4. `The Astrologer <atlas:/necromancer/missions/astrologer/>`_ — Rescue Dina
+   and recover the Astrologer's notes on the Fallen Stars.
 
 See also
 --------

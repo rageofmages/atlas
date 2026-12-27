@@ -9,13 +9,13 @@ Mission objectives
 ------------------
 
 - Carry the plague cure to Biliewell. The hero starts with
-  `Cure for Plague <~:/items/quest-item-30/>`_ in their inventory
+  `Cure for Plague <~:/items/plague-cure/>`_ in their inventory
 - Find the `healer <~:/humans/healer/>`_ by the village well. Approach him
   to hand over the cure and complete the mission
 
 The mission pays 1,000 gold on the return to town. The healer's tip about
-the Rotten Forest sets up the search for `treasure <~:/items/quest-item-31/>`_
-in the next mission.
+the Rotten Forest sets up the search for `treasure <~:/items/treasure/>`_
+in `The Treasure <~:/missions/treasure/>`_.
 
 Map
 ---

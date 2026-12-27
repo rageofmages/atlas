@@ -3,7 +3,7 @@ Seal of Mystery
 
 .. menu: true
 
-- `Campaign missions <atlas:/mystery/missions/>`_
+- `Missions <atlas:/mystery/missions/>`_
 - `Monsters <atlas:/mystery/monsters/>`_
 - `Humans <~:/humans/>`_
 - `Items <~:/items/>`_

@@ -54,4 +54,4 @@ Dialogue
 - **After the defense.** The headman presents a **Part of Crown** to Igles
   as one of the Three Stars. Back at the inn in Kaarg, Igles
   identifies it as a piece of the Crown of Yases and offers the next
-  mission, **The Astrologer**
+  mission, `The Astrologer <~:/missions/astrologer/>`_

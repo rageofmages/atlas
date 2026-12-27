@@ -566,7 +566,7 @@ Quest items
 -----------
 
 - `Amulet <~:/items/quest-amulet/>`_
-- `Banner of Rights <~:/items/quest-banner/>`_
+- `Banner of Rights <~:/items/banner-of-rights/>`_
 - `Cactus juice <~:/items/quest-ingredient/>`_
 - `Empty flask <~:/items/quest-meta-1/>`_
 - `Enchanted flask <~:/items/quest-meta-3/>`_
@@ -582,7 +582,7 @@ Quest items
 - `Rune of Earth <~:/items/quest-runee/>`_
 - `Rune of Fire <~:/items/quest-runef/>`_
 - `Rune of Water <~:/items/quest-runew/>`_
-- `Star maps <~:/items/quest-map/>`_
+- `Star maps <~:/items/star-maps/>`_
 - `Treasure <~:/items/quest-treasure/>`_
 - `Valuable Documents <~:/items/quest-documents/>`_
 

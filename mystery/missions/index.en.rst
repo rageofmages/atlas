@@ -7,6 +7,8 @@ Campaign missions
    Escort Sarindar to Plagat.
 3. `The Cure <atlas:/mystery/missions/cure/>`_ — Deliver the plague cure to
    the healer in Biliewell.
+4. `The Treasure <atlas:/mystery/missions/treasure/>`_ — Rescue a knight and
+   recover the treasure of the Rotten Forest.
 
 See also
 --------

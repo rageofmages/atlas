@@ -485,7 +485,7 @@ Quest items
 -----------
 
 - `Amulet <~:/items/quest-item-35/>`_
-- `Cure for Plague <~:/items/quest-item-30/>`_
+- `Cure for Plague <~:/items/plague-cure/>`_
 - `Dragon's Tooth <~:/items/quest-item-37/>`_
 - `Lamp <~:/items/quest-item-36/>`_
 - `Lord's Full Plate <~:/items/quest-lords-plate/>`_
@@ -507,7 +507,7 @@ Quest items
 - `Tenses's Cloak <~:/items/quest-tensers-cloak/>`_
 - `Tenses's Fistula <~:/items/quest-tensers-fistula/>`_
 - `Tenses's Scroll <~:/items/quest-tensers-scroll/>`_
-- `Treasure! <~:/items/quest-item-31/>`_
+- `Treasure! <~:/items/treasure/>`_
 - `Valuable Documents <~:/items/quest-documents/>`_
 - `Water of Life <~:/items/quest-item-34/>`_
 
