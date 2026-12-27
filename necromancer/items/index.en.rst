@@ -573,7 +573,7 @@ Quest items
 - `Full flask <~:/items/quest-meta-2/>`_
 - `Gem <~:/items/quest-stone/>`_
 - `Ogre Head <~:/items/quest-head/>`_
-- `Part of Crown (3663) <~:/items/quest-crown-1/>`_
+- `Part of Crown <~:/items/crown-fragment/>`_
 - `Part of Crown (3664) <~:/items/quest-crown-12/>`_
 - `Part of Crown (3665) <~:/items/quest-crown-13/>`_
 - `Potion of Metamorph Dragons <~:/items/quest-meta-4/>`_

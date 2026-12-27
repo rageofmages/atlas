@@ -19,6 +19,6 @@ Characteristics
    * - Weight
      - 1
    * - Spell
-     - Fireball
+     - `Fireball <~:/spells/fireball/>`_
    * - Spell power
      - 100

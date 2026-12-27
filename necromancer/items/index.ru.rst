@@ -582,7 +582,7 @@
 - `Руна Огня <~:/items/quest-runef/>`_
 - `Сокровище !!! <~:/items/quest-treasure/>`_
 - `Трофей <~:/items/quest-head/>`_
-- `Часть короны <~:/items/quest-crown-1/>`_
+- `Часть короны <~:/items/crown-fragment/>`_
 - `Элексир Драконьего Превращения <~:/items/quest-meta-4/>`_
 - `Элексир Превращения <~:/items/quest-meta-3/>`_
 
