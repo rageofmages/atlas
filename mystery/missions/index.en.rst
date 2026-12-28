@@ -11,6 +11,8 @@ Campaign missions
    recover the treasure of the Rotten Forest.
 5. `The Sage Khima <~:/missions/sage-khima/>`_ — Guide the villagers through
    the mountains and hear the sage's request.
+6. `The Ogre Lair <~:/missions/ogre-lair/>`_ — Defeat the ogres and defend
+   the village.
 
 See also
 --------

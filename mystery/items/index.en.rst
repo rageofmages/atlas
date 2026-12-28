@@ -495,8 +495,8 @@ Quest items
 - `Lord's Plate Helm <~:/items/quest-lords-helm/>`_
 - `Lost Sword <~:/items/quest-lords-sword/>`_
 - `Magic Ball <~:/items/quest-magic-ball/>`_
-- `Magic Pipe <~:/items/quest-item-32/>`_
-- `Metamorph <~:/items/quest-item-33/>`_
+- `Magic Pipe <~:/items/magic-pipe/>`_
+- `Metamorph <~:/items/metamorph/>`_
 - `Ogre's Club <~:/items/quest-item-43/>`_
 - `Quest Item38 <~:/items/quest-item-38/>`_
 - `Quest Item39 <~:/items/quest-item-39/>`_

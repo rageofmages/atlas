@@ -17,7 +17,7 @@ Map
 ---
 
 .. image:: ./map.jpg
-   :alt: Terrain map with A at the northern start, B at the first sign, C at the wood goblin totem, D at the knight, and E at the grave.
+   :alt: Terrain map with A at the northern start, B at the first sign, C at the wood goblin totem, D at the knight, E at the grave, and F at the bandits.
 
 Follow the road south from the start to the first sign. The knight is in
 a clearing south of the lake, and the grave is on the northeast shore.
@@ -30,9 +30,9 @@ a clearing south of the lake, and the grave is on the northeast shore.
 - **D — Knight.** As you approach the clearing, you spot Brian fighting
   off orcs
 - **E — Grave.** The treasure sack lies beside the grave
-
-The bandits are after the treasure too. If their scout on the eastern road
-is killed, the rest of the band heads for the grave from the northeast.
+- **F — Bandits.** The bandits are after the treasure too. They wait in
+  the northeast and head for the grave if their scout on the eastern
+  road is killed
 
 Dialogue
 --------

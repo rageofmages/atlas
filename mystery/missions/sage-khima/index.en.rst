@@ -41,4 +41,4 @@ the hero a
 
 Khima sees the hero's brooch and realizes they are a Great Mage's envoy.
 He offers to draw a plan of Skrakan's tower. The search for the children
-continues in **The Ogre Lair**.
+continues in `The Ogre Lair <~:/missions/ogre-lair/>`_.

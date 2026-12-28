@@ -499,8 +499,8 @@
 - `Королевский Браслет <~:/items/quest-tensers-bracer/>`_
 - `Лампа <~:/items/quest-item-36/>`_
 - `Магический Шар <~:/items/quest-magic-ball/>`_
-- `Манок <~:/items/quest-item-32/>`_
-- `Метаморф <~:/items/quest-item-33/>`_
+- `Манок <~:/items/magic-pipe/>`_
+- `Метаморф <~:/items/metamorph/>`_
 - `Наручи Лорда Сэйдэна <~:/items/quest-lords-bracers/>`_
 - `Официальные Документы <~:/items/quest-documents/>`_
 - `Перчатки Лорда Сэйдэна <~:/items/quest-lords-gauntlets/>`_

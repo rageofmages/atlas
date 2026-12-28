@@ -53,4 +53,4 @@ Dialogue
   the places where the Stars fell. She decides to join the party
 
 The campaign opens `The Ancient Forest <~:/missions/ancient-forest/>`_
-and **The Desert Star**.
+and `The Desert Star <~:/missions/desert-star/>`_.

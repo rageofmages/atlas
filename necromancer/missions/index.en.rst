@@ -11,6 +11,8 @@ Campaign missions
    and recover the Astrologer's notes on the Fallen Stars.
 5. `The Ancient Forest <~:/missions/ancient-forest/>`_ — Find the druids
    and help them repel the undead.
+6. `The Desert Star <~:/missions/desert-star/>`_ — Follow the Star's trail
+   into the desert and save Ginsush from the orcs.
 
 See also
 --------
