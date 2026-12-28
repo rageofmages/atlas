@@ -1,11 +1,19 @@
 Заклинания
 ==========
 
+Огонь
+-----
+
 - `Огненная стрела <~:/spells/fire-arrow/>`_
 - `Огненный шар <~:/spells/fireball/>`_
 - `Огненный вал <~:/spells/wall-of-fire/>`_
 - `Жертва огню <~:/spells/fire-sacrifice/>`_
 - `Защита от магии огня <~:/spells/protection-from-fire/>`_
+
+Вода
+----
+
+- `Исцеление <~:/spells/heal/>`_
 
 См. также
 ---------

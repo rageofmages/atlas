@@ -20,3 +20,8 @@ Characteristics
      - 1
    * - Magic school
      - Water
+
+See also
+--------
+
+- `Scroll of Heal <~:/magic-items/scroll-water-2906320a/>`_

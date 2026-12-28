@@ -19,6 +19,6 @@ Characteristics
    * - Weight
      - 1
    * - Spell
-     - Heal
+     - `Heal <~:/spells/heal/>`_
    * - Spell power
      - 100
