@@ -1,0 +1,35 @@
+class: warrior
+sex: male
+body: 30
+agility: 25
+mind: 20
+spirit: 15
+health: 70
+damage:
+  min: 0
+  max: 0
+attack: 5
+absorption: 0
+defense: 8
+skill:
+  blade: 0
+  axe: 0
+  bludgeon: 0
+  pike: 0
+  shooting: 0
+resistance:
+  fire: 7
+  water: 7
+  air: 7
+  earth: 7
+  astral: 7
+vision: 5.7
+speed: 17
+
+id: 179
+typeId: 1
+serverId: 2001
+rotationSpeed: 17
+attackChargeTime: 8
+attackRelaxTime: 4
+dyingTime: 8

@@ -10,7 +10,8 @@ Mission objectives
 ------------------
 
 - Bring Igles to `Lyrisha's headman <~:/humans/elder/>`_. He tells Igles
-  that a royal draft detachment led by a necromancer took his son
+  that a royal draft detachment led by a necromancer took his
+  `son <~:/humans/recruit/>`_
 - Bring Igles to the detachment commander to demand the son's release.
   Defeat the escort, then bring Igles up to the son so he follows.
   Escort him back to Lyrisha

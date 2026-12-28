@@ -11,6 +11,7 @@
 - `Волшебница <~:/humans/sorceress/>`_
 - `Арбалетчица <~:/humans/crossbow-knight/>`_
 - `Староста <~:/humans/elder/>`_
+- `Рекрут <~:/humans/recruit/>`_
 
 См. также
 ---------

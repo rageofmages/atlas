@@ -11,6 +11,7 @@ Humans
 - `Sorceress <~:/humans/sorceress/>`_
 - `Knight (crossbow) <~:/humans/crossbow-knight/>`_
 - `Elder <~:/humans/elder/>`_
+- `Recruit <~:/humans/recruit/>`_
 
 See also
 --------

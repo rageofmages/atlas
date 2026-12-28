@@ -30,9 +30,9 @@ a clearing south of the lake, and the grave is on the northeast shore.
 - **D — Knight.** As you approach the clearing, you spot Brian fighting
   off orcs
 - **E — Grave.** The treasure sack lies beside the grave
-- **F — Bandits.** The bandits are after the treasure too. They wait in
-  the northeast and head for the grave if their scout on the eastern
-  road is killed
+- **F — Bandits.** The bandits are after the treasure too. They wait with
+  their `mage <~:/humans/bandit-mage/>`_ in the northeast and head for the
+  grave if their scout on the eastern road is killed
 
 Dialogue
 --------

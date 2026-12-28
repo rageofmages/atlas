@@ -11,6 +11,7 @@
 - `Лекарь <~:/humans/healer/>`_
 - `Крестьянка <~:/humans/peasant-woman/>`_
 - `Крестьянин <~:/humans/peasant-man/>`_
+- `Маг (разбойница) <~:/humans/bandit-mage/>`_
 
 См. также
 ---------

@@ -11,6 +11,7 @@ Humans
 - `Healer <~:/humans/healer/>`_
 - `Peasant (woman) <~:/humans/peasant-woman/>`_
 - `Peasant (man) <~:/humans/peasant-man/>`_
+- `Bandit Mage <~:/humans/bandit-mage/>`_
 
 See also
 --------

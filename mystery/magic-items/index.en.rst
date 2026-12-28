@@ -8,3 +8,4 @@ Magic items
 - `Scroll of Protection from Fire <~:/magic-items/scroll-fire-29053263/>`_
 - `Scroll of Heal <~:/magic-items/scroll-water-2906320a/>`_
 - `Gold Amulet (+1 Spirit) <~:/magic-items/very-rare-gold-amulet-0501/>`_
+- `Wood Shaman Staff with Fire Arrow <~:/magic-items/common-wood-shaman-staff-29013205/>`_

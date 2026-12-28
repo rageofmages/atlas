@@ -1,0 +1,36 @@
+class: mage
+sex: female
+body: 15
+agility: 50
+mind: 25
+spirit: 30
+health: 35
+mana: 116
+damage:
+  min: 4
+  max: 9
+  type: fire
+absorption: 0
+defense: 24
+skill:
+  fire: 20
+  water: 20
+  air: 0
+  earth: 0
+  astral: 0
+resistance:
+  fire: 15
+  water: 15
+  air: 15
+  earth: 15
+  astral: 15
+vision: 7.0
+speed: 22
+
+id: 117
+typeId: 24
+serverId: 1019
+rotationSpeed: 22
+attackChargeTime: 8
+attackRelaxTime: 4
+dyingTime: 12
