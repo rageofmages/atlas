@@ -1,0 +1,236 @@
+chapter: necromancer
+levels:
+- level: 1
+  class: fighter
+  body: 15
+  agility: 60
+  mind: 10
+  spirit: 10
+  health: 30
+  damage:
+    min: 3
+    max: 6
+  attack: 20
+  absorption: 0
+  defense: 25
+  resistance:
+    blade: 0
+    axe: 0
+    bludgeon: 0
+    pike: 0
+    shooting: 0
+    fire: 50
+    water: 50
+    air: 50
+    earth: 50
+    astral: 50
+  vision: 6.0
+  speed: 24
+
+  id: 69
+  typeId: 79
+  serverId: 604
+  rotationSpeed: 16
+  attackChargeTime: 21
+  attackRelaxTime: 7
+  dyingTime: 12
+  healthRegeneration: 0.000625
+  tokenSize: 1
+  withdraw: 60
+  wimpy: 8
+  seeInvisible: 1
+  reward: 72
+  skill:
+    fire: 0
+    water: 0
+    air: 0
+    earth: 0
+    astral: 0
+
+- level: 2
+  class: fighter
+  body: 20
+  agility: 67
+  mind: 15
+  spirit: 15
+  health: 48
+  damage:
+    min: 5
+    max: 10
+  attack: 110
+  absorption: 1
+  defense: 95
+  resistance:
+    blade: 0
+    axe: 0
+    bludgeon: 0
+    pike: 0
+    shooting: 0
+    fire: 50
+    water: 50
+    air: 50
+    earth: 50
+    astral: 50
+  vision: 7.0
+  speed: 25
+
+  id: 70
+  typeId: 79
+  serverId: 605
+  rotationSpeed: 17
+  attackChargeTime: 21
+  attackRelaxTime: 7
+  dyingTime: 12
+  healthRegeneration: 0.0006933594
+  tokenSize: 1
+  withdraw: 60
+  wimpy: 8
+  seeInvisible: 2
+  reward: 378
+  skill:
+    fire: 0
+    water: 0
+    air: 0
+    earth: 0
+    astral: 0
+
+- level: 3
+  class: fighter
+  body: 25
+  agility: 74
+  mind: 19
+  spirit: 19
+  health: 77
+  damage:
+    min: 8
+    max: 15
+  attack: 200
+  absorption: 3
+  defense: 165
+  resistance:
+    blade: 0
+    axe: 0
+    bludgeon: 0
+    pike: 0
+    shooting: 0
+    fire: 50
+    water: 50
+    air: 50
+    earth: 50
+    astral: 50
+  vision: 7.0
+  speed: 26
+
+  id: 71
+  typeId: 79
+  serverId: 606
+  rotationSpeed: 18
+  attackChargeTime: 21
+  attackRelaxTime: 7
+  dyingTime: 12
+  healthRegeneration: 0.0007609578
+  tokenSize: 1
+  withdraw: 60
+  wimpy: 8
+  seeInvisible: 3
+  reward: 1985
+  skill:
+    fire: 0
+    water: 0
+    air: 0
+    earth: 0
+    astral: 0
+
+- level: 4
+  class: fighter
+  body: 30
+  agility: 82
+  mind: 24
+  spirit: 24
+  health: 123
+  damage:
+    min: 12
+    max: 25
+  attack: 290
+  absorption: 5
+  defense: 235
+  resistance:
+    blade: 0
+    axe: 0
+    bludgeon: 0
+    pike: 0
+    shooting: 0
+    fire: 50
+    water: 50
+    air: 50
+    earth: 50
+    astral: 50
+  vision: 8.0
+  speed: 27
+
+  id: 72
+  typeId: 79
+  serverId: 607
+  rotationSpeed: 19
+  attackChargeTime: 21
+  attackRelaxTime: 7
+  dyingTime: 12
+  healthRegeneration: 0.0008676321
+  tokenSize: 1
+  withdraw: 60
+  wimpy: 8
+  seeInvisible: 4
+  reward: 10419
+  skill:
+    fire: 30
+    water: 30
+    air: 30
+    earth: 30
+    astral: 30
+
+- level: 5
+  class: fighter
+  body: 58
+  agility: 110
+  mind: 52
+  spirit: 52
+  health: 1843
+  damage:
+    min: 98
+    max: 197
+  attack: 390
+  absorption: 5
+  defense: 335
+  resistance:
+    blade: 0
+    axe: 0
+    bludgeon: 0
+    pike: 0
+    shooting: 0
+    fire: 50
+    water: 50
+    air: 50
+    earth: 50
+    astral: 50
+  vision: 8.0
+  speed: 27
+
+  id: 73
+  typeId: 79
+  serverId: 802
+  rotationSpeed: 27
+  attackChargeTime: 21
+  attackRelaxTime: 7
+  dyingTime: 12
+  healthRegeneration: 0.0008679802
+  tokenSize: 1
+  withdraw: 0
+  wimpy: 8
+  seeInvisible: 6
+  reward: 20837
+  skill:
+    fire: 100
+    water: 100
+    air: 100
+    earth: 100
+    astral: 100

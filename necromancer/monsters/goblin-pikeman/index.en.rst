@@ -1,5 +1,5 @@
-Goblin
-======
+Goblin Pikeman
+==============
 
 The goblin fights with a pike in melee. It moves quickly and has little
 health for its level. Its Attack rating rises sharply across levels 1–5.
@@ -14,13 +14,13 @@ Goblins are dim-witted and cowardly. They usually live near orc settlements.
    * |goblin-4| 4–5
 
 .. |goblin-1| image:: ./goblin-1.png
-   :alt: Goblin, level 1
+   :alt: Goblin Pikeman, level 1
 .. |goblin-2| image:: ./goblin-2.png
-   :alt: Goblin, level 2
+   :alt: Goblin Pikeman, level 2
 .. |goblin-3| image:: ./goblin-3.png
-   :alt: Goblin, level 3
+   :alt: Goblin Pikeman, level 3
 .. |goblin-4| image:: ./goblin-4.png
-   :alt: Goblin, levels 4–5
+   :alt: Goblin Pikeman, levels 4–5
 
 Characteristics
 ---------------

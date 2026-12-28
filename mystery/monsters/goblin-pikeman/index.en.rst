@@ -72,4 +72,4 @@ Campaign encounters
 See also
 --------
 
-- `Goblin in Necromancer <atlas:/necromancer/monsters/goblin-pikeman/>`_
+- `Goblin Pikeman in Necromancer <atlas:/necromancer/monsters/goblin-pikeman/>`_

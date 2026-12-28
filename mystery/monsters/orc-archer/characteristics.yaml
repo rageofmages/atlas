@@ -1,0 +1,185 @@
+chapter: mystery
+levels:
+- level: 1
+  class: fighter
+  body: 27
+  agility: 20
+  mind: 15
+  spirit: 10
+  health: 60
+  damage:
+    min: 6
+    max: 12
+  attack: 55
+  absorption: 2
+  defense: 45
+  resistance:
+    blade: 0
+    axe: 0
+    bludgeon: 0
+    pike: 0
+    shooting: 0
+    fire: 0
+    water: 0
+    air: 30
+    earth: 0
+    astral: 0
+  vision: 6.0
+  speed: 16
+
+  id: 76
+  typeId: 65
+  rotationSpeed: 16
+  attackChargeTime: 21
+  attackRelaxTime: 7
+  dyingTime: 14
+  healthRegeneration: 0.0003125
+  tokenSize: 1
+  withdraw: 60
+  wimpy: 0
+  seeInvisible: 1
+  reward: 70
+  skill:
+    fire: 0
+    water: 0
+    air: 0
+    earth: 0
+    astral: 0
+
+- level: 2
+  class: fighter
+  body: 32
+  agility: 25
+  mind: 20
+  spirit: 15
+  health: 96
+  damage:
+    min: 10
+    max: 19
+  attack: 145
+  absorption: 4
+  defense: 115
+  resistance:
+    blade: 0
+    axe: 0
+    bludgeon: 0
+    pike: 0
+    shooting: 0
+    fire: 0
+    water: 0
+    air: 65
+    earth: 0
+    astral: 0
+  vision: 7.0
+  speed: 17
+
+  id: 77
+  typeId: 65
+  rotationSpeed: 17
+  attackChargeTime: 21
+  attackRelaxTime: 7
+  dyingTime: 14
+  healthRegeneration: 0.0003466797
+  tokenSize: 1
+  withdraw: 60
+  wimpy: 0
+  seeInvisible: 2
+  reward: 591
+  skill:
+    fire: 0
+    water: 0
+    air: 0
+    earth: 0
+    astral: 0
+
+- level: 3
+  class: fighter
+  body: 38
+  agility: 30
+  mind: 25
+  spirit: 19
+  health: 154
+  damage:
+    min: 15
+    max: 31
+  attack: 235
+  absorption: 7
+  defense: 185
+  resistance:
+    blade: 0
+    axe: 0
+    bludgeon: 0
+    pike: 0
+    shooting: 0
+    fire: 0
+    water: 50
+    air: 83
+    earth: 50
+    astral: 50
+  vision: 7.0
+  speed: 18
+
+  id: 78
+  typeId: 65
+  rotationSpeed: 18
+  attackChargeTime: 21
+  attackRelaxTime: 7
+  dyingTime: 14
+  healthRegeneration: 0.0003855519
+  tokenSize: 1
+  withdraw: 60
+  wimpy: 0
+  seeInvisible: 3
+  reward: 4986
+  skill:
+    fire: 0
+    water: 0
+    air: 0
+    earth: 0
+    astral: 0
+
+- level: 4
+  class: fighter
+  body: 44
+  agility: 36
+  mind: 30
+  spirit: 24
+  health: 246
+  damage:
+    min: 25
+    max: 49
+  attack: 325
+  absorption: 12
+  defense: 255
+  resistance:
+    blade: 0
+    axe: 0
+    bludgeon: 0
+    pike: 0
+    shooting: 0
+    fire: 0
+    water: 75
+    air: 91
+    earth: 75
+    astral: 75
+  vision: 8.0
+  speed: 19
+
+  id: 79
+  typeId: 65
+  rotationSpeed: 19
+  attackChargeTime: 21
+  attackRelaxTime: 7
+  dyingTime: 14
+  healthRegeneration: 0.0004274644
+  tokenSize: 1
+  withdraw: 60
+  wimpy: 0
+  seeInvisible: 4
+  reward: 42085
+  skill:
+    fire: 30
+    water: 30
+    air: 30
+    earth: 30
+    astral: 30
