@@ -7,39 +7,22 @@ Adamantium Two Handed Sword (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24966
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Two-Handed Sword <~:/shapes/two-handed-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 80000 gold
-   * - Weight
-     - 40
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 28–55
-   * - Attack bonus
-     - 12
-   * - Enchantment capacity
-     - 250
-   * - Range
-     - 1
+   id: 24966
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Two-Handed Sword <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '80000 gold'
+   weight: 40
+   attackType: 'Blade'
+   physicalDamage: '28–55'
+   attackBonus: 12
+   enchantmentCapacity: 250
+   range: 1
 
 See also
 --------

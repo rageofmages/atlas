@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 8741
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Большой щит <~:/shapes/large-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 6300 золотых
-   * - Вес
-     - 57
-   * - Защита
-     - 24
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 2
+   id: 8741
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Большой щит <~:/shapes/large-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '6300 золотых'
+   weight: 57
+   defense: 24
+   absorption: 1
+   enchantmentCapacity: 2
 
 См. также
 ---------

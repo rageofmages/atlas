@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 16738
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Золото <~:/materials/gold/>`_
-   * - Форма
-     - `Кинжал <~:/shapes/dagger/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 4800 золотых
-   * - Вес
-     - 5
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 4–6
-   * - Бонус к атаке
-     - 17
-   * - Магическая сила
-     - 400
-   * - Дальность
-     - 1
+   id: 16738
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Золото <~:/materials/gold/>`_'
+   shape: '`Кинжал <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '4800 золотых'
+   weight: 5
+   attackType: 'Меч'
+   physicalDamage: '4–6'
+   attackBonus: 17
+   enchantmentCapacity: 400
+   range: 1
 
 См. также
 ---------

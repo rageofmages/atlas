@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 46895
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Прочная кожа <~:/materials/hard-leather/>`_
-   * - Форма
-     - `Кожаный доспех <~:/shapes/soft-mail/>`_
-   * - Ячейка экипировки
-     - `Корпус <~:/equipment-slots/body/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 75 золотых
-   * - Вес
-     - 18
-   * - Защита
-     - 5
-   * - Магическая сила
-     - 2
+   id: 46895
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Прочная кожа <~:/materials/hard-leather/>`_'
+   shape: '`Кожаный доспех <~:/shapes/soft-mail/>`_'
+   equipmentSlot: '`Корпус <~:/equipment-slots/body/>`_'
+   requiredClass: 'Воин'
+   baseValue: '75 золотых'
+   weight: 18
+   defense: 5
+   enchantmentCapacity: 2
 
 См. также
 ---------

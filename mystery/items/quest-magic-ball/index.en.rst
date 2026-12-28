@@ -7,12 +7,7 @@ Magic Ball
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3613
-   * - Weight
-     - 1
+   id: 3613
+   weight: 1

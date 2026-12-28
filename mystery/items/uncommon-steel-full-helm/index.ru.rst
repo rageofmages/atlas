@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 9769
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Закрытый шлем <~:/shapes/full-helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 1350 золотых
-   * - Вес
-     - 43
-   * - Защита
-     - 10
-   * - Магическая сила
-     - 2
+   id: 9769
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Закрытый шлем <~:/shapes/full-helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '1350 золотых'
+   weight: 43
+   defense: 10
+   enchantmentCapacity: 2
 
 См. также
 ---------

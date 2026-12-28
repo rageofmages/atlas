@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 37198
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Волшебное дерево <~:/materials/magic-wood/>`_
-   * - Форма
-     - `Резной посох <~:/shapes/shaman-staff/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Маг
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 12000 золотых
-   * - Вес
-     - 8
-   * - Магическая сила
-     - 450
-   * - Дальность
-     - 4
+   id: 37198
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Волшебное дерево <~:/materials/magic-wood/>`_'
+   shape: '`Резной посох <~:/shapes/shaman-staff/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Маг'
+   handling: 'Двуручный'
+   baseValue: '12000 золотых'
+   weight: 8
+   enchantmentCapacity: 450
+   range: 4
 
 См. также
 ---------

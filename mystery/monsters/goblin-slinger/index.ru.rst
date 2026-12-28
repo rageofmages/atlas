@@ -22,12 +22,12 @@
 Характеристики
 --------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
 
 Скрытые характеристики
 ----------------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
    :type: hidden
 
 Поведение
@@ -39,24 +39,21 @@
 Награда
 -------
 
-.. list-table::
-   :header-rows: 1
+.. monster-loot::
 
-   * - Уровень
-     - 1
-     - 2
-     - 3
-     - 4
-   * - Предмет в мешке
-     - `Деревянный короткий лук (обычное) <~:/items/common-wood-short-bow/>`_
-     - `Деревянный короткий лук (необычное) <~:/items/uncommon-wood-short-bow/>`_
-     - `Деревянный длинный лук (обычное) <~:/items/common-wood-long-bow/>`_
-     - `Деревянный длинный лук (необычное) <~:/items/uncommon-wood-long-bow/>`_
-   * - Золото в мешке
-     - 0 или 10–40
-     - 0 или 110–440
-     - 0 или 1210–4840
-     - 0 или 13310–53239
+   levels:
+     - level: 1
+       item: '`Деревянный короткий лук (обычное) <~:/items/common-wood-short-bow/>`_'
+       gold: '0 или 10–40'
+     - level: 2
+       item: '`Деревянный короткий лук (необычное) <~:/items/uncommon-wood-short-bow/>`_'
+       gold: '0 или 110–440'
+     - level: 3
+       item: '`Деревянный длинный лук (обычное) <~:/items/common-wood-long-bow/>`_'
+       gold: '0 или 1210–4840'
+     - level: 4
+       item: '`Деревянный длинный лук (необычное) <~:/items/uncommon-wood-long-bow/>`_'
+       gold: '0 или 13310–53239'
 
 В миссии `Сокровище <~:/missions/treasure/>`_ у одного из пращников
 1-го уровня есть также `обычная бронзовая шипованная дубина <~:/items/common-bronze-spiked-club/>`_.

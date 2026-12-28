@@ -7,33 +7,19 @@ Mithrill Plate Cuirass
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 22611
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Plate Cuirass <~:/shapes/plate-cuirass/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 22400 gold
-   * - Weight
-     - 60
-   * - Defense
-     - 29
-   * - Absorption
-     - 3
-   * - Enchantment capacity
-     - 60
+   id: 22611
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Plate Cuirass <~:/shapes/plate-cuirass/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '22400 gold'
+   weight: 60
+   defense: 29
+   absorption: 3
+   enchantmentCapacity: 60
 
 See also
 --------

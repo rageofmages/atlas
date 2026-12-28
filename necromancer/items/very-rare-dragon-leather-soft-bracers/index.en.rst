@@ -7,31 +7,18 @@ Dragon Leather Bracers
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 51573
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Dragon Leather <~:/materials/dragon-leather/>`_
-   * - Shape
-     - `Soft Bracers <~:/shapes/soft-bracers/>`_
-   * - Equipment slot
-     - `Bracers <~:/equipment-slots/bracers/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 192000 gold
-   * - Weight
-     - 20
-   * - Defense
-     - 19
-   * - Enchantment capacity
-     - 600
+   id: 51573
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Dragon Leather <~:/materials/dragon-leather/>`_'
+   shape: '`Soft Bracers <~:/shapes/soft-bracers/>`_'
+   equipmentSlot: '`Bracers <~:/equipment-slots/bracers/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '192000 gold'
+   weight: 20
+   defense: 19
+   enchantmentCapacity: 600
 
 See also
 --------

@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 21058
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Малый щит <~:/shapes/small-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 14400 золотых
-   * - Вес
-     - 12
-   * - Защита
-     - 30
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 60
+   id: 21058
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Малый щит <~:/shapes/small-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '14400 золотых'
+   weight: 12
+   defense: 30
+   absorption: 1
+   enchantmentCapacity: 60
 
 См. также
 ---------

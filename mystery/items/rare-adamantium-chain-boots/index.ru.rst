@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 27741
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Кольчужные башмаки <~:/shapes/chain-boots/>`_
-   * - Ячейка экипировки
-     - `Ноги <~:/equipment-slots/feet/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 11200 золотых
-   * - Вес
-     - 36
-   * - Защита
-     - 18
-   * - Магическая сила
-     - 150
+   id: 27741
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Кольчужные башмаки <~:/shapes/chain-boots/>`_'
+   equipmentSlot: '`Ноги <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Воин'
+   baseValue: '11200 золотых'
+   weight: 36
+   defense: 18
+   enchantmentCapacity: 150
 
 См. также
 ---------

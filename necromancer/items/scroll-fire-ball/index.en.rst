@@ -7,18 +7,10 @@ Scroll of Fireball
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3591
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - `Fireball <~:/spells/fireball/>`_
-   * - Spell power
-     - 50
+   id: 3591
+   baseValue: '1000 gold'
+   weight: 1
+   spell: '`Fireball <~:/spells/fireball/>`_'
+   spellPower: 50

@@ -7,14 +7,8 @@ Treasure
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3667
-   * - Base value
-     - 20000 gold
-   * - Weight
-     - 1
+   id: 3667
+   baseValue: '20000 gold'
+   weight: 1

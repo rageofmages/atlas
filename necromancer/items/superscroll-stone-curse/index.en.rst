@@ -7,18 +7,10 @@ Elven Scroll of Stone Curse
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3636
-   * - Base value
-     - 1000000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Stone Curse
-   * - Spell power
-     - 100
+   id: 3636
+   baseValue: '1000000 gold'
+   weight: 1
+   spell: 'Stone Curse'
+   spellPower: 100

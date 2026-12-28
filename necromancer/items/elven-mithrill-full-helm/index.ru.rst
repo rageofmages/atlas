@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 22153
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Закрытый шлем <~:/shapes/full-helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 14400 золотых
-   * - Вес
-     - 15
-   * - Защита
-     - 17
-   * - Магическая сила
-     - 100
+   id: 22153
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Закрытый шлем <~:/shapes/full-helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '14400 золотых'
+   weight: 15
+   defense: 17
+   enchantmentCapacity: 100
 
 См. также
 ---------

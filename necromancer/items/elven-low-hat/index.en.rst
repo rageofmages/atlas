@@ -7,31 +7,18 @@ Mage's Low Hat (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63109
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Low Hat <~:/shapes/low-hat/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 800 gold
-   * - Weight
-     - 4
-   * - Defense
-     - 4
-   * - Enchantment capacity
-     - 750
+   id: 63109
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Low Hat <~:/shapes/low-hat/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Mage'
+   baseValue: '800 gold'
+   weight: 4
+   defense: 4
+   enchantmentCapacity: 750
 
 See also
 --------

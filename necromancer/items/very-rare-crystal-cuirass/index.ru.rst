@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 59506
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Кристалл <~:/materials/crystal/>`_
-   * - Форма
-     - `Кираса <~:/shapes/cuirass/>`_
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 2250000 золотых
-   * - Вес
-     - 195
-   * - Защита
-     - 53
-   * - Броня
-     - 2
-   * - Магическая сила
-     - 600
+   id: 59506
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Кристалл <~:/materials/crystal/>`_'
+   shape: '`Кираса <~:/shapes/cuirass/>`_'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Воин'
+   baseValue: '2250000 золотых'
+   weight: 195
+   defense: 53
+   absorption: 2
+   enchantmentCapacity: 600
 
 См. также
 ---------

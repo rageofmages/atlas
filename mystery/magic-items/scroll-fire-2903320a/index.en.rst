@@ -10,20 +10,11 @@ It casts Wall of Fire once.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. magic-item::
 
-   * - Characteristic
-     - Value
-   * - Spell
-     - `Wall of Fire <~:/spells/wall-of-fire/>`_
-   * - Spell power
-     - 10
-   * - Damage per pulse
-     - 1–4
-   * - Range
-     - 6
-   * - Duration
-     - 16 game seconds (256 ticks)
-   * - Identifier
-     - 3600
+   spell: '`Wall of Fire <~:/spells/wall-of-fire/>`_'
+   spellPower: 10
+   damagePerPulse: '1–4'
+   range: 6
+   duration: '16 game seconds (256 ticks)'
+   id: 3600

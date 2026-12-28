@@ -7,39 +7,22 @@ Iron Pike
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 271
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Pike <~:/shapes/pike/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 600 gold
-   * - Weight
-     - 20
-   * - Attack type
-     - Pike
-   * - Physical damage
-     - 6–11
-   * - Attack bonus
-     - 1
-   * - Defense
-     - 2
-   * - Range
-     - 1
+   id: 271
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Pike <~:/shapes/pike/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '600 gold'
+   weight: 20
+   attackType: 'Pike'
+   physicalDamage: '6–11'
+   attackBonus: 1
+   defense: 2
+   range: 1
 
 See also
 --------

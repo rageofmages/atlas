@@ -7,33 +7,19 @@ Magic Wood Staff (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 37229
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Magic Wood <~:/materials/magic-wood/>`_
-   * - Shape
-     - `Staff <~:/shapes/staff/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Mage
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 48000 gold
-   * - Weight
-     - 9
-   * - Enchantment capacity
-     - 600
-   * - Range
-     - 5
+   id: 37229
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Magic Wood <~:/materials/magic-wood/>`_'
+   shape: '`Staff <~:/shapes/staff/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Mage'
+   handling: 'Two-handed'
+   baseValue: '48000 gold'
+   weight: 9
+   enchantmentCapacity: 600
+   range: 5
 
 See also
 --------

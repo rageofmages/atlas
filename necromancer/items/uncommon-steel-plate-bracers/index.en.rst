@@ -7,33 +7,19 @@ Steel Plate Bracers
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 10550
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Plate Bracers <~:/shapes/plate-bracers/>`_
-   * - Equipment slot
-     - `Bracers <~:/equipment-slots/bracers/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 1800 gold
-   * - Weight
-     - 57
-   * - Defense
-     - 8
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 2
+   id: 10550
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Plate Bracers <~:/shapes/plate-bracers/>`_'
+   equipmentSlot: '`Bracers <~:/equipment-slots/bracers/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '1800 gold'
+   weight: 57
+   defense: 8
+   absorption: 1
+   enchantmentCapacity: 2
 
 See also
 --------

@@ -7,31 +7,18 @@ Adamantium Chain Boots
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 27741
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Chain Boots <~:/shapes/chain-boots/>`_
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 11200 gold
-   * - Weight
-     - 36
-   * - Defense
-     - 18
-   * - Enchantment capacity
-     - 150
+   id: 27741
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Chain Boots <~:/shapes/chain-boots/>`_'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '11200 gold'
+   weight: 36
+   defense: 18
+   enchantmentCapacity: 150
 
 See also
 --------

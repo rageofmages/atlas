@@ -22,12 +22,12 @@ The goblin slinger attacks from a distance, throwing stones with a sling.
 Characteristics
 ---------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
 
 Hidden characteristics
 ----------------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
    :type: hidden
 
 Behavior
@@ -39,27 +39,24 @@ At levels 4 and 5, it sometimes casts Shield on itself.
 Rewards
 -------
 
-.. list-table::
-   :header-rows: 1
+.. monster-loot::
 
-   * - Level
-     - 1
-     - 2
-     - 3
-     - 4
-     - 5
-   * - Item in sack
-     - `Wood Short Bow (Common) <~:/items/common-wood-short-bow/>`_
-     - `Wood Short Bow (Uncommon) <~:/items/uncommon-wood-short-bow/>`_
-     - `Wood Long Bow (Common) <~:/items/common-wood-long-bow/>`_
-     - `Wood Long Bow (Uncommon) <~:/items/uncommon-wood-long-bow/>`_
-     - `Wood Long Bow (Uncommon) <~:/items/uncommon-wood-long-bow/>`_
-   * - Gold in sack
-     - 0 or 30–120
-     - 0 or 210–813
-     - 0 or 1470–5510
-     - 0 or 10290–37359
-     - 0 or 30870–96404
+   levels:
+     - level: 1
+       item: '`Wood Short Bow (Common) <~:/items/common-wood-short-bow/>`_'
+       gold: '0 or 30–120'
+     - level: 2
+       item: '`Wood Short Bow (Uncommon) <~:/items/uncommon-wood-short-bow/>`_'
+       gold: '0 or 210–813'
+     - level: 3
+       item: '`Wood Long Bow (Common) <~:/items/common-wood-long-bow/>`_'
+       gold: '0 or 1470–5510'
+     - level: 4
+       item: '`Wood Long Bow (Uncommon) <~:/items/uncommon-wood-long-bow/>`_'
+       gold: '0 or 10290–37359'
+     - level: 5
+       item: '`Wood Long Bow (Uncommon) <~:/items/uncommon-wood-long-bow/>`_'
+       gold: '0 or 30870–96404'
 
 Campaign encounters
 -------------------

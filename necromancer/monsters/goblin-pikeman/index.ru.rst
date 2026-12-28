@@ -27,12 +27,12 @@
 Характеристики
 --------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
 
 Скрытые характеристики
 ----------------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
    :type: hidden
 
 Поведение
@@ -45,27 +45,24 @@
 Награда
 -------
 
-.. list-table::
-   :header-rows: 1
+.. monster-loot::
 
-   * - Уровень
-     - 1
-     - 2
-     - 3
-     - 4
-     - 5
-   * - Предмет в мешке
-     - `Бронзовое копьё (обычное) <~:/items/common-bronze-pike/>`_
-     - `Бронзовое копьё (необычное) <~:/items/uncommon-bronze-pike/>`_
-     - `Железное копьё <~:/items/common-iron-pike/>`_
-     - `Стальное копьё <~:/items/uncommon-steel-pike/>`_
-     - `Стальное копьё <~:/items/uncommon-steel-pike/>`_
-   * - Золото в мешке
-     - 0 или 30–120
-     - 0 или 210–813
-     - 0 или 1470–5510
-     - 0 или 10290–37359
-     - 0 или 30870–96404
+   levels:
+     - level: 1
+       item: '`Бронзовое копьё (обычное) <~:/items/common-bronze-pike/>`_'
+       gold: '0 или 30–120'
+     - level: 2
+       item: '`Бронзовое копьё (необычное) <~:/items/uncommon-bronze-pike/>`_'
+       gold: '0 или 210–813'
+     - level: 3
+       item: '`Железное копьё <~:/items/common-iron-pike/>`_'
+       gold: '0 или 1470–5510'
+     - level: 4
+       item: '`Стальное копьё <~:/items/uncommon-steel-pike/>`_'
+       gold: '0 или 10290–37359'
+     - level: 5
+       item: '`Стальное копьё <~:/items/uncommon-steel-pike/>`_'
+       gold: '0 или 30870–96404'
 
 Встречи в кампании
 ------------------

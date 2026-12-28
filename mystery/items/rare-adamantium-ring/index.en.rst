@@ -7,31 +7,18 @@ Adamantium Ring (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 25665
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Ring <~:/shapes/ring/>`_
-   * - Equipment slot
-     - `Ring <~:/equipment-slots/ring/>`_
-   * - Required class
-     - Warrior or mage
-   * - Base value
-     - 4000 gold
-   * - Weight
-     - 4
-   * - Defense
-     - 2
-   * - Enchantment capacity
-     - 150
+   id: 25665
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Ring <~:/shapes/ring/>`_'
+   equipmentSlot: '`Ring <~:/equipment-slots/ring/>`_'
+   requiredClass: 'Warrior or mage'
+   baseValue: '4000 gold'
+   weight: 4
+   defense: 2
+   enchantmentCapacity: 150
 
 See also
 --------

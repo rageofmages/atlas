@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 22610
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Кираса <~:/shapes/cuirass/>`_
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 8000 золотых
-   * - Вес
-     - 45
-   * - Защита
-     - 26
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 60
+   id: 22610
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Кираса <~:/shapes/cuirass/>`_'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Воин'
+   baseValue: '8000 золотых'
+   weight: 45
+   defense: 26
+   absorption: 1
+   enchantmentCapacity: 60
 
 См. также
 ---------

@@ -7,33 +7,19 @@ Bronze Plate Boots (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 7230
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Plate Boots <~:/shapes/plate-boots/>`_
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 200 gold
-   * - Weight
-     - 28
-   * - Defense
-     - 6
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 6
+   id: 7230
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Plate Boots <~:/shapes/plate-boots/>`_'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '200 gold'
+   weight: 28
+   defense: 6
+   absorption: 1
+   enchantmentCapacity: 6
 
 See also
 --------

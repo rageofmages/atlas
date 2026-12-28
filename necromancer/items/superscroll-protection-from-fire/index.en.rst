@@ -7,18 +7,10 @@ Elven Scroll of Protection from Fire
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3622
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - `Protection from Fire <~:/spells/protection-from-fire/>`_
-   * - Spell power
-     - 100
+   id: 3622
+   baseValue: '10000 gold'
+   weight: 1
+   spell: '`Protection from Fire <~:/spells/protection-from-fire/>`_'
+   spellPower: 100

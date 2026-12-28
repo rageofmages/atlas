@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 27225
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Кольчужные перчатки <~:/shapes/chain-gauntlets/>`_
-   * - Ячейка экипировки
-     - `Кисти рук <~:/equipment-slots/hands/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 15000 золотых
-   * - Вес
-     - 10
-   * - Защита
-     - 9
-   * - Магическая сила
-     - 150
+   id: 27225
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Кольчужные перчатки <~:/shapes/chain-gauntlets/>`_'
+   equipmentSlot: '`Кисти рук <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Воин'
+   baseValue: '15000 золотых'
+   weight: 10
+   defense: 9
+   enchantmentCapacity: 150
 
 См. также
 ---------

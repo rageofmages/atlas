@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 64055
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Перчатки мага <~:/shapes/gloves/>`_
-   * - Ячейка экипировки
-     - `Кисти рук <~:/equipment-slots/hands/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 1600 золотых
-   * - Вес
-     - 1
-   * - Защита
-     - 3
-   * - Магическая сила
-     - 300
+   id: 64055
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Перчатки мага <~:/shapes/gloves/>`_'
+   equipmentSlot: '`Кисти рук <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Маг'
+   baseValue: '1600 золотых'
+   weight: 1
+   defense: 3
+   enchantmentCapacity: 300
 
 См. также
 ---------

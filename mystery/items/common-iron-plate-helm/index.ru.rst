@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 1546
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Железо <~:/materials/iron/>`_
-   * - Форма
-     - `Полный шлем <~:/shapes/plate-helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 450 золотых
-   * - Вес
-     - 40
-   * - Защита
-     - 7
-   * - Броня
-     - 1
+   id: 1546
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Железо <~:/materials/iron/>`_'
+   shape: '`Полный шлем <~:/shapes/plate-helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '450 золотых'
+   weight: 40
+   defense: 7
+   absorption: 1
 
 См. также
 ---------

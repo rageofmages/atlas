@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 5673
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Закрытый шлем <~:/shapes/full-helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 113 золотых
-   * - Вес
-     - 17
-   * - Защита
-     - 5
-   * - Магическая сила
-     - 6
+   id: 5673
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Закрытый шлем <~:/shapes/full-helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '113 золотых'
+   weight: 17
+   defense: 5
+   enchantmentCapacity: 6
 
 См. также
 ---------

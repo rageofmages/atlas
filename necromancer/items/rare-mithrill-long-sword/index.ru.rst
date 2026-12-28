@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 20804
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Длинный меч <~:/shapes/long-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 19200 золотых
-   * - Вес
-     - 12
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 14–28
-   * - Бонус к атаке
-     - 6
-   * - Магическая сила
-     - 60
-   * - Дальность
-     - 1
+   id: 20804
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Длинный меч <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '19200 золотых'
+   weight: 12
+   attackType: 'Меч'
+   physicalDamage: '14–28'
+   attackBonus: 6
+   enchantmentCapacity: 60
+   range: 1
 
 См. также
 ---------

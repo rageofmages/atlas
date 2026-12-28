@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 62980
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Шапка мага <~:/shapes/cap/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 10 золотых
-   * - Вес
-     - 3
-   * - Защита
-     - 1
-   * - Магическая сила
-     - 150
+   id: 62980
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Шапка мага <~:/shapes/cap/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Маг'
+   baseValue: '10 золотых'
+   weight: 3
+   defense: 1
+   enchantmentCapacity: 150
 
 См. также
 ---------

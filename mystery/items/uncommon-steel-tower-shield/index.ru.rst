@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 8744
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Осадный щит <~:/shapes/tower-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 19200 золотых
-   * - Вес
-     - 143
-   * - Защита
-     - 30
-   * - Броня
-     - 2
-   * - Магическая сила
-     - 2
+   id: 8744
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Осадный щит <~:/shapes/tower-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '19200 золотых'
+   weight: 143
+   defense: 30
+   absorption: 2
+   enchantmentCapacity: 2
 
 См. также
 ---------

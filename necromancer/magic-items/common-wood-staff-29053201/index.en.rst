@@ -10,18 +10,10 @@ The `sorceress <~:/humans/sorceress/>`_ carries this
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. magic-item::
 
-   * - Characteristic
-     - Value
-   * - Spell
-     - Ice Missile
-   * - Spell power
-     - 1
-   * - Damage
-     - 5–10
-   * - Range
-     - 6
-   * - Identifier
-     - 33037
+   spell: 'Ice Missile'
+   spellPower: 1
+   damage: '5–10'
+   range: 6
+   id: 33037

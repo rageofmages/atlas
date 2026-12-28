@@ -7,33 +7,19 @@ Mithrill Plate Boots
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 23646
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Plate Boots <~:/shapes/plate-boots/>`_
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 12800 gold
-   * - Weight
-     - 30
-   * - Defense
-     - 17
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 60
+   id: 23646
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Plate Boots <~:/shapes/plate-boots/>`_'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '12800 gold'
+   weight: 30
+   defense: 17
+   absorption: 1
+   enchantmentCapacity: 60
 
 See also
 --------

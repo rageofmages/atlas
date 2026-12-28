@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 25189
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Большой щит <~:/shapes/large-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 315000 золотых
-   * - Вес
-     - 52
-   * - Защита
-     - 58
-   * - Броня
-     - 2
-   * - Магическая сила
-     - 200
+   id: 25189
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Большой щит <~:/shapes/large-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '315000 золотых'
+   weight: 52
+   defense: 58
+   absorption: 2
+   enchantmentCapacity: 200
 
 См. также
 ---------

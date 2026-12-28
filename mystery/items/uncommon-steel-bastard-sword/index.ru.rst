@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 8485
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Полуторный меч <~:/shapes/bastard-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 5400 золотых
-   * - Вес
-     - 43
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 9–21
-   * - Бонус к атаке
-     - 1
-   * - Магическая сила
-     - 2
-   * - Дальность
-     - 1
+   id: 8485
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Полуторный меч <~:/shapes/bastard-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '5400 золотых'
+   weight: 43
+   attackType: 'Меч'
+   physicalDamage: '9–21'
+   attackBonus: 1
+   enchantmentCapacity: 2
+   range: 1
 
 См. также
 ---------

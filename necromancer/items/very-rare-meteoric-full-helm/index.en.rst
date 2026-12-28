@@ -7,31 +7,18 @@ Meteoric Full Helm (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 30313
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Full Helm <~:/shapes/full-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 225000 gold
-   * - Weight
-     - 59
-   * - Defense
-     - 31
-   * - Enchantment capacity
-     - 400
+   id: 30313
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Full Helm <~:/shapes/full-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '225000 gold'
+   weight: 59
+   defense: 31
+   enchantmentCapacity: 400
 
 See also
 --------

@@ -7,33 +7,19 @@ Adamantium Tower Shield
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 25160
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Tower Shield <~:/shapes/tower-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 256000 gold
-   * - Weight
-     - 120
-   * - Defense
-     - 60
-   * - Absorption
-     - 3
-   * - Enchantment capacity
-     - 150
+   id: 25160
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Tower Shield <~:/shapes/tower-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '256000 gold'
+   weight: 120
+   defense: 60
+   absorption: 3
+   enchantmentCapacity: 150
 
 See also
 --------

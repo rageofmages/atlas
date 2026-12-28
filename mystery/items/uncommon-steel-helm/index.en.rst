@@ -7,31 +7,18 @@ Steel Helm
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 9766
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Helm <~:/shapes/helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 1020 gold
-   * - Weight
-     - 29
-   * - Defense
-     - 10
-   * - Enchantment capacity
-     - 2
+   id: 9766
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Helm <~:/shapes/helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '1020 gold'
+   weight: 29
+   defense: 10
+   enchantmentCapacity: 2
 
 See also
 --------

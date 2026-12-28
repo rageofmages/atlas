@@ -7,31 +7,18 @@ Mithrill Amulet (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 21826
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Amulet <~:/shapes/amulet/>`_
-   * - Equipment slot
-     - `Amulet <~:/equipment-slots/amulet/>`_
-   * - Required class
-     - Warrior or mage
-   * - Base value
-     - 3200 gold
-   * - Weight
-     - 3
-   * - Defense
-     - 2
-   * - Enchantment capacity
-     - 60
+   id: 21826
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Amulet <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Amulet <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Warrior or mage'
+   baseValue: '3200 gold'
+   weight: 3
+   defense: 2
+   enchantmentCapacity: 60
 
 See also
 --------

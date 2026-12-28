@@ -7,34 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 29036
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Боевой молот <~:/shapes/war-hammer/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 800000 золотых
-   * - Вес
-     - 137
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 38–100
-   * - Магическая сила
-     - 400
-   * - Дальность
-     - 1
+   id: 29036
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Боевой молот <~:/shapes/war-hammer/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '800000 золотых'
+   weight: 137
+   attackType: 'Дубина'
+   physicalDamage: '38–100'
+   enchantmentCapacity: 400
+   range: 1

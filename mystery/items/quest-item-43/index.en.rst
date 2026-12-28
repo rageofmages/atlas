@@ -7,12 +7,7 @@ Ogre's Club
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3627
-   * - Weight
-     - 1
+   id: 3627
+   weight: 1

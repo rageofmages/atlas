@@ -1,27 +1,16 @@
 Кожаный шлем
 ============
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 7
-   * - Категория
-     - Доспех
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Базовая стоимость
-     - 100 золотых
-   * - Базовый вес
-     - 20
-   * - Базовая защита
-     - 21
-   * - Материалы
-     - `Кожа <~:/materials/leather/>`_, `прочная кожа <~:/materials/hard-leather/>`_, `драконья кожа <~:/materials/dragon-leather/>`_
+   id: 7
+   category: 'Доспех'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   baseValue: '100 золотых'
+   baseWeight: 20
+   baseDefense: 21
+   materials: '`Кожа <~:/materials/leather/>`_, `прочная кожа <~:/materials/hard-leather/>`_, `драконья кожа <~:/materials/dragon-leather/>`_'
 
 См. также
 ---------

@@ -7,33 +7,19 @@ Steel Large Shield
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8741
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Large Shield <~:/shapes/large-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 6300 gold
-   * - Weight
-     - 57
-   * - Defense
-     - 24
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 2
+   id: 8741
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Large Shield <~:/shapes/large-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '6300 gold'
+   weight: 57
+   defense: 24
+   absorption: 1
+   enchantmentCapacity: 2
 
 See also
 --------

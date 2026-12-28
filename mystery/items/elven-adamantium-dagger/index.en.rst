@@ -7,39 +7,22 @@ Adamantium Dagger (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24962
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Dagger <~:/shapes/dagger/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 5
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 12–18
-   * - Attack bonus
-     - 40
-   * - Enchantment capacity
-     - 250
-   * - Range
-     - 1
+   id: 24962
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Dagger <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '10000 gold'
+   weight: 5
+   attackType: 'Blade'
+   physicalDamage: '12–18'
+   attackBonus: 40
+   enchantmentCapacity: 250
+   range: 1
 
 See also
 --------

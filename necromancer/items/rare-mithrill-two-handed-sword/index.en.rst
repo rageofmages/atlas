@@ -7,39 +7,22 @@ Mithrill Two Handed Sword (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 20806
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Two-Handed Sword <~:/shapes/two-handed-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 25600 gold
-   * - Weight
-     - 24
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 20–41
-   * - Attack bonus
-     - 6
-   * - Enchantment capacity
-     - 60
-   * - Range
-     - 1
+   id: 20806
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Two-Handed Sword <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '25600 gold'
+   weight: 24
+   attackType: 'Blade'
+   physicalDamage: '20–41'
+   attackBonus: 6
+   enchantmentCapacity: 60
+   range: 1
 
 See also
 --------

@@ -7,31 +7,18 @@ Meteoric Full Helm (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 30345
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Full Helm <~:/shapes/full-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 54000 gold
-   * - Weight
-     - 45
-   * - Defense
-     - 27
-   * - Enchantment capacity
-     - 500
+   id: 30345
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Full Helm <~:/shapes/full-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '54000 gold'
+   weight: 45
+   defense: 27
+   enchantmentCapacity: 500
 
 See also
 --------

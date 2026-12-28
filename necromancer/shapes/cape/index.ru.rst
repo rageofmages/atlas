@@ -1,27 +1,16 @@
 Плащ мага
 =========
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 12
-   * - Категория
-     - Доспех
-   * - Требуемый класс
-     - Маг
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Базовая стоимость
-     - 1200 золотых
-   * - Базовый вес
-     - 40
-   * - Базовая защита
-     - 48
-   * - Материалы
-     - `Никакой <~:/materials/none/>`_
+   id: 12
+   category: 'Доспех'
+   requiredClass: 'Маг'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   baseValue: '1200 золотых'
+   baseWeight: 40
+   baseDefense: 48
+   materials: '`Никакой <~:/materials/none/>`_'
 
 См. также
 ---------

@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 3102
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Железо <~:/materials/iron/>`_
-   * - Форма
-     - `Полные поножи <~:/shapes/plate-boots/>`_
-   * - Ячейка экипировки
-     - `Ноги <~:/equipment-slots/feet/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 400 золотых
-   * - Вес
-     - 50
-   * - Защита
-     - 7
-   * - Броня
-     - 1
+   id: 3102
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Железо <~:/materials/iron/>`_'
+   shape: '`Полные поножи <~:/shapes/plate-boots/>`_'
+   equipmentSlot: '`Ноги <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Воин'
+   baseValue: '400 золотых'
+   weight: 50
+   defense: 7
+   absorption: 1
 
 См. также
 ---------

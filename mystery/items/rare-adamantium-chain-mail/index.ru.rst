@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 26448
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Кольчуга <~:/shapes/chain-mail/>`_
-   * - Ячейка экипировки
-     - `Корпус <~:/equipment-slots/body/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 13600 золотых
-   * - Вес
-     - 48
-   * - Защита
-     - 21
-   * - Магическая сила
-     - 150
+   id: 26448
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Кольчуга <~:/shapes/chain-mail/>`_'
+   equipmentSlot: '`Корпус <~:/equipment-slots/body/>`_'
+   requiredClass: 'Воин'
+   baseValue: '13600 золотых'
+   weight: 48
+   defense: 21
+   enchantmentCapacity: 150
 
 См. также
 ---------

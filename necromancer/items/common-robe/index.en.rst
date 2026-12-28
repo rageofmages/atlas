@@ -7,31 +7,18 @@ Mage's Robe (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63245
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Robe <~:/shapes/robe/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 125 gold
-   * - Weight
-     - 8
-   * - Defense
-     - 5
-   * - Enchantment capacity
-     - 150
+   id: 63245
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Robe <~:/shapes/robe/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Mage'
+   baseValue: '125 gold'
+   weight: 8
+   defense: 5
+   enchantmentCapacity: 150
 
 See also
 --------

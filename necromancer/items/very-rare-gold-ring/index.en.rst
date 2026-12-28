@@ -7,31 +7,18 @@ Gold Ring
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 17505
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Gold <~:/materials/gold/>`_
-   * - Shape
-     - `Ring <~:/shapes/ring/>`_
-   * - Equipment slot
-     - `Ring <~:/equipment-slots/ring/>`_
-   * - Required class
-     - Warrior or mage
-   * - Base value
-     - 3000 gold
-   * - Weight
-     - 3
-   * - Defense
-     - 1
-   * - Enchantment capacity
-     - 400
+   id: 17505
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Gold <~:/materials/gold/>`_'
+   shape: '`Ring <~:/shapes/ring/>`_'
+   equipmentSlot: '`Ring <~:/equipment-slots/ring/>`_'
+   requiredClass: 'Warrior or mage'
+   baseValue: '3000 gold'
+   weight: 3
+   defense: 1
+   enchantmentCapacity: 400
 
 See also
 --------

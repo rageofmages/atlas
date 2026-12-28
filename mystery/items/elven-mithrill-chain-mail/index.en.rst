@@ -7,31 +7,18 @@ Mithrill Chain Mail (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 22416
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Chain Mail <~:/shapes/chain-mail/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 6800 gold
-   * - Weight
-     - 20
-   * - Defense
-     - 17
-   * - Enchantment capacity
-     - 100
+   id: 22416
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Chain Mail <~:/shapes/chain-mail/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '6800 gold'
+   weight: 20
+   defense: 17
+   enchantmentCapacity: 100
 
 See also
 --------

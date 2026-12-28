@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 51832
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Драконья кожа <~:/materials/dragon-leather/>`_
-   * - Форма
-     - `Кожаные перчатки <~:/shapes/soft-gauntlets/>`_
-   * - Ячейка экипировки
-     - `Кисти рук <~:/equipment-slots/hands/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 2048 золотых
-   * - Вес
-     - 10
-   * - Защита
-     - 6
-   * - Магическая сила
-     - 120
+   id: 51832
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Драконья кожа <~:/materials/dragon-leather/>`_'
+   shape: '`Кожаные перчатки <~:/shapes/soft-gauntlets/>`_'
+   equipmentSlot: '`Кисти рук <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Воин'
+   baseValue: '2048 золотых'
+   weight: 10
+   defense: 6
+   enchantmentCapacity: 120
 
 См. также
 ---------

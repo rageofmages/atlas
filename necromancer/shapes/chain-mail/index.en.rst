@@ -1,27 +1,16 @@
 Chain Mail
 ==========
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 16
-   * - Category
-     - Armor
-   * - Required class
-     - Warrior
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Base value
-     - 170 gold
-   * - Base weight
-     - 40
-   * - Base defense
-     - 26
-   * - Materials
-     - `Steel <~:/materials/steel/>`_, `Mithrill <~:/materials/mithrill/>`_, `Adamantium <~:/materials/adamantium/>`_, `Meteoric <~:/materials/meteoric/>`_
+   id: 16
+   category: 'Armor'
+   requiredClass: 'Warrior'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   baseValue: '170 gold'
+   baseWeight: 40
+   baseDefense: 26
+   materials: '`Steel <~:/materials/steel/>`_, `Mithrill <~:/materials/mithrill/>`_, `Adamantium <~:/materials/adamantium/>`_, `Meteoric <~:/materials/meteoric/>`_'
 
 See also
 --------

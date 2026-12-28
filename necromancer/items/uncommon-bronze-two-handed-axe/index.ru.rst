@@ -7,37 +7,21 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 4403
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Двуручный топор <~:/shapes/two-handed-axe/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 450 золотых
-   * - Вес
-     - 33
-   * - Тип атаки
-     - Топор
-   * - Физический урон
-     - 8–16
-   * - Магическая сила
-     - 6
-   * - Дальность
-     - 1
+   id: 4403
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Двуручный топор <~:/shapes/two-handed-axe/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '450 золотых'
+   weight: 33
+   attackType: 'Топор'
+   physicalDamage: '8–16'
+   enchantmentCapacity: 6
+   range: 1
 
 См. также
 ---------

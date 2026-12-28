@@ -7,31 +7,18 @@ Mithrill Chain Gauntlets
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 23129
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Chain Gauntlets <~:/shapes/chain-gauntlets/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 4000 gold
-   * - Weight
-     - 5
-   * - Defense
-     - 7
-   * - Enchantment capacity
-     - 60
+   id: 23129
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Chain Gauntlets <~:/shapes/chain-gauntlets/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '4000 gold'
+   weight: 5
+   defense: 7
+   enchantmentCapacity: 60
 
 See also
 --------

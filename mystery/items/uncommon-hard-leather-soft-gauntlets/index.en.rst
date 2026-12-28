@@ -7,31 +7,18 @@ Hard Leather Gauntlets (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 47672
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Hard Leather <~:/materials/hard-leather/>`_
-   * - Shape
-     - `Soft Gauntlets <~:/shapes/soft-gauntlets/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 16 gold
-   * - Weight
-     - 4
-   * - Defense
-     - 2
-   * - Enchantment capacity
-     - 2
+   id: 47672
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Hard Leather <~:/materials/hard-leather/>`_'
+   shape: '`Soft Gauntlets <~:/shapes/soft-gauntlets/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '16 gold'
+   weight: 4
+   defense: 2
+   enchantmentCapacity: 2
 
 See also
 --------

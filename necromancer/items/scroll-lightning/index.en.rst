@@ -7,18 +7,10 @@ Scroll of Lightning
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3599
-   * - Base value
-     - 100 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Lightning
-   * - Spell power
-     - 50
+   id: 3599
+   baseValue: '100 gold'
+   weight: 1
+   spell: 'Lightning'
+   spellPower: 50

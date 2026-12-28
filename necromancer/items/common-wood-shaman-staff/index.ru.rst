@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 33038
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Дерево <~:/materials/wood/>`_
-   * - Форма
-     - `Резной посох <~:/shapes/shaman-staff/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Маг
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 83 золотых
-   * - Вес
-     - 5
-   * - Магическая сила
-     - 20
-   * - Дальность
-     - 5
+   id: 33038
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Дерево <~:/materials/wood/>`_'
+   shape: '`Резной посох <~:/shapes/shaman-staff/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Маг'
+   handling: 'Двуручный'
+   baseValue: '83 золотых'
+   weight: 5
+   enchantmentCapacity: 20
+   range: 5
 
 См. также
 ---------

@@ -1,27 +1,16 @@
 Soft Small Shield
 =================
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 3
-   * - Category
-     - Shield
-   * - Required class
-     - Warrior
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Base value
-     - 350 gold
-   * - Base weight
-     - 20
-   * - Base defense
-     - 49
-   * - Materials
-     - `Leather <~:/materials/leather/>`_, `Hard Leather <~:/materials/hard-leather/>`_, `Dragon Leather <~:/materials/dragon-leather/>`_
+   id: 3
+   category: 'Shield'
+   requiredClass: 'Warrior'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   baseValue: '350 gold'
+   baseWeight: 20
+   baseDefense: 49
+   materials: '`Leather <~:/materials/leather/>`_, `Hard Leather <~:/materials/hard-leather/>`_, `Dragon Leather <~:/materials/dragon-leather/>`_'
 
 See also
 --------

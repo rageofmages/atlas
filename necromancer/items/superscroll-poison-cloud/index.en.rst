@@ -7,18 +7,10 @@ Elven Scroll of Poison Cloud
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3624
-   * - Base value
-     - 70000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Poison Cloud
-   * - Spell power
-     - 100
+   id: 3624
+   baseValue: '70000 gold'
+   weight: 1
+   spell: 'Poison Cloud'
+   spellPower: 100

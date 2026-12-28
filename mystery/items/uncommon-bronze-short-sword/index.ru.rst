@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 4387
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Короткий меч <~:/shapes/short-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 125 золотых
-   * - Вес
-     - 6
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 4–7
-   * - Бонус к атаке
-     - 6
-   * - Магическая сила
-     - 6
-   * - Дальность
-     - 1
+   id: 4387
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Короткий меч <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '125 золотых'
+   weight: 6
+   attackType: 'Меч'
+   physicalDamage: '4–7'
+   attackBonus: 6
+   enchantmentCapacity: 6
+   range: 1
 
 См. также
 ---------

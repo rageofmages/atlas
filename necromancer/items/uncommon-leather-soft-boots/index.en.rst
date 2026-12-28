@@ -7,29 +7,17 @@ Leather Boots (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 44092
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Leather <~:/materials/leather/>`_
-   * - Shape
-     - `Soft Boots <~:/shapes/soft-boots/>`_
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 2 gold
-   * - Weight
-     - 3
-   * - Defense
-     - 2
+   id: 44092
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Leather <~:/materials/leather/>`_'
+   shape: '`Soft Boots <~:/shapes/soft-boots/>`_'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '2 gold'
+   weight: 3
+   defense: 2
 
 See also
 --------

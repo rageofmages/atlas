@@ -7,28 +7,15 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63659
-   * - Качество
-     - `Плохое <~:/qualities/bad/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Мантия мага <~:/shapes/cloak/>`_
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 600 золотых
-   * - Вес
-     - 7
-   * - Защита
-     - 5
-   * - Магическая сила
-     - 450
+   id: 63659
+   quality: '`Плохое <~:/qualities/bad/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Мантия мага <~:/shapes/cloak/>`_'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Маг'
+   baseValue: '600 золотых'
+   weight: 7
+   defense: 5
+   enchantmentCapacity: 450

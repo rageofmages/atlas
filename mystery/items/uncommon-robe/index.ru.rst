@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63277
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Одеяние мага <~:/shapes/robe/>`_
-   * - Ячейка экипировки
-     - `Корпус <~:/equipment-slots/body/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 250 золотых
-   * - Вес
-     - 9
-   * - Защита
-     - 6
-   * - Магическая сила
-     - 300
+   id: 63277
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Одеяние мага <~:/shapes/robe/>`_'
+   equipmentSlot: '`Корпус <~:/equipment-slots/body/>`_'
+   requiredClass: 'Маг'
+   baseValue: '250 золотых'
+   weight: 9
+   defense: 6
+   enchantmentCapacity: 300
 
 См. также
 ---------

@@ -10,14 +10,8 @@ It casts Fire Sacrifice once.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. magic-item::
 
-   * - Characteristic
-     - Value
-   * - Spell
-     - `Fire Sacrifice <~:/spells/fire-sacrifice/>`_
-   * - Spell power
-     - 10
-   * - Identifier
-     - 3600
+   spell: '`Fire Sacrifice <~:/spells/fire-sacrifice/>`_'
+   spellPower: 10
+   id: 3600

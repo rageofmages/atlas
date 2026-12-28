@@ -7,37 +7,21 @@ Adamantium Two Handed Axe (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24915
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Two-Handed Axe <~:/shapes/two-handed-axe/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 72000 gold
-   * - Weight
-     - 72
-   * - Attack type
-     - Axe
-   * - Physical damage
-     - 30–61
-   * - Enchantment capacity
-     - 150
-   * - Range
-     - 1
+   id: 24915
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Two-Handed Axe <~:/shapes/two-handed-axe/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '72000 gold'
+   weight: 72
+   attackType: 'Axe'
+   physicalDamage: '30–61'
+   enchantmentCapacity: 150
+   range: 1
 
 See also
 --------

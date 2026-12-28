@@ -7,33 +7,19 @@ Steel Cuirass
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 10290
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Cuirass <~:/shapes/cuirass/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 1500 gold
-   * - Weight
-     - 107
-   * - Defense
-     - 16
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 2
+   id: 10290
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Cuirass <~:/shapes/cuirass/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '1500 gold'
+   weight: 107
+   defense: 16
+   absorption: 1
+   enchantmentCapacity: 2
 
 See also
 --------

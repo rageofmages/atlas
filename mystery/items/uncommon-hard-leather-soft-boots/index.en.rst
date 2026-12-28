@@ -7,31 +7,18 @@ Hard Leather Boots (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 48188
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Hard Leather <~:/materials/hard-leather/>`_
-   * - Shape
-     - `Soft Boots <~:/shapes/soft-boots/>`_
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 25 gold
-   * - Weight
-     - 7
-   * - Defense
-     - 4
-   * - Enchantment capacity
-     - 2
+   id: 48188
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Hard Leather <~:/materials/hard-leather/>`_'
+   shape: '`Soft Boots <~:/shapes/soft-boots/>`_'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '25 gold'
+   weight: 7
+   defense: 4
+   enchantmentCapacity: 2
 
 See also
 --------

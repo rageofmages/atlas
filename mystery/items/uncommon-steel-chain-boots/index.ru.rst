@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 11325
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Кольчужные башмаки <~:/shapes/chain-boots/>`_
-   * - Ячейка экипировки
-     - `Ноги <~:/equipment-slots/feet/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 840 золотых
-   * - Вес
-     - 43
-   * - Защита
-     - 9
-   * - Магическая сила
-     - 2
+   id: 11325
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Кольчужные башмаки <~:/shapes/chain-boots/>`_'
+   equipmentSlot: '`Ноги <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Воин'
+   baseValue: '840 золотых'
+   weight: 43
+   defense: 9
+   enchantmentCapacity: 2
 
 См. также
 ---------

@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 24898
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Кинжал <~:/shapes/dagger/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 12000 золотых
-   * - Вес
-     - 6
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 11–17
-   * - Бонус к атаке
-     - 29
-   * - Магическая сила
-     - 150
-   * - Дальность
-     - 1
+   id: 24898
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Кинжал <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '12000 золотых'
+   weight: 6
+   attackType: 'Меч'
+   physicalDamage: '11–17'
+   attackBonus: 29
+   enchantmentCapacity: 150
+   range: 1
 
 См. также
 ---------

@@ -7,37 +7,21 @@ Iron Spiked Club
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 264
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Spiked Club <~:/shapes/spiked-club/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 64 gold
-   * - Weight
-     - 10
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 3–7
-   * - Attack bonus
-     - 1
-   * - Range
-     - 1
+   id: 264
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Spiked Club <~:/shapes/spiked-club/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '64 gold'
+   weight: 10
+   attackType: 'Bludgeon'
+   physicalDamage: '3–7'
+   attackBonus: 1
+   range: 1
 
 See also
 --------

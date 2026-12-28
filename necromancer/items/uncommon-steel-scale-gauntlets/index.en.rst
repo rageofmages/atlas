@@ -7,31 +7,18 @@ Steel Scale Gauntlets
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 10810
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Scale Gauntlets <~:/shapes/scale-gauntlets/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 1200 gold
-   * - Weight
-     - 14
-   * - Defense
-     - 5
-   * - Enchantment capacity
-     - 2
+   id: 10810
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Scale Gauntlets <~:/shapes/scale-gauntlets/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '1200 gold'
+   weight: 14
+   defense: 5
+   enchantmentCapacity: 2
 
 See also
 --------

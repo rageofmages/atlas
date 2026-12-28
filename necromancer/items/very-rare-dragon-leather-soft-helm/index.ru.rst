@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 50791
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Драконья кожа <~:/materials/dragon-leather/>`_
-   * - Форма
-     - `Кожаный шлем <~:/shapes/soft-helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 300000 золотых
-   * - Вес
-     - 26
-   * - Защита
-     - 26
-   * - Магическая сила
-     - 600
+   id: 50791
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Драконья кожа <~:/materials/dragon-leather/>`_'
+   shape: '`Кожаный шлем <~:/shapes/soft-helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '300000 золотых'
+   weight: 26
+   defense: 26
+   enchantmentCapacity: 600
 
 См. также
 ---------

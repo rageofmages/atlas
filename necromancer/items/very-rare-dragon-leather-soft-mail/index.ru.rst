@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 51055
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Драконья кожа <~:/materials/dragon-leather/>`_
-   * - Форма
-     - `Кожаный доспех <~:/shapes/soft-mail/>`_
-   * - Ячейка экипировки
-     - `Корпус <~:/equipment-slots/body/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 900000 золотых
-   * - Вес
-     - 52
-   * - Защита
-     - 37
-   * - Магическая сила
-     - 600
+   id: 51055
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Драконья кожа <~:/materials/dragon-leather/>`_'
+   shape: '`Кожаный доспех <~:/shapes/soft-mail/>`_'
+   equipmentSlot: '`Корпус <~:/equipment-slots/body/>`_'
+   requiredClass: 'Воин'
+   baseValue: '900000 золотых'
+   weight: 52
+   defense: 37
+   enchantmentCapacity: 600
 
 См. также
 ---------

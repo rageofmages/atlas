@@ -22,12 +22,12 @@ The orc archer fights at range with a bow.
 Characteristics
 ---------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
 
 Hidden characteristics
 ----------------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
    :type: hidden
 
 Behavior
@@ -39,24 +39,21 @@ At level 4, it sometimes casts Bless on itself.
 Rewards
 -------
 
-.. list-table::
-   :header-rows: 1
+.. monster-loot::
 
-   * - Level
-     - 1
-     - 2
-     - 3
-     - 4
-   * - Item in sack
-     - `Wood Short Bow (Uncommon) <~:/items/uncommon-wood-short-bow/>`_
-     - `Wood Long Bow (Common) <~:/items/common-wood-long-bow/>`_
-     - `Wood Long Bow (Uncommon) <~:/items/uncommon-wood-long-bow/>`_
-     - `Magic Wood Short Bow (Uncommon) <~:/items/uncommon-magic-wood-short-bow/>`_
-   * - Gold collected from sack
-     - 0 or 30–120
-     - 0 or 330–1320
-     - 0 or 3630–14520
-     - 0 or 3–105462
+   levels:
+     - level: 1
+       item: '`Wood Short Bow (Uncommon) <~:/items/uncommon-wood-short-bow/>`_'
+       gold: '0 or 30–120'
+     - level: 2
+       item: '`Wood Long Bow (Common) <~:/items/common-wood-long-bow/>`_'
+       gold: '0 or 330–1320'
+     - level: 3
+       item: '`Wood Long Bow (Uncommon) <~:/items/uncommon-wood-long-bow/>`_'
+       gold: '0 or 3630–14520'
+     - level: 4
+       item: '`Magic Wood Short Bow (Uncommon) <~:/items/uncommon-magic-wood-short-bow/>`_'
+       gold: '0 or 3–105462'
 
 Campaign encounters
 -------------------

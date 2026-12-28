@@ -7,31 +7,18 @@ Mithrill Chain Boots
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 23645
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Chain Boots <~:/shapes/chain-boots/>`_
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 4480 gold
-   * - Weight
-     - 18
-   * - Defense
-     - 14
-   * - Enchantment capacity
-     - 60
+   id: 23645
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Chain Boots <~:/shapes/chain-boots/>`_'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '4480 gold'
+   weight: 18
+   defense: 14
+   enchantmentCapacity: 60
 
 See also
 --------

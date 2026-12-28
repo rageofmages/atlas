@@ -7,31 +7,18 @@ Hard Leather Boots (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 48220
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Hard Leather <~:/materials/hard-leather/>`_
-   * - Shape
-     - `Soft Boots <~:/shapes/soft-boots/>`_
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 50 gold
-   * - Weight
-     - 7
-   * - Defense
-     - 4
-   * - Enchantment capacity
-     - 3
+   id: 48220
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Hard Leather <~:/materials/hard-leather/>`_'
+   shape: '`Soft Boots <~:/shapes/soft-boots/>`_'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '50 gold'
+   weight: 7
+   defense: 4
+   enchantmentCapacity: 3
 
 See also
 --------

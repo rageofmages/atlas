@@ -7,18 +7,10 @@ Scroll of Bless
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3609
-   * - Base value
-     - 5000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Bless
-   * - Spell power
-     - 50
+   id: 3609
+   baseValue: '5000 gold'
+   weight: 1
+   spell: 'Bless'
+   spellPower: 50

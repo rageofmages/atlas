@@ -7,18 +7,10 @@ Scroll of Ice Missile
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3594
-   * - Base value
-     - 100 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Ice Missile
-   * - Spell power
-     - 50
+   id: 3594
+   baseValue: '100 gold'
+   weight: 1
+   spell: 'Ice Missile'
+   spellPower: 50

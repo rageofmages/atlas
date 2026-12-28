@@ -7,29 +7,17 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 2324
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Железо <~:/materials/iron/>`_
-   * - Форма
-     - `Наручи <~:/shapes/bracers/>`_
-   * - Ячейка экипировки
-     - `Наручи <~:/equipment-slots/bracers/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 100 золотых
-   * - Вес
-     - 15
-   * - Защита
-     - 5
+   id: 2324
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Железо <~:/materials/iron/>`_'
+   shape: '`Наручи <~:/shapes/bracers/>`_'
+   equipmentSlot: '`Наручи <~:/equipment-slots/bracers/>`_'
+   requiredClass: 'Воин'
+   baseValue: '100 золотых'
+   weight: 15
+   defense: 5
 
 См. также
 ---------

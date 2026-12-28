@@ -1,27 +1,16 @@
 Деревянный малый щит
 ====================
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 4
-   * - Категория
-     - Щит
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Базовая стоимость
-     - 350 золотых
-   * - Базовый вес
-     - 20
-   * - Базовая защита
-     - 49
-   * - Материалы
-     - `Дерево <~:/materials/wood/>`_, `волшебное дерево <~:/materials/magic-wood/>`_
+   id: 4
+   category: 'Щит'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   baseValue: '350 золотых'
+   baseWeight: 20
+   baseDefense: 49
+   materials: '`Дерево <~:/materials/wood/>`_, `волшебное дерево <~:/materials/magic-wood/>`_'
 
 См. также
 ---------

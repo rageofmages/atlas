@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 8486
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Двуручный меч <~:/shapes/two-handed-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 4800 золотых
-   * - Вес
-     - 57
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 13–26
-   * - Бонус к атаке
-     - 4
-   * - Магическая сила
-     - 2
-   * - Дальность
-     - 1
+   id: 8486
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Двуручный меч <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '4800 золотых'
+   weight: 57
+   attackType: 'Меч'
+   physicalDamage: '13–26'
+   attackBonus: 4
+   enchantmentCapacity: 2
+   range: 1
 
 См. также
 ---------

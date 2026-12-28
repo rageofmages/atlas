@@ -7,36 +7,19 @@ Crystal Morning Star
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 57706
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Crystal <~:/materials/crystal/>`_
-   * - Shape
-     - `Morning Star <~:/shapes/morning-star/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 5400000 gold
-   * - Weight
-     - 52
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 33–65
-   * - Attack bonus
-     - 5
-   * - Enchantment capacity
-     - 600
-   * - Range
-     - 1
+   id: 57706
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Crystal <~:/materials/crystal/>`_'
+   shape: '`Morning Star <~:/shapes/morning-star/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '5400000 gold'
+   weight: 52
+   attackType: 'Bludgeon'
+   physicalDamage: '33–65'
+   attackBonus: 5
+   enchantmentCapacity: 600
+   range: 1

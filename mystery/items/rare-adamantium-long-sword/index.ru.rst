@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 24900
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Длинный меч <~:/shapes/long-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 48000 золотых
-   * - Вес
-     - 24
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 18–35
-   * - Бонус к атаке
-     - 9
-   * - Магическая сила
-     - 150
-   * - Дальность
-     - 1
+   id: 24900
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Длинный меч <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '48000 золотых'
+   weight: 24
+   attackType: 'Меч'
+   physicalDamage: '18–35'
+   attackBonus: 9
+   enchantmentCapacity: 150
+   range: 1
 
 См. также
 ---------

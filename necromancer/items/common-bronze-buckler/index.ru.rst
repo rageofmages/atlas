@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 4609
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Кулачный щит <~:/shapes/buckler/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 3 золотых
-   * - Вес
-     - 5
-   * - Защита
-     - 3
-   * - Магическая сила
-     - 3
+   id: 4609
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Кулачный щит <~:/shapes/buckler/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '3 золотых'
+   weight: 5
+   defense: 3
+   enchantmentCapacity: 3
 
 См. также
 ---------

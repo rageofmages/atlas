@@ -7,39 +7,22 @@ Crystal Two Handed Sword
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 57702
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Crystal <~:/materials/crystal/>`_
-   * - Shape
-     - `Two-Handed Sword <~:/shapes/two-handed-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 640000 gold
-   * - Weight
-     - 104
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 42–85
-   * - Attack bonus
-     - 16
-   * - Enchantment capacity
-     - 600
-   * - Range
-     - 1
+   id: 57702
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Crystal <~:/materials/crystal/>`_'
+   shape: '`Two-Handed Sword <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '640000 gold'
+   weight: 104
+   attackType: 'Blade'
+   physicalDamage: '42–85'
+   attackBonus: 16
+   enchantmentCapacity: 600
+   range: 1
 
 See also
 --------

@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 22088
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Кольчужный шлем <~:/shapes/chain-helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 4480 золотых
-   * - Вес
-     - 12
-   * - Защита
-     - 14
-   * - Магическая сила
-     - 60
+   id: 22088
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Кольчужный шлем <~:/shapes/chain-helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '4480 золотых'
+   weight: 12
+   defense: 14
+   enchantmentCapacity: 60
 
 См. также
 ---------

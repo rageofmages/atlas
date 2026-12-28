@@ -7,39 +7,22 @@ Meteoric Halberd
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29040
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Halberd <~:/shapes/halberd/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 307200 gold
-   * - Weight
-     - 68
-   * - Attack type
-     - Pike
-   * - Physical damage
-     - 28–55
-   * - Defense
-     - 12
-   * - Enchantment capacity
-     - 400
-   * - Range
-     - 1
+   id: 29040
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Halberd <~:/shapes/halberd/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '307200 gold'
+   weight: 68
+   attackType: 'Pike'
+   physicalDamage: '28–55'
+   defense: 12
+   enchantmentCapacity: 400
+   range: 1
 
 See also
 --------

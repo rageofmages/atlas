@@ -7,18 +7,10 @@ Scroll of Wall of Earth
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3606
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Wall of Earth
-   * - Spell power
-     - 50
+   id: 3606
+   baseValue: '10000 gold'
+   weight: 1
+   spell: 'Wall of Earth'
+   spellPower: 50

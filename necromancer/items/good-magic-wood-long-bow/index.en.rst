@@ -7,36 +7,19 @@ Magic Wood Skeleton Long Bow
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 37333
-   * - Quality
-     - `Good <~:/qualities/good/>`_
-   * - Material
-     - `Magic Wood <~:/materials/magic-wood/>`_
-   * - Shape
-     - `Long Bow <~:/shapes/long-bow/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 201600 gold
-   * - Weight
-     - 9
-   * - Attack type
-     - Shooting
-   * - Physical damage
-     - 17–34
-   * - Attack bonus
-     - 17
-   * - Enchantment capacity
-     - 750
-   * - Range
-     - 5
+   id: 37333
+   quality: '`Good <~:/qualities/good/>`_'
+   material: '`Magic Wood <~:/materials/magic-wood/>`_'
+   shape: '`Long Bow <~:/shapes/long-bow/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '201600 gold'
+   weight: 9
+   attackType: 'Shooting'
+   physicalDamage: '17–34'
+   attackBonus: 17
+   enchantmentCapacity: 750
+   range: 5

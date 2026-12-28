@@ -22,12 +22,12 @@
 Характеристики
 --------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
 
 Скрытые характеристики
 ----------------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
    :type: hidden
 
 Поведение
@@ -40,27 +40,24 @@
 Награда
 -------
 
-.. list-table::
-   :header-rows: 1
+.. monster-loot::
 
-   * - Уровень
-     - 1
-     - 2
-     - 3
-     - 4
-     - 5
-   * - Предмет в мешке
-     - `Деревянный короткий лук (обычное) <~:/items/common-wood-short-bow/>`_
-     - `Деревянный короткий лук (необычное) <~:/items/uncommon-wood-short-bow/>`_
-     - `Деревянный длинный лук (обычное) <~:/items/common-wood-long-bow/>`_
-     - `Деревянный длинный лук (необычное) <~:/items/uncommon-wood-long-bow/>`_
-     - `Деревянный длинный лук (необычное) <~:/items/uncommon-wood-long-bow/>`_
-   * - Золото в мешке
-     - 0 или 30–120
-     - 0 или 210–813
-     - 0 или 1470–5510
-     - 0 или 10290–37359
-     - 0 или 30870–96404
+   levels:
+     - level: 1
+       item: '`Деревянный короткий лук (обычное) <~:/items/common-wood-short-bow/>`_'
+       gold: '0 или 30–120'
+     - level: 2
+       item: '`Деревянный короткий лук (необычное) <~:/items/uncommon-wood-short-bow/>`_'
+       gold: '0 или 210–813'
+     - level: 3
+       item: '`Деревянный длинный лук (обычное) <~:/items/common-wood-long-bow/>`_'
+       gold: '0 или 1470–5510'
+     - level: 4
+       item: '`Деревянный длинный лук (необычное) <~:/items/uncommon-wood-long-bow/>`_'
+       gold: '0 или 10290–37359'
+     - level: 5
+       item: '`Деревянный длинный лук (необычное) <~:/items/uncommon-wood-long-bow/>`_'
+       gold: '0 или 30870–96404'
 
 Встречи в кампании
 ------------------

@@ -7,33 +7,19 @@ Steel Plate Cuirass
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 10291
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Plate Cuirass <~:/shapes/plate-cuirass/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 4200 gold
-   * - Weight
-     - 143
-   * - Defense
-     - 18
-   * - Absorption
-     - 2
-   * - Enchantment capacity
-     - 2
+   id: 10291
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Plate Cuirass <~:/shapes/plate-cuirass/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '4200 gold'
+   weight: 143
+   defense: 18
+   absorption: 2
+   enchantmentCapacity: 2
 
 See also
 --------

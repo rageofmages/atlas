@@ -7,31 +7,18 @@ Bronze Buckler
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4609
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Buckler <~:/shapes/buckler/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 3 gold
-   * - Weight
-     - 5
-   * - Defense
-     - 3
-   * - Enchantment capacity
-     - 3
+   id: 4609
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Buckler <~:/shapes/buckler/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '3 gold'
+   weight: 5
+   defense: 3
+   enchantmentCapacity: 3
 
 See also
 --------

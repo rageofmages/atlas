@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 20805
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Полуторный меч <~:/shapes/bastard-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 28800 золотых
-   * - Вес
-     - 18
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 14–33
-   * - Бонус к атаке
-     - 2
-   * - Магическая сила
-     - 60
-   * - Дальность
-     - 1
+   id: 20805
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Полуторный меч <~:/shapes/bastard-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '28800 золотых'
+   weight: 18
+   attackType: 'Меч'
+   physicalDamage: '14–33'
+   attackBonus: 2
+   enchantmentCapacity: 60
+   range: 1
 
 См. также
 ---------

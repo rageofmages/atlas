@@ -7,31 +7,18 @@ Adamantium Scale Gauntlets (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 27258
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Scale Gauntlets <~:/shapes/scale-gauntlets/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 60000 gold
-   * - Weight
-     - 13
-   * - Defense
-     - 12
-   * - Enchantment capacity
-     - 200
+   id: 27258
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Scale Gauntlets <~:/shapes/scale-gauntlets/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '60000 gold'
+   weight: 13
+   defense: 12
+   enchantmentCapacity: 200
 
 See also
 --------

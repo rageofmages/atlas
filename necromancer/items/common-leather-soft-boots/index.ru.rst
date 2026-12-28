@@ -7,29 +7,17 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 44060
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Кожа <~:/materials/leather/>`_
-   * - Форма
-     - `Кожаные башмаки <~:/shapes/soft-boots/>`_
-   * - Ячейка экипировки
-     - `Ноги <~:/equipment-slots/feet/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 1 золотых
-   * - Вес
-     - 3
-   * - Защита
-     - 1
+   id: 44060
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Кожа <~:/materials/leather/>`_'
+   shape: '`Кожаные башмаки <~:/shapes/soft-boots/>`_'
+   equipmentSlot: '`Ноги <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Воин'
+   baseValue: '1 золотых'
+   weight: 3
+   defense: 1
 
 См. также
 ---------

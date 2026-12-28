@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 24950
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Арбалет <~:/shapes/crossbow/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 320000 золотых
-   * - Вес
-     - 52
-   * - Тип атаки
-     - Стрельба
-   * - Физический урон
-     - 20–40
-   * - Бонус к атаке
-     - 7
-   * - Магическая сила
-     - 200
-   * - Дальность
-     - 6
+   id: 24950
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Арбалет <~:/shapes/crossbow/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '320000 золотых'
+   weight: 52
+   attackType: 'Стрельба'
+   physicalDamage: '20–40'
+   attackBonus: 7
+   enchantmentCapacity: 200
+   range: 6
 
 См. также
 ---------

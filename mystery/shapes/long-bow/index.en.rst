@@ -1,33 +1,19 @@
 Long Bow
 ========
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 21
-   * - Category
-     - Weapon
-   * - Required class
-     - Warrior
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 4200 gold
-   * - Base weight
-     - 10
-   * - Base physical damage
-     - 31–61
-   * - Base attack bonus
-     - 5
-   * - Range
-     - 5
-   * - Materials
-     - `Wood <~:/materials/wood/>`_, `Magic Wood <~:/materials/magic-wood/>`_
+   id: 21
+   category: 'Weapon'
+   requiredClass: 'Warrior'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   handling: 'Two-handed'
+   baseValue: '4200 gold'
+   baseWeight: 10
+   basePhysicalDamage: '31–61'
+   baseAttackBonus: 5
+   range: 5
+   materials: '`Wood <~:/materials/wood/>`_, `Magic Wood <~:/materials/magic-wood/>`_'
 
 See also
 --------

@@ -7,29 +7,17 @@ Iron Scale Gauntlets
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 2586
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Scale Gauntlets <~:/shapes/scale-gauntlets/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 200 gold
-   * - Weight
-     - 10
-   * - Defense
-     - 3
+   id: 2586
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Scale Gauntlets <~:/shapes/scale-gauntlets/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '200 gold'
+   weight: 10
+   defense: 3
 
 See also
 --------

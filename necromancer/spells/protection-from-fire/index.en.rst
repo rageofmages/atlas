@@ -11,23 +11,14 @@ compared separately.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. spell::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4
-   * - Magic school
-     - Fire
-   * - Target
-     - One unit
-   * - Mana cost
-     - 40
-   * - Base range
-     - 5
-   * - Base duration
-     - 15 game seconds (240 ticks)
+   id: 4
+   magicSchool: 'Fire'
+   target: 'One unit'
+   manaCost: 40
+   baseRange: 5
+   baseDuration: '15 game seconds (240 ticks)'
 
 For a cast from the spellbook, spell power is Fire skill plus Mind minus 30,
 clamped to 0–255.

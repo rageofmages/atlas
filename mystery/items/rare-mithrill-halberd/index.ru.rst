@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 20816
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Алебарда <~:/shapes/halberd/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 25600 золотых
-   * - Вес
-     - 21
-   * - Тип атаки
-     - Копьё
-   * - Физический урон
-     - 14–29
-   * - Защита
-     - 6
-   * - Магическая сила
-     - 60
-   * - Дальность
-     - 1
+   id: 20816
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Алебарда <~:/shapes/halberd/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '25600 золотых'
+   weight: 21
+   attackType: 'Копьё'
+   physicalDamage: '14–29'
+   defense: 6
+   enchantmentCapacity: 60
+   range: 1
 
 См. также
 ---------

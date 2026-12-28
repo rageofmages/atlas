@@ -7,37 +7,21 @@ Iron Lance
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 273
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Lance <~:/shapes/lance/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 1600 gold
-   * - Weight
-     - 60
-   * - Attack type
-     - Pike
-   * - Physical damage
-     - 7–14
-   * - Defense
-     - 3
-   * - Range
-     - 1
+   id: 273
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Lance <~:/shapes/lance/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '1600 gold'
+   weight: 60
+   attackType: 'Pike'
+   physicalDamage: '7–14'
+   defense: 3
+   range: 1
 
 See also
 --------

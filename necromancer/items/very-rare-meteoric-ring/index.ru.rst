@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 29793
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Браслет <~:/shapes/ring/>`_
-   * - Ячейка экипировки
-     - `Браслет <~:/equipment-slots/ring/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 50000 золотых
-   * - Вес
-     - 6
-   * - Защита
-     - 2
-   * - Магическая сила
-     - 400
+   id: 29793
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Браслет <~:/shapes/ring/>`_'
+   equipmentSlot: '`Браслет <~:/equipment-slots/ring/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '50000 золотых'
+   weight: 6
+   defense: 2
+   enchantmentCapacity: 400
 
 См. также
 ---------

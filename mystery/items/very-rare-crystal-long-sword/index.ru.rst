@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 57700
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Кристалл <~:/materials/crystal/>`_
-   * - Форма
-     - `Длинный меч <~:/shapes/long-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 480000 золотых
-   * - Вес
-     - 52
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 29–58
-   * - Бонус к атаке
-     - 16
-   * - Магическая сила
-     - 600
-   * - Дальность
-     - 1
+   id: 57700
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Кристалл <~:/materials/crystal/>`_'
+   shape: '`Длинный меч <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '480000 золотых'
+   weight: 52
+   attackType: 'Меч'
+   physicalDamage: '29–58'
+   attackBonus: 16
+   enchantmentCapacity: 600
+   range: 1
 
 См. также
 ---------

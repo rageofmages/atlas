@@ -7,31 +7,18 @@ Steel Scale Mail
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 10033
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Scale Mail <~:/shapes/scale-mail/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 2100 gold
-   * - Weight
-     - 86
-   * - Defense
-     - 13
-   * - Enchantment capacity
-     - 2
+   id: 10033
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Scale Mail <~:/shapes/scale-mail/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '2100 gold'
+   weight: 86
+   defense: 13
+   enchantmentCapacity: 2
 
 See also
 --------

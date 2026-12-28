@@ -1,7 +1,7 @@
 Обычное
 =======
 
-.. quality-characteristics:: ./characteristics.yaml
+.. quality:: ./characteristics.yaml
 
 См. также
 ---------

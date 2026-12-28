@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 49766
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Драконья кожа <~:/materials/dragon-leather/>`_
-   * - Форма
-     - `Кожаный большой щит <~:/shapes/soft-large-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 43200 золотых
-   * - Вес
-     - 52
-   * - Защита
-     - 44
-   * - Магическая сила
-     - 120
+   id: 49766
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Драконья кожа <~:/materials/dragon-leather/>`_'
+   shape: '`Кожаный большой щит <~:/shapes/soft-large-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '43200 золотых'
+   weight: 52
+   defense: 44
+   enchantmentCapacity: 120
 
 См. также
 ---------

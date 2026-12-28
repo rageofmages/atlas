@@ -10,12 +10,7 @@ in `The Sage Khima <~:/missions/sage-khima/>`_.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. magic-item::
 
-   * - Characteristic
-     - Value
-   * - Spirit
-     - +1
-   * - Identifier
-     - 17762
+   spirit: '+1'
+   id: 17762

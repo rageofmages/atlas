@@ -7,18 +7,10 @@ Elven Scroll of Prismatic Spray
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3629
-   * - Base value
-     - 100000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Prismatic Spray
-   * - Spell power
-     - 100
+   id: 3629
+   baseValue: '100000 gold'
+   weight: 1
+   spell: 'Prismatic Spray'
+   spellPower: 100

@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 64603
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Сапоги мага <~:/shapes/shoes/>`_
-   * - Ячейка экипировки
-     - `Ноги <~:/equipment-slots/feet/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 4000 золотых
-   * - Вес
-     - 4
-   * - Защита
-     - 5
-   * - Магическая сила
-     - 450
+   id: 64603
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Сапоги мага <~:/shapes/shoes/>`_'
+   equipmentSlot: '`Ноги <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Маг'
+   baseValue: '4000 золотых'
+   weight: 4
+   defense: 5
+   enchantmentCapacity: 450
 
 См. также
 ---------

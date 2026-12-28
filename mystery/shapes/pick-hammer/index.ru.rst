@@ -1,31 +1,18 @@
 Клевец
 ======
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 11
-   * - Категория
-     - Оружие
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 460 золотых
-   * - Базовый вес
-     - 35
-   * - Базовый физический урон
-     - 35–70
-   * - Базовый бонус к атаке
-     - 1
-   * - Материалы
-     - `Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_
+   id: 11
+   category: 'Оружие'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   handling: 'Одноручный'
+   baseValue: '460 золотых'
+   baseWeight: 35
+   basePhysicalDamage: '35–70'
+   baseAttackBonus: 1
+   materials: '`Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_'
 
 См. также
 ---------

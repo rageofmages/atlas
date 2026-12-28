@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 4642
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Малый щит <~:/shapes/small-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 225 золотых
-   * - Вес
-     - 11
-   * - Защита
-     - 10
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 6
+   id: 4642
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Малый щит <~:/shapes/small-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '225 золотых'
+   weight: 11
+   defense: 10
+   absorption: 1
+   enchantmentCapacity: 6
 
 См. также
 ---------

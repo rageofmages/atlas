@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 52348
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Драконья кожа <~:/materials/dragon-leather/>`_
-   * - Форма
-     - `Кожаные башмаки <~:/shapes/soft-boots/>`_
-   * - Ячейка экипировки
-     - `Ноги <~:/equipment-slots/feet/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 300000 золотых
-   * - Вес
-     - 20
-   * - Защита
-     - 26
-   * - Магическая сила
-     - 600
+   id: 52348
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Драконья кожа <~:/materials/dragon-leather/>`_'
+   shape: '`Кожаные башмаки <~:/shapes/soft-boots/>`_'
+   equipmentSlot: '`Ноги <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Воин'
+   baseValue: '300000 золотых'
+   weight: 20
+   defense: 26
+   enchantmentCapacity: 600
 
 См. также
 ---------

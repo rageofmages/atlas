@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 24906
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Утренняя звезда <~:/shapes/morning-star/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 48000 золотых
-   * - Вес
-     - 24
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 20–40
-   * - Бонус к атаке
-     - 3
-   * - Магическая сила
-     - 150
-   * - Дальность
-     - 1
+   id: 24906
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Утренняя звезда <~:/shapes/morning-star/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '48000 золотых'
+   weight: 24
+   attackType: 'Дубина'
+   physicalDamage: '20–40'
+   attackBonus: 3
+   enchantmentCapacity: 150
+   range: 1
 
 См. также
 ---------

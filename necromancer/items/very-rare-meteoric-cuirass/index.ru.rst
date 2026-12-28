@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 30834
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Кираса <~:/shapes/cuirass/>`_
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 250000 золотых
-   * - Вес
-     - 146
-   * - Защита
-     - 49
-   * - Броня
-     - 2
-   * - Магическая сила
-     - 400
+   id: 30834
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Кираса <~:/shapes/cuirass/>`_'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Воин'
+   baseValue: '250000 золотых'
+   weight: 146
+   defense: 49
+   absorption: 2
+   enchantmentCapacity: 400
 
 См. также
 ---------

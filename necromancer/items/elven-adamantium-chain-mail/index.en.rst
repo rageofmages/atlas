@@ -7,31 +7,18 @@ Adamantium Chain Mail (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 26512
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Chain Mail <~:/shapes/chain-mail/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 40800 gold
-   * - Weight
-     - 40
-   * - Defense
-     - 22
-   * - Enchantment capacity
-     - 250
+   id: 26512
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Chain Mail <~:/shapes/chain-mail/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '40800 gold'
+   weight: 40
+   defense: 22
+   enchantmentCapacity: 250
 
 See also
 --------

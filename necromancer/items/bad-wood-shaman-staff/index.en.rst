@@ -7,30 +7,16 @@ Wood Orcish Shaman Staff
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 33198
-   * - Quality
-     - `Bad <~:/qualities/bad/>`_
-   * - Material
-     - `Wood <~:/materials/wood/>`_
-   * - Shape
-     - `Shaman Staff <~:/shapes/shaman-staff/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Mage
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 333 gold
-   * - Weight
-     - 6
-   * - Enchantment capacity
-     - 60
-   * - Range
-     - 5
+   id: 33198
+   quality: '`Bad <~:/qualities/bad/>`_'
+   material: '`Wood <~:/materials/wood/>`_'
+   shape: '`Shaman Staff <~:/shapes/shaman-staff/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Mage'
+   handling: 'Two-handed'
+   baseValue: '333 gold'
+   weight: 6
+   enchantmentCapacity: 60
+   range: 5

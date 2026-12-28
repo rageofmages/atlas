@@ -7,31 +7,18 @@ Hard Leather Small Shield (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 45571
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Hard Leather <~:/materials/hard-leather/>`_
-   * - Shape
-     - `Soft Small Shield <~:/shapes/soft-small-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 44 gold
-   * - Weight
-     - 8
-   * - Defense
-     - 7
-   * - Enchantment capacity
-     - 1
+   id: 45571
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Hard Leather <~:/materials/hard-leather/>`_'
+   shape: '`Soft Small Shield <~:/shapes/soft-small-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '44 gold'
+   weight: 8
+   defense: 7
+   enchantmentCapacity: 1
 
 See also
 --------

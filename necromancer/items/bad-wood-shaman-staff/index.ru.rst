@@ -7,30 +7,16 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 33198
-   * - Качество
-     - `Плохое <~:/qualities/bad/>`_
-   * - Материал
-     - `Дерево <~:/materials/wood/>`_
-   * - Форма
-     - `Резной посох <~:/shapes/shaman-staff/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Маг
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 333 золотых
-   * - Вес
-     - 6
-   * - Магическая сила
-     - 60
-   * - Дальность
-     - 5
+   id: 33198
+   quality: '`Плохое <~:/qualities/bad/>`_'
+   material: '`Дерево <~:/materials/wood/>`_'
+   shape: '`Резной посох <~:/shapes/shaman-staff/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Маг'
+   handling: 'Двуручный'
+   baseValue: '333 золотых'
+   weight: 6
+   enchantmentCapacity: 60
+   range: 5

@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 10033
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Пластинчатый доспех <~:/shapes/scale-mail/>`_
-   * - Ячейка экипировки
-     - `Корпус <~:/equipment-slots/body/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 2100 золотых
-   * - Вес
-     - 86
-   * - Защита
-     - 13
-   * - Магическая сила
-     - 2
+   id: 10033
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Пластинчатый доспех <~:/shapes/scale-mail/>`_'
+   equipmentSlot: '`Корпус <~:/equipment-slots/body/>`_'
+   requiredClass: 'Воин'
+   baseValue: '2100 золотых'
+   weight: 86
+   defense: 13
+   enchantmentCapacity: 2
 
 См. также
 ---------

@@ -7,18 +7,10 @@ Scroll of Poison Cloud
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3595
-   * - Base value
-     - 7000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Poison Cloud
-   * - Spell power
-     - 50
+   id: 3595
+   baseValue: '7000 gold'
+   weight: 1
+   spell: 'Poison Cloud'
+   spellPower: 50

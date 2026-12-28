@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63011
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Шляпа мага <~:/shapes/hat/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 3200 золотых
-   * - Вес
-     - 6
-   * - Защита
-     - 6
-   * - Магическая сила
-     - 300
+   id: 63011
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Шляпа мага <~:/shapes/hat/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Маг'
+   baseValue: '3200 золотых'
+   weight: 6
+   defense: 6
+   enchantmentCapacity: 300
 
 См. также
 ---------

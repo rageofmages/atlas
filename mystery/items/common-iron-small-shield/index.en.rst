@@ -7,31 +7,18 @@ Iron Small Shield
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 514
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Small Shield <~:/shapes/small-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 450 gold
-   * - Weight
-     - 20
-   * - Defense
-     - 12
-   * - Absorption
-     - 1
+   id: 514
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Small Shield <~:/shapes/small-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '450 gold'
+   weight: 20
+   defense: 12
+   absorption: 1
 
 See also
 --------

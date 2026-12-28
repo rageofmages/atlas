@@ -7,28 +7,15 @@ Old Robe
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63405
-   * - Quality
-     - `Bad <~:/qualities/bad/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Robe <~:/shapes/robe/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 500 gold
-   * - Weight
-     - 10
-   * - Defense
-     - 7
-   * - Enchantment capacity
-     - 450
+   id: 63405
+   quality: '`Bad <~:/qualities/bad/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Robe <~:/shapes/robe/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Mage'
+   baseValue: '500 gold'
+   weight: 10
+   defense: 7
+   enchantmentCapacity: 450

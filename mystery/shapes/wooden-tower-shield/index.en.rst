@@ -1,29 +1,17 @@
 Wooden Tower Shield
 ===================
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 9
-   * - Category
-     - Shield
-   * - Required class
-     - Warrior
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Base value
-     - 2400 gold
-   * - Base weight
-     - 100
-   * - Base defense
-     - 76
-   * - Base absorption
-     - 1
-   * - Materials
-     - `Wood <~:/materials/wood/>`_, `Magic Wood <~:/materials/magic-wood/>`_
+   id: 9
+   category: 'Shield'
+   requiredClass: 'Warrior'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   baseValue: '2400 gold'
+   baseWeight: 100
+   baseDefense: 76
+   baseAbsorption: 1
+   materials: '`Wood <~:/materials/wood/>`_, `Magic Wood <~:/materials/magic-wood/>`_'
 
 See also
 --------

@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 4354
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Кинжал <~:/shapes/dagger/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 25 золотых
-   * - Вес
-     - 3
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 3–4
-   * - Бонус к атаке
-     - 10
-   * - Магическая сила
-     - 3
-   * - Дальность
-     - 1
+   id: 4354
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Кинжал <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '25 золотых'
+   weight: 3
+   attackType: 'Меч'
+   physicalDamage: '3–4'
+   attackBonus: 10
+   enchantmentCapacity: 3
+   range: 1
 
 См. также
 ---------

@@ -7,12 +7,7 @@ Full flask
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3673
-   * - Weight
-     - 1
+   id: 3673
+   weight: 1

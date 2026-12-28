@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 58722
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Кристалл <~:/materials/crystal/>`_
-   * - Форма
-     - `Амулет <~:/shapes/amulet/>`_
-   * - Ячейка экипировки
-     - `Амулет <~:/equipment-slots/amulet/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 80000 золотых
-   * - Вес
-     - 13
-   * - Защита
-     - 4
-   * - Магическая сила
-     - 600
+   id: 58722
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Кристалл <~:/materials/crystal/>`_'
+   shape: '`Амулет <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Амулет <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '80000 золотых'
+   weight: 13
+   defense: 4
+   enchantmentCapacity: 600
 
 См. также
 ---------

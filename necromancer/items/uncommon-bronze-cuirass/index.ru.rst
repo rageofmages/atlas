@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 6194
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Кираса <~:/shapes/cuirass/>`_
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 125 золотых
-   * - Вес
-     - 41
-   * - Защита
-     - 9
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 6
+   id: 6194
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Кираса <~:/shapes/cuirass/>`_'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Воин'
+   baseValue: '125 золотых'
+   weight: 41
+   defense: 9
+   absorption: 1
+   enchantmentCapacity: 6
 
 См. также
 ---------

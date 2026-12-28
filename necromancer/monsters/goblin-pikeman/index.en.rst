@@ -25,12 +25,12 @@ Goblins are dim-witted and cowardly. They usually live near orc settlements.
 Characteristics
 ---------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
 
 Hidden characteristics
 ----------------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
    :type: hidden
 
 Behavior
@@ -42,27 +42,24 @@ At levels 4 and 5, it sometimes casts Slow in place of a regular attack.
 Rewards
 -------
 
-.. list-table::
-   :header-rows: 1
+.. monster-loot::
 
-   * - Level
-     - 1
-     - 2
-     - 3
-     - 4
-     - 5
-   * - Item in sack
-     - `Bronze Pike (Common) <~:/items/common-bronze-pike/>`_
-     - `Bronze Pike (Uncommon) <~:/items/uncommon-bronze-pike/>`_
-     - `Iron Pike <~:/items/common-iron-pike/>`_
-     - `Steel Pike <~:/items/uncommon-steel-pike/>`_
-     - `Steel Pike <~:/items/uncommon-steel-pike/>`_
-   * - Gold in sack
-     - 0 or 30–120
-     - 0 or 210–813
-     - 0 or 1,470–5,510
-     - 0 or 10,290–37,359
-     - 0 or 30,870–96,404
+   levels:
+     - level: 1
+       item: '`Bronze Pike (Common) <~:/items/common-bronze-pike/>`_'
+       gold: '0 or 30–120'
+     - level: 2
+       item: '`Bronze Pike (Uncommon) <~:/items/uncommon-bronze-pike/>`_'
+       gold: '0 or 210–813'
+     - level: 3
+       item: '`Iron Pike <~:/items/common-iron-pike/>`_'
+       gold: '0 or 1,470–5,510'
+     - level: 4
+       item: '`Steel Pike <~:/items/uncommon-steel-pike/>`_'
+       gold: '0 or 10,290–37,359'
+     - level: 5
+       item: '`Steel Pike <~:/items/uncommon-steel-pike/>`_'
+       gold: '0 or 30,870–96,404'
 
 Campaign encounters
 -------------------

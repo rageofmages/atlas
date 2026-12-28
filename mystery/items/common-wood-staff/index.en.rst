@@ -7,33 +7,19 @@ Wood Staff (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 33037
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Wood <~:/materials/wood/>`_
-   * - Shape
-     - `Staff <~:/shapes/staff/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Mage
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 167 gold
-   * - Weight
-     - 5
-   * - Enchantment capacity
-     - 20
-   * - Range
-     - 5
+   id: 33037
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Wood <~:/materials/wood/>`_'
+   shape: '`Staff <~:/shapes/staff/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Mage'
+   handling: 'Two-handed'
+   baseValue: '167 gold'
+   weight: 5
+   enchantmentCapacity: 20
+   range: 5
 
 See also
 --------

@@ -7,36 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 12742
-   * - Качество
-     - `Хорошее <~:/qualities/good/>`_
-   * - Материал
-     - `Серебро <~:/materials/silver/>`_
-   * - Форма
-     - `Двуручный меч <~:/shapes/two-handed-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 25600 золотых
-   * - Вес
-     - 36
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 12–24
-   * - Бонус к атаке
-     - 5
-   * - Магическая сила
-     - 250
-   * - Дальность
-     - 1
+   id: 12742
+   quality: '`Хорошее <~:/qualities/good/>`_'
+   material: '`Серебро <~:/materials/silver/>`_'
+   shape: '`Двуручный меч <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '25600 золотых'
+   weight: 36
+   attackType: 'Меч'
+   physicalDamage: '12–24'
+   attackBonus: 5
+   enchantmentCapacity: 250
+   range: 1

@@ -7,33 +7,19 @@ Crystal Plate Cuirass
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 59507
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Crystal <~:/materials/crystal/>`_
-   * - Shape
-     - `Plate Cuirass <~:/shapes/plate-cuirass/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 6300000 gold
-   * - Weight
-     - 260
-   * - Defense
-     - 59
-   * - Absorption
-     - 4
-   * - Enchantment capacity
-     - 600
+   id: 59507
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Crystal <~:/materials/crystal/>`_'
+   shape: '`Plate Cuirass <~:/shapes/plate-cuirass/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '6300000 gold'
+   weight: 260
+   defense: 59
+   absorption: 4
+   enchantmentCapacity: 600
 
 See also
 --------

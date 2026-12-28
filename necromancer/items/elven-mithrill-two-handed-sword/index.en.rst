@@ -7,39 +7,22 @@ Mithrill Two Handed Sword (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 20870
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Two-Handed Sword <~:/shapes/two-handed-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 51200 gold
-   * - Weight
-     - 20
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 22–43
-   * - Attack bonus
-     - 9
-   * - Enchantment capacity
-     - 100
-   * - Range
-     - 1
+   id: 20870
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Two-Handed Sword <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '51200 gold'
+   weight: 20
+   attackType: 'Blade'
+   physicalDamage: '22–43'
+   attackBonus: 9
+   enchantmentCapacity: 100
+   range: 1
 
 See also
 --------

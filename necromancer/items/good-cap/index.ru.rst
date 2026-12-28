@@ -7,28 +7,15 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63172
-   * - Качество
-     - `Хорошее <~:/qualities/good/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Шапка мага <~:/shapes/cap/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 80 золотых
-   * - Вес
-     - 4
-   * - Защита
-     - 2
-   * - Магическая сила
-     - 750
+   id: 63172
+   quality: '`Хорошее <~:/qualities/good/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Шапка мага <~:/shapes/cap/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Маг'
+   baseValue: '80 золотых'
+   weight: 4
+   defense: 2
+   enchantmentCapacity: 750

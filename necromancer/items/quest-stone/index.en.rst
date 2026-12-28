@@ -7,12 +7,7 @@ Gem
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3671
-   * - Weight
-     - 1
+   id: 3671
+   weight: 1

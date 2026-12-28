@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 30608
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Кольчуга <~:/shapes/chain-mail/>`_
-   * - Ячейка экипировки
-     - `Корпус <~:/equipment-slots/body/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 136000 золотых
-   * - Вес
-     - 60
-   * - Защита
-     - 27
-   * - Магическая сила
-     - 500
+   id: 30608
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Кольчуга <~:/shapes/chain-mail/>`_'
+   equipmentSlot: '`Корпус <~:/equipment-slots/body/>`_'
+   requiredClass: 'Воин'
+   baseValue: '136000 золотых'
+   weight: 60
+   defense: 27
+   enchantmentCapacity: 500
 
 См. также
 ---------

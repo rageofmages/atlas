@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63342
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Облачение мага <~:/shapes/dress/>`_
-   * - Ячейка экипировки
-     - `Корпус <~:/equipment-slots/body/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 16000 золотых
-   * - Вес
-     - 16
-   * - Защита
-     - 16
-   * - Магическая сила
-     - 600
+   id: 63342
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Облачение мага <~:/shapes/dress/>`_'
+   equipmentSlot: '`Корпус <~:/equipment-slots/body/>`_'
+   requiredClass: 'Маг'
+   baseValue: '16000 золотых'
+   weight: 16
+   defense: 16
+   enchantmentCapacity: 600
 
 См. также
 ---------

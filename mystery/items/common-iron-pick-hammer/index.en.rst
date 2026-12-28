@@ -7,37 +7,21 @@ Iron Pick Hammer
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 267
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Pick Hammer <~:/shapes/pick-hammer/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 460 gold
-   * - Weight
-     - 35
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 7–14
-   * - Attack bonus
-     - 1
-   * - Range
-     - 1
+   id: 267
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Pick Hammer <~:/shapes/pick-hammer/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '460 gold'
+   weight: 35
+   attackType: 'Bludgeon'
+   physicalDamage: '7–14'
+   attackBonus: 1
+   range: 1
 
 See also
 --------

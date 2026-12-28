@@ -7,29 +7,17 @@ Leather Mail (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 42799
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Leather <~:/materials/leather/>`_
-   * - Shape
-     - `Soft Mail <~:/shapes/soft-mail/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 5 gold
-   * - Weight
-     - 9
-   * - Defense
-     - 3
+   id: 42799
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Leather <~:/materials/leather/>`_'
+   shape: '`Soft Mail <~:/shapes/soft-mail/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '5 gold'
+   weight: 9
+   defense: 3
 
 See also
 --------

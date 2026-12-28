@@ -7,31 +7,18 @@ Mithrill Full Helm (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 22089
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Full Helm <~:/shapes/full-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 7200 gold
-   * - Weight
-     - 18
-   * - Defense
-     - 16
-   * - Enchantment capacity
-     - 60
+   id: 22089
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Full Helm <~:/shapes/full-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '7200 gold'
+   weight: 18
+   defense: 16
+   enchantmentCapacity: 60
 
 See also
 --------

@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 10550
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Полные наручи <~:/shapes/plate-bracers/>`_
-   * - Ячейка экипировки
-     - `Наручи <~:/equipment-slots/bracers/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 1800 золотых
-   * - Вес
-     - 57
-   * - Защита
-     - 8
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 2
+   id: 10550
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Полные наручи <~:/shapes/plate-bracers/>`_'
+   equipmentSlot: '`Наручи <~:/equipment-slots/bracers/>`_'
+   requiredClass: 'Воин'
+   baseValue: '1800 золотых'
+   weight: 57
+   defense: 8
+   absorption: 1
+   enchantmentCapacity: 2
 
 См. также
 ---------

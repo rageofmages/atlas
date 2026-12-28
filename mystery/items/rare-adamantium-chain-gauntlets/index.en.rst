@@ -7,31 +7,18 @@ Adamantium Chain Gauntlets
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 27225
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Chain Gauntlets <~:/shapes/chain-gauntlets/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 10
-   * - Defense
-     - 9
-   * - Enchantment capacity
-     - 150
+   id: 27225
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Chain Gauntlets <~:/shapes/chain-gauntlets/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '10000 gold'
+   weight: 10
+   defense: 9
+   enchantmentCapacity: 150
 
 See also
 --------

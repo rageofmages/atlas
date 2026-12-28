@@ -7,31 +7,18 @@ Crystal Amulet
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 58722
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Crystal <~:/materials/crystal/>`_
-   * - Shape
-     - `Amulet <~:/shapes/amulet/>`_
-   * - Equipment slot
-     - `Amulet <~:/equipment-slots/amulet/>`_
-   * - Required class
-     - Warrior or mage
-   * - Base value
-     - 80000 gold
-   * - Weight
-     - 13
-   * - Defense
-     - 4
-   * - Enchantment capacity
-     - 600
+   id: 58722
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Crystal <~:/materials/crystal/>`_'
+   shape: '`Amulet <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Amulet <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Warrior or mage'
+   baseValue: '80000 gold'
+   weight: 13
+   defense: 4
+   enchantmentCapacity: 600
 
 See also
 --------

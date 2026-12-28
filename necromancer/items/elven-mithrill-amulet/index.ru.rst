@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 21890
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Амулет <~:/shapes/amulet/>`_
-   * - Ячейка экипировки
-     - `Амулет <~:/equipment-slots/amulet/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 6400 золотых
-   * - Вес
-     - 3
-   * - Защита
-     - 2
-   * - Магическая сила
-     - 100
+   id: 21890
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Амулет <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Амулет <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '6400 золотых'
+   weight: 3
+   defense: 2
+   enchantmentCapacity: 100
 
 См. также
 ---------

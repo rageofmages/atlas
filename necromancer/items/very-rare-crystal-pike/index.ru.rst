@@ -7,41 +7,23 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 57711
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Кристалл <~:/materials/crystal/>`_
-   * - Форма
-     - `Копьё <~:/shapes/pike/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 5400000 золотых
-   * - Вес
-     - 52
-   * - Тип атаки
-     - Копьё
-   * - Физический урон
-     - 29–58
-   * - Бонус к атаке
-     - 5
-   * - Защита
-     - 8
-   * - Магическая сила
-     - 600
-   * - Дальность
-     - 1
+   id: 57711
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Кристалл <~:/materials/crystal/>`_'
+   shape: '`Копьё <~:/shapes/pike/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '5400000 золотых'
+   weight: 52
+   attackType: 'Копьё'
+   physicalDamage: '29–58'
+   attackBonus: 5
+   defense: 8
+   enchantmentCapacity: 600
+   range: 1
 
 См. также
 ---------

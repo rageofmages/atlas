@@ -12,17 +12,11 @@ The caster's cell is spared. The blast can hit allies.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. spell::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4
-   * - Magic school
-     - Fire
-   * - Target
-     - Caster
+   id: 4
+   magicSchool: 'Fire'
+   target: 'Caster'
 
 For a cast from the spellbook, spell power is Fire skill plus Mind minus 30,
 clamped to 0–100.

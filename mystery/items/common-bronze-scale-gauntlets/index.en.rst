@@ -7,31 +7,18 @@ Bronze Scale Gauntlets (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 6682
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Scale Gauntlets <~:/shapes/scale-gauntlets/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 50 gold
-   * - Weight
-     - 5
-   * - Defense
-     - 2
-   * - Enchantment capacity
-     - 3
+   id: 6682
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Scale Gauntlets <~:/shapes/scale-gauntlets/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '50 gold'
+   weight: 5
+   defense: 2
+   enchantmentCapacity: 3
 
 See also
 --------

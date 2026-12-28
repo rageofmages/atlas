@@ -7,28 +7,15 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 18118
-   * - Качество
-     - `Хорошее <~:/qualities/good/>`_
-   * - Материал
-     - `Золото <~:/materials/gold/>`_
-   * - Форма
-     - `Шлем <~:/shapes/helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 8160 золотых
-   * - Вес
-     - 21
-   * - Защита
-     - 6
-   * - Магическая сила
-     - 500
+   id: 18118
+   quality: '`Хорошее <~:/qualities/good/>`_'
+   material: '`Золото <~:/materials/gold/>`_'
+   shape: '`Шлем <~:/shapes/helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '8160 золотых'
+   weight: 21
+   defense: 6
+   enchantmentCapacity: 500

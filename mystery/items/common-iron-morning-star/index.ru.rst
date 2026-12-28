@@ -7,37 +7,21 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 266
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Железо <~:/materials/iron/>`_
-   * - Форма
-     - `Утренняя звезда <~:/shapes/morning-star/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 600 золотых
-   * - Вес
-     - 20
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 6–13
-   * - Бонус к атаке
-     - 1
-   * - Дальность
-     - 1
+   id: 266
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Железо <~:/materials/iron/>`_'
+   shape: '`Утренняя звезда <~:/shapes/morning-star/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '600 золотых'
+   weight: 20
+   attackType: 'Дубина'
+   physicalDamage: '6–13'
+   attackBonus: 1
+   range: 1
 
 См. также
 ---------

@@ -7,18 +7,10 @@ Scroll of Protection from Air
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3602
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Protection from Air
-   * - Spell power
-     - 50
+   id: 3602
+   baseValue: '1000 gold'
+   weight: 1
+   spell: 'Protection from Air'
+   spellPower: 50

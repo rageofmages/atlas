@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63309
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Одеяние мага <~:/shapes/robe/>`_
-   * - Ячейка экипировки
-     - `Корпус <~:/equipment-slots/body/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 500 золотых
-   * - Вес
-     - 10
-   * - Защита
-     - 7
-   * - Магическая сила
-     - 450
+   id: 63309
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Одеяние мага <~:/shapes/robe/>`_'
+   equipmentSlot: '`Корпус <~:/equipment-slots/body/>`_'
+   requiredClass: 'Маг'
+   baseValue: '500 золотых'
+   weight: 10
+   defense: 7
+   enchantmentCapacity: 450
 
 См. также
 ---------

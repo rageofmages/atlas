@@ -7,12 +7,7 @@ Rune of Air
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3676
-   * - Weight
-     - 1
+   id: 3676
+   weight: 1

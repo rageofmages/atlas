@@ -7,28 +7,15 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 22217
-   * - Качество
-     - `Хорошее <~:/qualities/good/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Закрытый шлем <~:/shapes/full-helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 14400 золотых
-   * - Вес
-     - 20
-   * - Защита
-     - 19
-   * - Магическая сила
-     - 100
+   id: 22217
+   quality: '`Хорошее <~:/qualities/good/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Закрытый шлем <~:/shapes/full-helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '14400 золотых'
+   weight: 20
+   defense: 19
+   enchantmentCapacity: 100

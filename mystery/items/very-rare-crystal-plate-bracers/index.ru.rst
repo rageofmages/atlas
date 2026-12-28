@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 59766
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Кристалл <~:/materials/crystal/>`_
-   * - Форма
-     - `Полные наручи <~:/shapes/plate-bracers/>`_
-   * - Ячейка экипировки
-     - `Наручи <~:/equipment-slots/bracers/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 240000 золотых
-   * - Вес
-     - 104
-   * - Защита
-     - 26
-   * - Броня
-     - 2
-   * - Магическая сила
-     - 600
+   id: 59766
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Кристалл <~:/materials/crystal/>`_'
+   shape: '`Полные наручи <~:/shapes/plate-bracers/>`_'
+   equipmentSlot: '`Наручи <~:/equipment-slots/bracers/>`_'
+   requiredClass: 'Воин'
+   baseValue: '240000 золотых'
+   weight: 104
+   defense: 26
+   absorption: 2
+   enchantmentCapacity: 600
 
 См. также
 ---------

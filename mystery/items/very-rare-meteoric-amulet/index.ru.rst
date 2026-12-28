@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 30050
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Амулет <~:/shapes/amulet/>`_
-   * - Ячейка экипировки
-     - `Амулет <~:/equipment-slots/amulet/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 38400 золотых
-   * - Вес
-     - 10
-   * - Защита
-     - 4
-   * - Магическая сила
-     - 400
+   id: 30050
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Амулет <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Амулет <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '38400 золотых'
+   weight: 10
+   defense: 4
+   enchantmentCapacity: 400
 
 См. также
 ---------

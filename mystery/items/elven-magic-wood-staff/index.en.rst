@@ -7,33 +7,19 @@ Magic Wood Staff (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 37261
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Magic Wood <~:/materials/magic-wood/>`_
-   * - Shape
-     - `Staff <~:/shapes/staff/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Mage
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 30000 gold
-   * - Weight
-     - 7
-   * - Enchantment capacity
-     - 750
-   * - Range
-     - 5
+   id: 37261
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Magic Wood <~:/materials/magic-wood/>`_'
+   shape: '`Staff <~:/shapes/staff/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Mage'
+   handling: 'Two-handed'
+   baseValue: '30000 gold'
+   weight: 7
+   enchantmentCapacity: 750
+   range: 5
 
 See also
 --------

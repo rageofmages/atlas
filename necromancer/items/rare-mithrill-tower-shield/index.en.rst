@@ -7,33 +7,19 @@ Mithrill Tower Shield
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 21064
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Tower Shield <~:/shapes/tower-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 102400 gold
-   * - Weight
-     - 60
-   * - Defense
-     - 47
-   * - Absorption
-     - 3
-   * - Enchantment capacity
-     - 60
+   id: 21064
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Tower Shield <~:/shapes/tower-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '102400 gold'
+   weight: 60
+   defense: 47
+   absorption: 3
+   enchantmentCapacity: 60
 
 See also
 --------

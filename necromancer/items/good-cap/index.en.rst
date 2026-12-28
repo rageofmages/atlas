@@ -7,28 +7,15 @@ Skeleton Crown
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63172
-   * - Quality
-     - `Good <~:/qualities/good/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Cap <~:/shapes/cap/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 80 gold
-   * - Weight
-     - 4
-   * - Defense
-     - 2
-   * - Enchantment capacity
-     - 750
+   id: 63172
+   quality: '`Good <~:/qualities/good/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Cap <~:/shapes/cap/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Mage'
+   baseValue: '80 gold'
+   weight: 4
+   defense: 2
+   enchantmentCapacity: 750

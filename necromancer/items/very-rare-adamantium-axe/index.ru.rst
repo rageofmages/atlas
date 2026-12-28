@@ -7,37 +7,21 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 24946
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Топор <~:/shapes/axe/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 210000 золотых
-   * - Вес
-     - 39
-   * - Тип атаки
-     - Топор
-   * - Физический урон
-     - 23–49
-   * - Магическая сила
-     - 200
-   * - Дальность
-     - 1
+   id: 24946
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Топор <~:/shapes/axe/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '210000 золотых'
+   weight: 39
+   attackType: 'Топор'
+   physicalDamage: '23–49'
+   enchantmentCapacity: 200
+   range: 1
 
 См. также
 ---------

@@ -7,31 +7,18 @@ Mage's Low Hat (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63013
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Low Hat <~:/shapes/low-hat/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 200 gold
-   * - Weight
-     - 4
-   * - Defense
-     - 3
-   * - Enchantment capacity
-     - 300
+   id: 63013
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Low Hat <~:/shapes/low-hat/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Mage'
+   baseValue: '200 gold'
+   weight: 4
+   defense: 3
+   enchantmentCapacity: 300
 
 See also
 --------

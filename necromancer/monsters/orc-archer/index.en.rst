@@ -22,12 +22,12 @@ The orc archer fights at range with a bow.
 Characteristics
 ---------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
 
 Hidden characteristics
 ----------------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
    :type: hidden
 
 Behavior
@@ -39,27 +39,24 @@ At levels 1–4, an orc archer may back away from a nearby enemy if it has
 Rewards
 -------
 
-.. list-table::
-   :header-rows: 1
+.. monster-loot::
 
-   * - Level
-     - 1
-     - 2
-     - 3
-     - 4
-     - 5
-   * - Item in sack
-     - `Wood Short Bow (Uncommon) <~:/items/uncommon-wood-short-bow/>`_
-     - `Wood Long Bow (Common) <~:/items/common-wood-long-bow/>`_
-     - `Wood Long Bow (Uncommon) <~:/items/uncommon-wood-long-bow/>`_
-     - `Magic Wood Short Bow (Uncommon) <~:/items/uncommon-magic-wood-short-bow/>`_
-     - `Magic Wood Short Bow (Uncommon) <~:/items/uncommon-magic-wood-short-bow/>`_
-   * - Gold collected from sack
-     - 0 or 90–360
-     - 0 or 630–2439
-     - 0 or 4410–16530
-     - 0 or 30870–96404
-     - 0 or 27075–158140
+   levels:
+     - level: 1
+       item: '`Wood Short Bow (Uncommon) <~:/items/uncommon-wood-short-bow/>`_'
+       gold: '0 or 90–360'
+     - level: 2
+       item: '`Wood Long Bow (Common) <~:/items/common-wood-long-bow/>`_'
+       gold: '0 or 630–2439'
+     - level: 3
+       item: '`Wood Long Bow (Uncommon) <~:/items/uncommon-wood-long-bow/>`_'
+       gold: '0 or 4410–16530'
+     - level: 4
+       item: '`Magic Wood Short Bow (Uncommon) <~:/items/uncommon-magic-wood-short-bow/>`_'
+       gold: '0 or 30870–96404'
+     - level: 5
+       item: '`Magic Wood Short Bow (Uncommon) <~:/items/uncommon-magic-wood-short-bow/>`_'
+       gold: '0 or 27075–158140'
 
 The sack can also contain one randomly generated item.
 

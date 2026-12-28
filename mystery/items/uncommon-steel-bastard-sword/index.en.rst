@@ -7,39 +7,22 @@ Steel Bastard Sword
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8485
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Bastard Sword <~:/shapes/bastard-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 5400 gold
-   * - Weight
-     - 43
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 9–21
-   * - Attack bonus
-     - 1
-   * - Enchantment capacity
-     - 2
-   * - Range
-     - 1
+   id: 8485
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Bastard Sword <~:/shapes/bastard-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '5400 gold'
+   weight: 43
+   attackType: 'Blade'
+   physicalDamage: '9–21'
+   attackBonus: 1
+   enchantmentCapacity: 2
+   range: 1
 
 See also
 --------

@@ -7,12 +7,7 @@ Lord's Full Plate
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3630
-   * - Weight
-     - 1
+   id: 3630
+   weight: 1

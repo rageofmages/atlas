@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 26738
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Кираса <~:/shapes/cuirass/>`_
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 75000 золотых
-   * - Вес
-     - 98
-   * - Защита
-     - 39
-   * - Броня
-     - 2
-   * - Магическая сила
-     - 200
+   id: 26738
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Кираса <~:/shapes/cuirass/>`_'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Воин'
+   baseValue: '75000 золотых'
+   weight: 98
+   defense: 39
+   absorption: 2
+   enchantmentCapacity: 200
 
 См. также
 ---------

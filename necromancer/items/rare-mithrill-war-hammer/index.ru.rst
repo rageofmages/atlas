@@ -7,34 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 20812
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Боевой молот <~:/shapes/war-hammer/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 25600 золотых
-   * - Вес
-     - 42
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 20–52
-   * - Магическая сила
-     - 60
-   * - Дальность
-     - 1
+   id: 20812
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Боевой молот <~:/shapes/war-hammer/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '25600 золотых'
+   weight: 42
+   attackType: 'Дубина'
+   physicalDamage: '20–52'
+   enchantmentCapacity: 60
+   range: 1

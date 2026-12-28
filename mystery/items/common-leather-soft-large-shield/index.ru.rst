@@ -7,29 +7,17 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 41478
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Кожа <~:/materials/leather/>`_
-   * - Форма
-     - `Кожаный большой щит <~:/shapes/soft-large-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 11 золотых
-   * - Вес
-     - 8
-   * - Защита
-     - 5
+   id: 41478
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Кожа <~:/materials/leather/>`_'
+   shape: '`Кожаный большой щит <~:/shapes/soft-large-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '11 золотых'
+   weight: 8
+   defense: 5
 
 См. также
 ---------

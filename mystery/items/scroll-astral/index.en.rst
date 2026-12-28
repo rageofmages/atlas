@@ -7,16 +7,9 @@ Astral Scroll
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3602
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 1
-   * - Magic school
-     - Astral
+   id: 3602
+   baseValue: '10000 gold'
+   weight: 1
+   magicSchool: 'Astral'

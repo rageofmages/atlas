@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 29028
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Длинный меч <~:/shapes/long-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 230400 золотых
-   * - Вес
-     - 39
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 27–54
-   * - Бонус к атаке
-     - 13
-   * - Магическая сила
-     - 400
-   * - Дальность
-     - 1
+   id: 29028
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Длинный меч <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '230400 золотых'
+   weight: 39
+   attackType: 'Меч'
+   physicalDamage: '27–54'
+   attackBonus: 13
+   enchantmentCapacity: 400
+   range: 1
 
 См. также
 ---------

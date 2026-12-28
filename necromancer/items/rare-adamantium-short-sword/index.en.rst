@@ -7,39 +7,22 @@ Adamantium Short Sword (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24899
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Short Sword <~:/shapes/short-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 30000 gold
-   * - Weight
-     - 12
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 15–25
-   * - Attack bonus
-     - 14
-   * - Enchantment capacity
-     - 150
-   * - Range
-     - 1
+   id: 24899
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Short Sword <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '30000 gold'
+   weight: 12
+   attackType: 'Blade'
+   physicalDamage: '15–25'
+   attackBonus: 14
+   enchantmentCapacity: 150
+   range: 1
 
 See also
 --------

@@ -1,27 +1,16 @@
 Shoes
 =====
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 27
-   * - Category
-     - Armor
-   * - Required class
-     - Mage
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Base value
-     - 1000 gold
-   * - Base weight
-     - 15
-   * - Base defense
-     - 28
-   * - Materials
-     - `None <~:/materials/none/>`_
+   id: 27
+   category: 'Armor'
+   requiredClass: 'Mage'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   baseValue: '1000 gold'
+   baseWeight: 15
+   baseDefense: 28
+   materials: '`None <~:/materials/none/>`_'
 
 See also
 --------

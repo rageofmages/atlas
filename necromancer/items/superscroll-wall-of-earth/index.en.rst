@@ -7,18 +7,10 @@ Elven Scroll of Wall of Earth
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3635
-   * - Base value
-     - 100000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Wall of Earth
-   * - Spell power
-     - 100
+   id: 3635
+   baseValue: '100000 gold'
+   weight: 1
+   spell: 'Wall of Earth'
+   spellPower: 100

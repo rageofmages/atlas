@@ -7,19 +7,12 @@ Potion of Spirit
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3652
-   * - Base value
-     - 1000000 gold
-   * - Weight
-     - 1
-   * - Effect
-     - Spirit +1
+   id: 3652
+   baseValue: '1000000 gold'
+   weight: 1
+   effect: 'Spirit +1'
 
 See also
 --------

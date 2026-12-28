@@ -7,18 +7,10 @@ Elven Scroll of Blizzard
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3625
-   * - Base value
-     - 150000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Blizzard
-   * - Spell power
-     - 100
+   id: 3625
+   baseValue: '150000 gold'
+   weight: 1
+   spell: 'Blizzard'
+   spellPower: 100

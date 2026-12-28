@@ -7,39 +7,22 @@ Meteoric Dagger (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29026
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Dagger <~:/shapes/dagger/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 100000 gold
-   * - Weight
-     - 10
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 17–26
-   * - Attack bonus
-     - 43
-   * - Enchantment capacity
-     - 400
-   * - Range
-     - 1
+   id: 29026
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Dagger <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '100000 gold'
+   weight: 10
+   attackType: 'Blade'
+   physicalDamage: '17–26'
+   attackBonus: 43
+   enchantmentCapacity: 400
+   range: 1
 
 See also
 --------

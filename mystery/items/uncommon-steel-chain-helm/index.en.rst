@@ -7,31 +7,18 @@ Steel Chain Helm
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 9768
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Chain Helm <~:/shapes/chain-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 840 gold
-   * - Weight
-     - 29
-   * - Defense
-     - 9
-   * - Enchantment capacity
-     - 2
+   id: 9768
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Chain Helm <~:/shapes/chain-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '840 gold'
+   weight: 29
+   defense: 9
+   enchantmentCapacity: 2
 
 See also
 --------

@@ -7,12 +7,12 @@
 Характеристики
 --------------
 
-.. human-characteristics:: ./characteristics.yaml
+.. human:: ./characteristics.yaml
 
 Скрытые характеристики
 ----------------------
 
-.. human-characteristics:: ./characteristics.yaml
+.. human:: ./characteristics.yaml
    :type: hidden
 
 Заклинания

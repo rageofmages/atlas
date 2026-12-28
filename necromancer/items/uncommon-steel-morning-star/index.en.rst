@@ -7,39 +7,22 @@ Steel Morning Star
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8490
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Morning Star <~:/shapes/morning-star/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 3600 gold
-   * - Weight
-     - 29
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 10–20
-   * - Attack bonus
-     - 1
-   * - Enchantment capacity
-     - 2
-   * - Range
-     - 1
+   id: 8490
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Morning Star <~:/shapes/morning-star/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '3600 gold'
+   weight: 29
+   attackType: 'Bludgeon'
+   physicalDamage: '10–20'
+   attackBonus: 1
+   enchantmentCapacity: 2
+   range: 1
 
 See also
 --------

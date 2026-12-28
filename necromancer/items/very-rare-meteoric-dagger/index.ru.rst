@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 29026
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Кинжал <~:/shapes/dagger/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 100000 золотых
-   * - Вес
-     - 10
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 17–26
-   * - Бонус к атаке
-     - 43
-   * - Магическая сила
-     - 400
-   * - Дальность
-     - 1
+   id: 29026
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Кинжал <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '100000 золотых'
+   weight: 10
+   attackType: 'Меч'
+   physicalDamage: '17–26'
+   attackBonus: 43
+   enchantmentCapacity: 400
+   range: 1
 
 См. также
 ---------

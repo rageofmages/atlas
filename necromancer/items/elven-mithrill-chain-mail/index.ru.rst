@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 22416
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Кольчуга <~:/shapes/chain-mail/>`_
-   * - Ячейка экипировки
-     - `Корпус <~:/equipment-slots/body/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 10880 золотых
-   * - Вес
-     - 20
-   * - Защита
-     - 17
-   * - Магическая сила
-     - 100
+   id: 22416
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Кольчуга <~:/shapes/chain-mail/>`_'
+   equipmentSlot: '`Корпус <~:/equipment-slots/body/>`_'
+   requiredClass: 'Воин'
+   baseValue: '10880 золотых'
+   weight: 20
+   defense: 17
+   enchantmentCapacity: 100
 
 См. также
 ---------

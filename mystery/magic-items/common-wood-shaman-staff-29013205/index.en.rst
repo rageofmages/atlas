@@ -11,18 +11,10 @@ The `bandit mage <~:/humans/bandit-mage/>`_ carries this
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. magic-item::
 
-   * - Characteristic
-     - Value
-   * - Spell
-     - `Fire Arrow <~:/spells/fire-arrow/>`_
-   * - Spell power
-     - 5
-   * - Damage
-     - 4–9
-   * - Range
-     - 7
-   * - Identifier
-     - 33038
+   spell: '`Fire Arrow <~:/spells/fire-arrow/>`_'
+   spellPower: 5
+   damage: '4–9'
+   range: 7
+   id: 33038

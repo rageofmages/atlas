@@ -7,29 +7,17 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 43285
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Кожа <~:/materials/leather/>`_
-   * - Форма
-     - `Кожаные наручи <~:/shapes/soft-bracers/>`_
-   * - Ячейка экипировки
-     - `Наручи <~:/equipment-slots/bracers/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 1 золотых
-   * - Вес
-     - 3
-   * - Защита
-     - 1
+   id: 43285
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Кожа <~:/materials/leather/>`_'
+   shape: '`Кожаные наручи <~:/shapes/soft-bracers/>`_'
+   equipmentSlot: '`Наручи <~:/equipment-slots/bracers/>`_'
+   requiredClass: 'Воин'
+   baseValue: '1 золотых'
+   weight: 3
+   defense: 1
 
 См. также
 ---------

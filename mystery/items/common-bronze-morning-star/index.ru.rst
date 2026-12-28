@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 4362
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Утренняя звезда <~:/shapes/morning-star/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 150 золотых
-   * - Вес
-     - 10
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 4–9
-   * - Бонус к атаке
-     - 1
-   * - Магическая сила
-     - 3
-   * - Дальность
-     - 1
+   id: 4362
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Утренняя звезда <~:/shapes/morning-star/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '150 золотых'
+   weight: 10
+   attackType: 'Дубина'
+   physicalDamage: '4–9'
+   attackBonus: 1
+   enchantmentCapacity: 3
+   range: 1
 
 См. также
 ---------

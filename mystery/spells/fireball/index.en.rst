@@ -10,25 +10,15 @@ The blast can hit allies and the caster.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. spell::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 2
-   * - Magic school
-     - Fire
-   * - Target
-     - Map cell
-   * - Blast area
-     - 3 × 3 cells
-   * - Mana cost
-     - 30
-   * - Base range
-     - 10
-   * - Base damage
-     - 7–13
+   id: 2
+   magicSchool: 'Fire'
+   target: 'Map cell'
+   blastArea: '3 × 3 cells'
+   manaCost: 30
+   baseRange: 10
+   baseDamage: '7–13'
 
 For a cast from the spellbook, spell power is Fire skill plus Mind minus 30,
 clamped to 0–100:

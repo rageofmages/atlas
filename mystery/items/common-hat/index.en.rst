@@ -7,31 +7,18 @@ Mage's Hat (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 62979
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Hat <~:/shapes/hat/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 1600 gold
-   * - Weight
-     - 5
-   * - Defense
-     - 5
-   * - Enchantment capacity
-     - 150
+   id: 62979
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Hat <~:/shapes/hat/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Mage'
+   baseValue: '1600 gold'
+   weight: 5
+   defense: 5
+   enchantmentCapacity: 150
 
 See also
 --------

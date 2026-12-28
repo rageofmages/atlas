@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63045
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Ермолка мага <~:/shapes/low-hat/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 400 золотых
-   * - Вес
-     - 5
-   * - Защита
-     - 4
-   * - Магическая сила
-     - 450
+   id: 63045
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Ермолка мага <~:/shapes/low-hat/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Маг'
+   baseValue: '400 золотых'
+   weight: 5
+   defense: 4
+   enchantmentCapacity: 450
 
 См. также
 ---------

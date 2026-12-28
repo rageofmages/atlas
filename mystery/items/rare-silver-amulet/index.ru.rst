@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 13634
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Серебро <~:/materials/silver/>`_
-   * - Форма
-     - `Амулет <~:/shapes/amulet/>`_
-   * - Ячейка экипировки
-     - `Амулет <~:/equipment-slots/amulet/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 1600 золотых
-   * - Вес
-     - 4
-   * - Защита
-     - 1
-   * - Магическая сила
-     - 150
+   id: 13634
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Серебро <~:/materials/silver/>`_'
+   shape: '`Амулет <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Амулет <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '1600 золотых'
+   weight: 4
+   defense: 1
+   enchantmentCapacity: 150
 
 См. также
 ---------

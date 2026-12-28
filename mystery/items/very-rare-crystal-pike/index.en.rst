@@ -7,41 +7,23 @@ Crystal Pike
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 57711
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Crystal <~:/materials/crystal/>`_
-   * - Shape
-     - `Pike <~:/shapes/pike/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 480000 gold
-   * - Weight
-     - 52
-   * - Attack type
-     - Pike
-   * - Physical damage
-     - 29–58
-   * - Attack bonus
-     - 5
-   * - Defense
-     - 8
-   * - Enchantment capacity
-     - 600
-   * - Range
-     - 1
+   id: 57711
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Crystal <~:/materials/crystal/>`_'
+   shape: '`Pike <~:/shapes/pike/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '480000 gold'
+   weight: 52
+   attackType: 'Pike'
+   physicalDamage: '29–58'
+   attackBonus: 5
+   defense: 8
+   enchantmentCapacity: 600
+   range: 1
 
 See also
 --------

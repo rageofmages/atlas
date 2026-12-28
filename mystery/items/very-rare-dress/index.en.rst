@@ -7,31 +7,18 @@ Mage's Dress (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63342
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Dress <~:/shapes/dress/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 16000 gold
-   * - Weight
-     - 16
-   * - Defense
-     - 16
-   * - Enchantment capacity
-     - 600
+   id: 63342
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Dress <~:/shapes/dress/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Mage'
+   baseValue: '16000 gold'
+   weight: 16
+   defense: 16
+   enchantmentCapacity: 600
 
 See also
 --------

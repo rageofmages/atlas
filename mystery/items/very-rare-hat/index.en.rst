@@ -7,31 +7,18 @@ Mage's Hat (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63075
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Hat <~:/shapes/hat/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 12800 gold
-   * - Weight
-     - 7
-   * - Defense
-     - 8
-   * - Enchantment capacity
-     - 600
+   id: 63075
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Hat <~:/shapes/hat/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Mage'
+   baseValue: '12800 gold'
+   weight: 7
+   defense: 8
+   enchantmentCapacity: 600
 
 See also
 --------

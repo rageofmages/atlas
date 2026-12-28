@@ -7,30 +7,16 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 18643
-   * - Качество
-     - `Хорошее <~:/qualities/good/>`_
-   * - Материал
-     - `Золото <~:/materials/gold/>`_
-   * - Форма
-     - `Полная кираса <~:/shapes/plate-cuirass/>`_
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 33600 золотых
-   * - Вес
-     - 104
-   * - Защита
-     - 12
-   * - Броня
-     - 2
-   * - Магическая сила
-     - 500
+   id: 18643
+   quality: '`Хорошее <~:/qualities/good/>`_'
+   material: '`Золото <~:/materials/gold/>`_'
+   shape: '`Полная кираса <~:/shapes/plate-cuirass/>`_'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Воин'
+   baseValue: '33600 золотых'
+   weight: 104
+   defense: 12
+   absorption: 2
+   enchantmentCapacity: 500

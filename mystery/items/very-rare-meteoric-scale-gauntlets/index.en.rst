@@ -7,31 +7,18 @@ Meteoric Scale Gauntlets
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 31354
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Scale Gauntlets <~:/shapes/scale-gauntlets/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 76800 gold
-   * - Weight
-     - 20
-   * - Defense
-     - 16
-   * - Enchantment capacity
-     - 400
+   id: 31354
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Scale Gauntlets <~:/shapes/scale-gauntlets/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '76800 gold'
+   weight: 20
+   defense: 16
+   enchantmentCapacity: 400
 
 See also
 --------

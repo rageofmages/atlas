@@ -1,27 +1,16 @@
 Cape
 ====
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 12
-   * - Category
-     - Armor
-   * - Required class
-     - Mage
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Base value
-     - 1200 gold
-   * - Base weight
-     - 40
-   * - Base defense
-     - 48
-   * - Materials
-     - `None <~:/materials/none/>`_
+   id: 12
+   category: 'Armor'
+   requiredClass: 'Mage'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   baseValue: '1200 gold'
+   baseWeight: 40
+   baseDefense: 48
+   materials: '`None <~:/materials/none/>`_'
 
 See also
 --------

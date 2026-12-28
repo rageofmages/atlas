@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63043
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Шляпа мага <~:/shapes/hat/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 6400 золотых
-   * - Вес
-     - 6
-   * - Защита
-     - 7
-   * - Магическая сила
-     - 450
+   id: 63043
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Шляпа мага <~:/shapes/hat/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Маг'
+   baseValue: '6400 золотых'
+   weight: 6
+   defense: 7
+   enchantmentCapacity: 450
 
 См. также
 ---------

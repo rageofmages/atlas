@@ -7,12 +7,7 @@ Lord's Plate Helm
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3629
-   * - Weight
-     - 1
+   id: 3629
+   weight: 1

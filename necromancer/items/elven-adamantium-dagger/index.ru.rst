@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 24962
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Кинжал <~:/shapes/dagger/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 24000 золотых
-   * - Вес
-     - 5
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 12–18
-   * - Бонус к атаке
-     - 40
-   * - Магическая сила
-     - 250
-   * - Дальность
-     - 1
+   id: 24962
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Кинжал <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '24000 золотых'
+   weight: 5
+   attackType: 'Меч'
+   physicalDamage: '12–18'
+   attackBonus: 40
+   enchantmentCapacity: 250
+   range: 1
 
 См. также
 ---------

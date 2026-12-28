@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 6422
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Полные наручи <~:/shapes/plate-bracers/>`_
-   * - Ячейка экипировки
-     - `Наручи <~:/equipment-slots/bracers/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 75 золотых
-   * - Вес
-     - 20
-   * - Защита
-     - 3
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 3
+   id: 6422
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Полные наручи <~:/shapes/plate-bracers/>`_'
+   equipmentSlot: '`Наручи <~:/equipment-slots/bracers/>`_'
+   requiredClass: 'Воин'
+   baseValue: '75 золотых'
+   weight: 20
+   defense: 3
+   absorption: 1
+   enchantmentCapacity: 3
 
 См. также
 ---------

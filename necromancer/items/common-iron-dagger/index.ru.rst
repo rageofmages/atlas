@@ -7,37 +7,21 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 258
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Железо <~:/materials/iron/>`_
-   * - Форма
-     - `Кинжал <~:/shapes/dagger/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 100 золотых
-   * - Вес
-     - 5
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 4–5
-   * - Бонус к атаке
-     - 10
-   * - Дальность
-     - 1
+   id: 258
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Железо <~:/materials/iron/>`_'
+   shape: '`Кинжал <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '100 золотых'
+   weight: 5
+   attackType: 'Меч'
+   physicalDamage: '4–5'
+   attackBonus: 10
+   range: 1
 
 См. также
 ---------

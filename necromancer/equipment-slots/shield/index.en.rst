@@ -4,15 +4,10 @@ Shield
 Equipping a shield while holding a two-handed or ranged weapon puts the
 weapon back in the backpack.
 
-.. list-table::
-   :header-rows: 1
+.. equipment-slot::
 
-   * - Characteristic
-     - Value
-   * - Slot identifier
-     - 2
-   * - Available to
-     - Warriors only
+   id: 2
+   availableTo: 'Warriors only'
 
 Shapes
 ------

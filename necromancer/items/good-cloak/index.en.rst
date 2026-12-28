@@ -7,28 +7,15 @@ Skeleton Cloak
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63691
-   * - Quality
-     - `Good <~:/qualities/good/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Cloak <~:/shapes/cloak/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 1200 gold
-   * - Weight
-     - 8
-   * - Defense
-     - 6
-   * - Enchantment capacity
-     - 750
+   id: 63691
+   quality: '`Good <~:/qualities/good/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Cloak <~:/shapes/cloak/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Mage'
+   baseValue: '1200 gold'
+   weight: 8
+   defense: 6
+   enchantmentCapacity: 750

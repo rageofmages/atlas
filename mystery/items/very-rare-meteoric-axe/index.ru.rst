@@ -7,37 +7,21 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 29042
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Топор <~:/shapes/axe/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 268800 золотых
-   * - Вес
-     - 59
-   * - Тип атаки
-     - Топор
-   * - Физический урон
-     - 29–62
-   * - Магическая сила
-     - 400
-   * - Дальность
-     - 1
+   id: 29042
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Топор <~:/shapes/axe/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '268800 золотых'
+   weight: 59
+   attackType: 'Топор'
+   physicalDamage: '29–62'
+   enchantmentCapacity: 400
+   range: 1
 
 См. также
 ---------

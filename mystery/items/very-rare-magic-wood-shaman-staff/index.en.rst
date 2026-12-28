@@ -7,33 +7,19 @@ Magic Wood Shaman Staff (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 37230
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Magic Wood <~:/materials/magic-wood/>`_
-   * - Shape
-     - `Shaman Staff <~:/shapes/shaman-staff/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Mage
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 24000 gold
-   * - Weight
-     - 9
-   * - Enchantment capacity
-     - 600
-   * - Range
-     - 4
+   id: 37230
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Magic Wood <~:/materials/magic-wood/>`_'
+   shape: '`Shaman Staff <~:/shapes/shaman-staff/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Mage'
+   handling: 'Two-handed'
+   baseValue: '24000 gold'
+   weight: 9
+   enchantmentCapacity: 600
+   range: 4
 
 See also
 --------

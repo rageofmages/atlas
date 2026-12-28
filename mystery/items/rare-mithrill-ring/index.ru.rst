@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 21569
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Браслет <~:/shapes/ring/>`_
-   * - Ячейка экипировки
-     - `Браслет <~:/equipment-slots/ring/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 1600 золотых
-   * - Вес
-     - 2
-   * - Защита
-     - 1
-   * - Магическая сила
-     - 60
+   id: 21569
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Браслет <~:/shapes/ring/>`_'
+   equipmentSlot: '`Браслет <~:/equipment-slots/ring/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '1600 золотых'
+   weight: 2
+   defense: 1
+   enchantmentCapacity: 60
 
 См. также
 ---------

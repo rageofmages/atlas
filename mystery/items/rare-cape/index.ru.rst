@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63564
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Плащ мага <~:/shapes/cape/>`_
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 4800 золотых
-   * - Вес
-     - 10
-   * - Защита
-     - 8
-   * - Магическая сила
-     - 450
+   id: 63564
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Плащ мага <~:/shapes/cape/>`_'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Маг'
+   baseValue: '4800 золотых'
+   weight: 10
+   defense: 8
+   enchantmentCapacity: 450
 
 См. также
 ---------

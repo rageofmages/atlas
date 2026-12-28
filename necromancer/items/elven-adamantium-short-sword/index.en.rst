@@ -7,39 +7,22 @@ Adamantium Short Sword (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24963
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Short Sword <~:/shapes/short-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 60000 gold
-   * - Weight
-     - 10
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 15–27
-   * - Attack bonus
-     - 20
-   * - Enchantment capacity
-     - 250
-   * - Range
-     - 1
+   id: 24963
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Short Sword <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '60000 gold'
+   weight: 10
+   attackType: 'Blade'
+   physicalDamage: '15–27'
+   attackBonus: 20
+   enchantmentCapacity: 250
+   range: 1
 
 See also
 --------

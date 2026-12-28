@@ -10,20 +10,11 @@ This variant of the `Fire Scroll <~:/items/scroll-fire/>`_ is found in
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. magic-item::
 
-   * - Characteristic
-     - Value
-   * - Spell
-     - `Protection from Fire <~:/spells/protection-from-fire/>`_
-   * - Spell power
-     - 99
-   * - Fire resistance bonus
-     - 49 percentage points
-   * - Range
-     - 8
-   * - Duration
-     - 345.75 game seconds (5532 ticks)
-   * - Identifier
-     - 3600
+   spell: '`Protection from Fire <~:/spells/protection-from-fire/>`_'
+   spellPower: 99
+   fireResistanceBonus: '49 percentage points'
+   range: 8
+   duration: '345.75 game seconds (5532 ticks)'
+   id: 3600

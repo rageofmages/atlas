@@ -7,33 +7,19 @@ Bronze Cuirass (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 6162
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Cuirass <~:/shapes/cuirass/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 63 gold
-   * - Weight
-     - 38
-   * - Defense
-     - 7
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 3
+   id: 6162
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Cuirass <~:/shapes/cuirass/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '63 gold'
+   weight: 38
+   defense: 7
+   absorption: 1
+   enchantmentCapacity: 3
 
 See also
 --------

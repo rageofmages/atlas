@@ -7,19 +7,12 @@ Potion of Body
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3649
-   * - Base value
-     - 1000000 gold
-   * - Weight
-     - 1
-   * - Effect
-     - Body +1
+   id: 3649
+   baseValue: '1000000 gold'
+   weight: 1
+   effect: 'Body +1'
 
 See also
 --------

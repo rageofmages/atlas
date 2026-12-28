@@ -7,33 +7,19 @@ Wood Large Shield (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 33319
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Wood <~:/materials/wood/>`_
-   * - Shape
-     - `Wooden Large Shield <~:/shapes/wooden-large-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 350 gold
-   * - Weight
-     - 22
-   * - Defense
-     - 11
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 40
+   id: 33319
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Wood <~:/materials/wood/>`_'
+   shape: '`Wooden Large Shield <~:/shapes/wooden-large-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '350 gold'
+   weight: 22
+   defense: 11
+   absorption: 1
+   enchantmentCapacity: 40
 
 See also
 --------

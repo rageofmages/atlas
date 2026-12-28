@@ -7,33 +7,19 @@ Adamantium Large Shield (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 25157
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Large Shield <~:/shapes/large-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 84000 gold
-   * - Weight
-     - 48
-   * - Defense
-     - 48
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 150
+   id: 25157
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Large Shield <~:/shapes/large-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '84000 gold'
+   weight: 48
+   defense: 48
+   absorption: 1
+   enchantmentCapacity: 150
 
 See also
 --------

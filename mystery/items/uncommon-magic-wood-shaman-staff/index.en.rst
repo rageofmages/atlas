@@ -7,33 +7,19 @@ Magic Wood Shaman Staff (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 37166
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Magic Wood <~:/materials/magic-wood/>`_
-   * - Shape
-     - `Shaman Staff <~:/shapes/shaman-staff/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Mage
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 6000 gold
-   * - Weight
-     - 8
-   * - Enchantment capacity
-     - 300
-   * - Range
-     - 4
+   id: 37166
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Magic Wood <~:/materials/magic-wood/>`_'
+   shape: '`Shaman Staff <~:/shapes/shaman-staff/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Mage'
+   handling: 'Two-handed'
+   baseValue: '6000 gold'
+   weight: 8
+   enchantmentCapacity: 300
+   range: 4
 
 See also
 --------

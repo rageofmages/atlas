@@ -7,33 +7,19 @@ Adamantium Plate Bracers (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 26998
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Plate Bracers <~:/shapes/plate-bracers/>`_
-   * - Equipment slot
-     - `Bracers <~:/equipment-slots/bracers/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 48000 gold
-   * - Weight
-     - 52
-   * - Defense
-     - 19
-   * - Absorption
-     - 2
-   * - Enchantment capacity
-     - 200
+   id: 26998
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Plate Bracers <~:/shapes/plate-bracers/>`_'
+   equipmentSlot: '`Bracers <~:/equipment-slots/bracers/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '48000 gold'
+   weight: 52
+   defense: 19
+   absorption: 2
+   enchantmentCapacity: 200
 
 See also
 --------

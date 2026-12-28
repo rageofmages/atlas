@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 5642
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Полный шлем <~:/shapes/plate-helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 113 золотых
-   * - Вес
-     - 20
-   * - Защита
-     - 5
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 3
+   id: 5642
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Полный шлем <~:/shapes/plate-helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '113 золотых'
+   weight: 20
+   defense: 5
+   absorption: 1
+   enchantmentCapacity: 3
 
 См. также
 ---------

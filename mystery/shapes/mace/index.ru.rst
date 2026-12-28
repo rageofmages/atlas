@@ -1,31 +1,18 @@
 Булава
 ======
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 9
-   * - Категория
-     - Оружие
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 290 золотых
-   * - Базовый вес
-     - 20
-   * - Базовый физический урон
-     - 26–52
-   * - Базовый бонус к атаке
-     - 2
-   * - Материалы
-     - `Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_
+   id: 9
+   category: 'Оружие'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   handling: 'Одноручный'
+   baseValue: '290 золотых'
+   baseWeight: 20
+   basePhysicalDamage: '26–52'
+   baseAttackBonus: 2
+   materials: '`Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_'
 
 См. также
 ---------

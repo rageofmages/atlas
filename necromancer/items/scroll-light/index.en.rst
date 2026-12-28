@@ -7,18 +7,10 @@ Scroll of Light
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3604
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Light
-   * - Spell power
-     - 50
+   id: 3604
+   baseValue: '1000 gold'
+   weight: 1
+   spell: 'Light'
+   spellPower: 50

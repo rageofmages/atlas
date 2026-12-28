@@ -7,18 +7,10 @@ Elven Scroll of Stone Missile
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3634
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Stone Missile
-   * - Spell power
-     - 100
+   id: 3634
+   baseValue: '1000 gold'
+   weight: 1
+   spell: 'Stone Missile'
+   spellPower: 100

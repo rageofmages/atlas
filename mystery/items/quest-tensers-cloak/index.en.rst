@@ -7,12 +7,7 @@ Tenses's Cloak
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3609
-   * - Weight
-     - 1
+   id: 3609
+   weight: 1

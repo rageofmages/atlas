@@ -7,39 +7,22 @@ Magic Wood Short Bow (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 37172
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Magic Wood <~:/materials/magic-wood/>`_
-   * - Shape
-     - `Short Bow <~:/shapes/short-bow/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 9600 gold
-   * - Weight
-     - 4
-   * - Attack type
-     - Shooting
-   * - Physical damage
-     - 7–14
-   * - Attack bonus
-     - 19
-   * - Enchantment capacity
-     - 300
-   * - Range
-     - 4
+   id: 37172
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Magic Wood <~:/materials/magic-wood/>`_'
+   shape: '`Short Bow <~:/shapes/short-bow/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '9600 gold'
+   weight: 4
+   attackType: 'Shooting'
+   physicalDamage: '7–14'
+   attackBonus: 19
+   enchantmentCapacity: 300
+   range: 4
 
 See also
 --------

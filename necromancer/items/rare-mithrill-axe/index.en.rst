@@ -7,37 +7,21 @@ Mithrill Axe
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 20818
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Axe <~:/shapes/axe/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 22400 gold
-   * - Weight
-     - 18
-   * - Attack type
-     - Axe
-   * - Physical damage
-     - 15–32
-   * - Enchantment capacity
-     - 60
-   * - Range
-     - 1
+   id: 20818
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Axe <~:/shapes/axe/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '22400 gold'
+   weight: 18
+   attackType: 'Axe'
+   physicalDamage: '15–32'
+   enchantmentCapacity: 60
+   range: 1
 
 See also
 --------

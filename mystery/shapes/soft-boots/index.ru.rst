@@ -1,27 +1,16 @@
 Кожаные башмаки
 ===============
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 28
-   * - Категория
-     - Доспех
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Ноги <~:/equipment-slots/feet/>`_
-   * - Базовая стоимость
-     - 100 золотых
-   * - Базовый вес
-     - 15
-   * - Базовая защита
-     - 21
-   * - Материалы
-     - `Кожа <~:/materials/leather/>`_, `прочная кожа <~:/materials/hard-leather/>`_, `драконья кожа <~:/materials/dragon-leather/>`_
+   id: 28
+   category: 'Доспех'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Ноги <~:/equipment-slots/feet/>`_'
+   baseValue: '100 золотых'
+   baseWeight: 15
+   baseDefense: 21
+   materials: '`Кожа <~:/materials/leather/>`_, `прочная кожа <~:/materials/hard-leather/>`_, `драконья кожа <~:/materials/dragon-leather/>`_'
 
 См. также
 ---------

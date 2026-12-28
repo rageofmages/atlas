@@ -7,41 +7,23 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 29039
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Копьё <~:/shapes/pike/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 230400 золотых
-   * - Вес
-     - 39
-   * - Тип атаки
-     - Копьё
-   * - Физический урон
-     - 27–54
-   * - Бонус к атаке
-     - 4
-   * - Защита
-     - 7
-   * - Магическая сила
-     - 400
-   * - Дальность
-     - 1
+   id: 29039
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Копьё <~:/shapes/pike/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '230400 золотых'
+   weight: 39
+   attackType: 'Копьё'
+   physicalDamage: '27–54'
+   attackBonus: 4
+   defense: 7
+   enchantmentCapacity: 400
+   range: 1
 
 См. также
 ---------

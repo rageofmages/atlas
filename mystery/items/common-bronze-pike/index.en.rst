@@ -7,41 +7,23 @@ Bronze Pike (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4367
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Pike <~:/shapes/pike/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 150 gold
-   * - Weight
-     - 10
-   * - Attack type
-     - Pike
-   * - Physical damage
-     - 4–8
-   * - Attack bonus
-     - 1
-   * - Defense
-     - 1
-   * - Enchantment capacity
-     - 3
-   * - Range
-     - 1
+   id: 4367
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Pike <~:/shapes/pike/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '150 gold'
+   weight: 10
+   attackType: 'Pike'
+   physicalDamage: '4–8'
+   attackBonus: 1
+   defense: 1
+   enchantmentCapacity: 3
+   range: 1
 
 See also
 --------

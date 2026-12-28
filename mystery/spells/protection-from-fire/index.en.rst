@@ -10,23 +10,14 @@ on the same target replaces the existing bonus and resets its duration.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. spell::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 5
-   * - Magic school
-     - Fire
-   * - Target
-     - One unit
-   * - Mana cost
-     - 40
-   * - Base range
-     - 5
-   * - Base duration
-     - 30 game seconds (480 ticks)
+   id: 5
+   magicSchool: 'Fire'
+   target: 'One unit'
+   manaCost: 40
+   baseRange: 5
+   baseDuration: '30 game seconds (480 ticks)'
 
 For a cast from the spellbook, spell power is Fire skill plus Mind minus 30,
 clamped to 0–100.

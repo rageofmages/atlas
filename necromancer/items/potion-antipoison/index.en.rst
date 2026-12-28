@@ -7,21 +7,13 @@ Antipoison Potion
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3648
-   * - Base value
-     - 1000000 gold
-   * - Weight
-     - 1
-   * - Effect
-     - Absorption +50
-   * - Duration (game ticks)
-     - 480
+   id: 3648
+   baseValue: '1000000 gold'
+   weight: 1
+   effect: 'Absorption +50'
+   duration: 480
 
 See also
 --------

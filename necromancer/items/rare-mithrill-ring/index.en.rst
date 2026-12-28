@@ -7,31 +7,18 @@ Mithrill Ring (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 21569
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Ring <~:/shapes/ring/>`_
-   * - Equipment slot
-     - `Ring <~:/equipment-slots/ring/>`_
-   * - Required class
-     - Warrior or mage
-   * - Base value
-     - 1600 gold
-   * - Weight
-     - 2
-   * - Defense
-     - 1
-   * - Enchantment capacity
-     - 60
+   id: 21569
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Ring <~:/shapes/ring/>`_'
+   equipmentSlot: '`Ring <~:/equipment-slots/ring/>`_'
+   requiredClass: 'Warrior or mage'
+   baseValue: '1600 gold'
+   weight: 2
+   defense: 1
+   enchantmentCapacity: 60
 
 See also
 --------

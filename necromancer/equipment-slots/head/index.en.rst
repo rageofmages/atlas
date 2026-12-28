@@ -1,15 +1,10 @@
 Head
 ====
 
-.. list-table::
-   :header-rows: 1
+.. equipment-slot::
 
-   * - Characteristic
-     - Value
-   * - Slot identifier
-     - 6
-   * - Available to
-     - Warriors and mages
+   id: 6
+   availableTo: 'Warriors and mages'
 
 Shapes
 ------

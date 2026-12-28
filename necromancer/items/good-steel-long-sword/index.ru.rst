@@ -7,36 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 8644
-   * - Качество
-     - `Хорошее <~:/qualities/good/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Длинный меч <~:/shapes/long-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 14400 золотых
-   * - Вес
-     - 34
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 13–26
-   * - Бонус к атаке
-     - 5
-   * - Магическая сила
-     - 5
-   * - Дальность
-     - 1
+   id: 8644
+   quality: '`Хорошее <~:/qualities/good/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Длинный меч <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '14400 золотых'
+   weight: 34
+   attackType: 'Меч'
+   physicalDamage: '13–26'
+   attackBonus: 5
+   enchantmentCapacity: 5
+   range: 1

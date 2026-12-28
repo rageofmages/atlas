@@ -7,39 +7,22 @@ Bronze Morning Star (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4394
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Morning Star <~:/shapes/morning-star/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 300 gold
-   * - Weight
-     - 11
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 5–11
-   * - Attack bonus
-     - 1
-   * - Enchantment capacity
-     - 6
-   * - Range
-     - 1
+   id: 4394
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Morning Star <~:/shapes/morning-star/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '300 gold'
+   weight: 11
+   attackType: 'Bludgeon'
+   physicalDamage: '5–11'
+   attackBonus: 1
+   enchantmentCapacity: 6
+   range: 1
 
 See also
 --------

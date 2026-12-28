@@ -1,29 +1,17 @@
 Деревянный осадный щит
 ======================
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 9
-   * - Категория
-     - Щит
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Базовая стоимость
-     - 2400 золотых
-   * - Базовый вес
-     - 100
-   * - Базовая защита
-     - 76
-   * - Базовая броня
-     - 1
-   * - Материалы
-     - `Дерево <~:/materials/wood/>`_, `волшебное дерево <~:/materials/magic-wood/>`_
+   id: 9
+   category: 'Щит'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   baseValue: '2400 золотых'
+   baseWeight: 100
+   baseDefense: 76
+   baseAbsorption: 1
+   materials: '`Дерево <~:/materials/wood/>`_, `волшебное дерево <~:/materials/magic-wood/>`_'
 
 См. также
 ---------

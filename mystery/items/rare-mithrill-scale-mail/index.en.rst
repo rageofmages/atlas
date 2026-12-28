@@ -7,31 +7,18 @@ Mithrill Scale Mail
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 22353
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Scale Mail <~:/shapes/scale-mail/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 11200 gold
-   * - Weight
-     - 36
-   * - Defense
-     - 20
-   * - Enchantment capacity
-     - 60
+   id: 22353
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Scale Mail <~:/shapes/scale-mail/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '11200 gold'
+   weight: 36
+   defense: 20
+   enchantmentCapacity: 60
 
 See also
 --------

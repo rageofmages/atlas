@@ -7,31 +7,18 @@ Mage's Low Hat (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 62981
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Low Hat <~:/shapes/low-hat/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 100 gold
-   * - Weight
-     - 4
-   * - Defense
-     - 3
-   * - Enchantment capacity
-     - 150
+   id: 62981
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Low Hat <~:/shapes/low-hat/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Mage'
+   baseValue: '100 gold'
+   weight: 4
+   defense: 3
+   enchantmentCapacity: 150
 
 See also
 --------

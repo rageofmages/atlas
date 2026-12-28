@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63628
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Плащ мага <~:/shapes/cape/>`_
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 9600 золотых
-   * - Вес
-     - 8
-   * - Защита
-     - 9
-   * - Магическая сила
-     - 750
+   id: 63628
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Плащ мага <~:/shapes/cape/>`_'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Маг'
+   baseValue: '9600 золотых'
+   weight: 8
+   defense: 9
+   enchantmentCapacity: 750
 
 См. также
 ---------

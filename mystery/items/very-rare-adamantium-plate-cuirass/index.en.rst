@@ -7,33 +7,19 @@ Adamantium Plate Cuirass (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 26739
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Plate Cuirass <~:/shapes/plate-cuirass/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 112000 gold
-   * - Weight
-     - 130
-   * - Defense
-     - 44
-   * - Absorption
-     - 4
-   * - Enchantment capacity
-     - 200
+   id: 26739
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Plate Cuirass <~:/shapes/plate-cuirass/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '112000 gold'
+   weight: 130
+   defense: 44
+   absorption: 4
+   enchantmentCapacity: 200
 
 See also
 --------

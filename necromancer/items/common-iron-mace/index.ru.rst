@@ -7,37 +7,21 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 265
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Железо <~:/materials/iron/>`_
-   * - Форма
-     - `Булава <~:/shapes/mace/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 290 золотых
-   * - Вес
-     - 20
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 5–10
-   * - Бонус к атаке
-     - 2
-   * - Дальность
-     - 1
+   id: 265
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Железо <~:/materials/iron/>`_'
+   shape: '`Булава <~:/shapes/mace/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '290 золотых'
+   weight: 20
+   attackType: 'Дубина'
+   physicalDamage: '5–10'
+   attackBonus: 2
+   range: 1
 
 См. также
 ---------

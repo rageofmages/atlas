@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 45606
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Прочная кожа <~:/materials/hard-leather/>`_
-   * - Форма
-     - `Кожаный большой щит <~:/shapes/soft-large-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 338 золотых
-   * - Вес
-     - 18
-   * - Защита
-     - 12
-   * - Магическая сила
-     - 2
+   id: 45606
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Прочная кожа <~:/materials/hard-leather/>`_'
+   shape: '`Кожаный большой щит <~:/shapes/soft-large-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '338 золотых'
+   weight: 18
+   defense: 12
+   enchantmentCapacity: 2
 
 См. также
 ---------

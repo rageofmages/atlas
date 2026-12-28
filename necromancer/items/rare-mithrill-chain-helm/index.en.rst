@@ -7,31 +7,18 @@ Mithrill Chain Helm
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 22088
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Chain Helm <~:/shapes/chain-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 4480 gold
-   * - Weight
-     - 12
-   * - Defense
-     - 14
-   * - Enchantment capacity
-     - 60
+   id: 22088
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Chain Helm <~:/shapes/chain-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '4480 gold'
+   weight: 12
+   defense: 14
+   enchantmentCapacity: 60
 
 See also
 --------

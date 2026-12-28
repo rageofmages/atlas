@@ -10,18 +10,10 @@ It casts Fire Arrow once.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. magic-item::
 
-   * - Characteristic
-     - Value
-   * - Spell
-     - `Fire Arrow <~:/spells/fire-arrow/>`_
-   * - Spell power
-     - 10
-   * - Damage
-     - 5–10
-   * - Range
-     - 7
-   * - Identifier
-     - 3600
+   spell: '`Fire Arrow <~:/spells/fire-arrow/>`_'
+   spellPower: 10
+   damage: '5–10'
+   range: 7
+   id: 3600

@@ -7,31 +7,18 @@ Mithrill Amulet (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 21890
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Amulet <~:/shapes/amulet/>`_
-   * - Equipment slot
-     - `Amulet <~:/equipment-slots/amulet/>`_
-   * - Required class
-     - Warrior or mage
-   * - Base value
-     - 4000 gold
-   * - Weight
-     - 3
-   * - Defense
-     - 2
-   * - Enchantment capacity
-     - 100
+   id: 21890
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Amulet <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Amulet <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Warrior or mage'
+   baseValue: '4000 gold'
+   weight: 3
+   defense: 2
+   enchantmentCapacity: 100
 
 See also
 --------

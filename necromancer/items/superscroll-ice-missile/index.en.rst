@@ -7,18 +7,10 @@ Elven Scroll of Ice Missile
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3623
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Ice Missile
-   * - Spell power
-     - 100
+   id: 3623
+   baseValue: '1000 gold'
+   weight: 1
+   spell: 'Ice Missile'
+   spellPower: 100

@@ -7,18 +7,10 @@ Elven Scroll of Haste
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3639
-   * - Base value
-     - 50000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Haste
-   * - Spell power
-     - 100
+   id: 3639
+   baseValue: '50000 gold'
+   weight: 1
+   spell: 'Haste'
+   spellPower: 100

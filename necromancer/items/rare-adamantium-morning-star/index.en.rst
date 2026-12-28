@@ -7,39 +7,22 @@ Adamantium Morning Star
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24906
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Morning Star <~:/shapes/morning-star/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 72000 gold
-   * - Weight
-     - 24
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 20–40
-   * - Attack bonus
-     - 3
-   * - Enchantment capacity
-     - 150
-   * - Range
-     - 1
+   id: 24906
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Morning Star <~:/shapes/morning-star/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '72000 gold'
+   weight: 24
+   attackType: 'Bludgeon'
+   physicalDamage: '20–40'
+   attackBonus: 3
+   enchantmentCapacity: 150
+   range: 1
 
 See also
 --------

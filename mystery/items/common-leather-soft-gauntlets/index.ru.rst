@@ -7,29 +7,17 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 43544
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Кожа <~:/materials/leather/>`_
-   * - Форма
-     - `Кожаные перчатки <~:/shapes/soft-gauntlets/>`_
-   * - Ячейка экипировки
-     - `Кисти рук <~:/equipment-slots/hands/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 1 золотых
-   * - Вес
-     - 2
-   * - Защита
-     - 1
+   id: 43544
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Кожа <~:/materials/leather/>`_'
+   shape: '`Кожаные перчатки <~:/shapes/soft-gauntlets/>`_'
+   equipmentSlot: '`Кисти рук <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Воин'
+   baseValue: '1 золотых'
+   weight: 2
+   defense: 1
 
 См. также
 ---------

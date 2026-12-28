@@ -7,39 +7,22 @@ Mithrill Dagger (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 20802
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Dagger <~:/shapes/dagger/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 3200 gold
-   * - Weight
-     - 3
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 9–13
-   * - Attack bonus
-     - 22
-   * - Enchantment capacity
-     - 60
-   * - Range
-     - 1
+   id: 20802
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Dagger <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '3200 gold'
+   weight: 3
+   attackType: 'Blade'
+   physicalDamage: '9–13'
+   attackBonus: 22
+   enchantmentCapacity: 60
+   range: 1
 
 See also
 --------

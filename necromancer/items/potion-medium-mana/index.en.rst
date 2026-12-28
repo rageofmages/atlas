@@ -7,19 +7,12 @@ Small Potion of Mana
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3657
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Effect
-     - Mana +30
+   id: 3657
+   baseValue: '1000 gold'
+   weight: 1
+   effect: 'Mana +30'
 
 See also
 --------

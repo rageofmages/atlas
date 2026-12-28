@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 22870
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Полные наручи <~:/shapes/plate-bracers/>`_
-   * - Ячейка экипировки
-     - `Наручи <~:/equipment-slots/bracers/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 9600 золотых
-   * - Вес
-     - 24
-   * - Защита
-     - 12
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 60
+   id: 22870
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Полные наручи <~:/shapes/plate-bracers/>`_'
+   equipmentSlot: '`Наручи <~:/equipment-slots/bracers/>`_'
+   requiredClass: 'Воин'
+   baseValue: '9600 золотых'
+   weight: 24
+   defense: 12
+   absorption: 1
+   enchantmentCapacity: 60
 
 См. также
 ---------

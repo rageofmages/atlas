@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 9770
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Полный шлем <~:/shapes/plate-helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 2700 золотых
-   * - Вес
-     - 57
-   * - Защита
-     - 11
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 2
+   id: 9770
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Полный шлем <~:/shapes/plate-helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '2700 золотых'
+   weight: 57
+   defense: 11
+   absorption: 1
+   enchantmentCapacity: 2
 
 См. также
 ---------

@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 47381
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Прочная кожа <~:/materials/hard-leather/>`_
-   * - Форма
-     - `Кожаные наручи <~:/shapes/soft-bracers/>`_
-   * - Ячейка экипировки
-     - `Наручи <~:/equipment-slots/bracers/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 8 золотых
-   * - Вес
-     - 6
-   * - Защита
-     - 2
-   * - Магическая сила
-     - 1
+   id: 47381
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Прочная кожа <~:/materials/hard-leather/>`_'
+   shape: '`Кожаные наручи <~:/shapes/soft-bracers/>`_'
+   equipmentSlot: '`Наручи <~:/equipment-slots/bracers/>`_'
+   requiredClass: 'Воин'
+   baseValue: '8 золотых'
+   weight: 6
+   defense: 2
+   enchantmentCapacity: 1
 
 См. также
 ---------

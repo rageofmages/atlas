@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 13345
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Серебро <~:/materials/silver/>`_
-   * - Форма
-     - `Браслет <~:/shapes/ring/>`_
-   * - Ячейка экипировки
-     - `Браслет <~:/equipment-slots/ring/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 400 золотых
-   * - Вес
-     - 2
-   * - Защита
-     - 1
-   * - Магическая сила
-     - 100
+   id: 13345
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Серебро <~:/materials/silver/>`_'
+   shape: '`Браслет <~:/shapes/ring/>`_'
+   equipmentSlot: '`Браслет <~:/equipment-slots/ring/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '400 золотых'
+   weight: 2
+   defense: 1
+   enchantmentCapacity: 100
 
 См. также
 ---------

@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 64151
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Перчатки мага <~:/shapes/gloves/>`_
-   * - Ячейка экипировки
-     - `Кисти рук <~:/equipment-slots/hands/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 6400 золотых
-   * - Вес
-     - 1
-   * - Защита
-     - 4
-   * - Магическая сила
-     - 750
+   id: 64151
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Перчатки мага <~:/shapes/gloves/>`_'
+   equipmentSlot: '`Кисти рук <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Маг'
+   baseValue: '6400 золотых'
+   weight: 1
+   defense: 4
+   enchantmentCapacity: 750
 
 См. также
 ---------

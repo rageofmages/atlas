@@ -7,37 +7,21 @@ Bronze War Hammer (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4364
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `War Hammer <~:/shapes/war-hammer/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 200 gold
-   * - Weight
-     - 35
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 6–15
-   * - Enchantment capacity
-     - 3
-   * - Range
-     - 1
+   id: 4364
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`War Hammer <~:/shapes/war-hammer/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '200 gold'
+   weight: 35
+   attackType: 'Bludgeon'
+   physicalDamage: '6–15'
+   enchantmentCapacity: 3
+   range: 1
 
 See also
 --------

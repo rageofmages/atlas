@@ -7,31 +7,18 @@ Mage's Cape (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63596
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Cape <~:/shapes/cape/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 12000 gold
-   * - Weight
-     - 10
-   * - Defense
-     - 10
-   * - Enchantment capacity
-     - 600
+   id: 63596
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Cape <~:/shapes/cape/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Mage'
+   baseValue: '12000 gold'
+   weight: 10
+   defense: 10
+   enchantmentCapacity: 600
 
 See also
 --------

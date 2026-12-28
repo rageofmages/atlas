@@ -7,31 +7,18 @@ Bronze Helm (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 5638
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Helm <~:/shapes/helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 43 gold
-   * - Weight
-     - 10
-   * - Defense
-     - 4
-   * - Enchantment capacity
-     - 3
+   id: 5638
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Helm <~:/shapes/helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '43 gold'
+   weight: 10
+   defense: 4
+   enchantmentCapacity: 3
 
 See also
 --------

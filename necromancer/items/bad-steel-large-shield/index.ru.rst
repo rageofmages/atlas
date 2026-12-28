@@ -7,30 +7,16 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 8869
-   * - Качество
-     - `Плохое <~:/qualities/bad/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Большой щит <~:/shapes/large-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 12600 золотых
-   * - Вес
-     - 62
-   * - Защита
-     - 29
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 3
+   id: 8869
+   quality: '`Плохое <~:/qualities/bad/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Большой щит <~:/shapes/large-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '12600 золотых'
+   weight: 62
+   defense: 29
+   absorption: 1
+   enchantmentCapacity: 3

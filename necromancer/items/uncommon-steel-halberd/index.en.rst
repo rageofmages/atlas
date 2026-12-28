@@ -7,39 +7,22 @@ Steel Halberd
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8496
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Halberd <~:/shapes/halberd/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 4800 gold
-   * - Weight
-     - 50
-   * - Attack type
-     - Pike
-   * - Physical damage
-     - 9–19
-   * - Defense
-     - 4
-   * - Enchantment capacity
-     - 2
-   * - Range
-     - 1
+   id: 8496
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Halberd <~:/shapes/halberd/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '4800 gold'
+   weight: 50
+   attackType: 'Pike'
+   physicalDamage: '9–19'
+   defense: 4
+   enchantmentCapacity: 2
+   range: 1
 
 See also
 --------

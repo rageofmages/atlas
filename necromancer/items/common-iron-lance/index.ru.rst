@@ -7,37 +7,21 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 273
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Железо <~:/materials/iron/>`_
-   * - Форма
-     - `Пика <~:/shapes/lance/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 1600 золотых
-   * - Вес
-     - 60
-   * - Тип атаки
-     - Копьё
-   * - Физический урон
-     - 7–14
-   * - Защита
-     - 3
-   * - Дальность
-     - 1
+   id: 273
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Железо <~:/materials/iron/>`_'
+   shape: '`Пика <~:/shapes/lance/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '1600 золотых'
+   weight: 60
+   attackType: 'Копьё'
+   physicalDamage: '7–14'
+   defense: 3
+   range: 1
 
 См. также
 ---------

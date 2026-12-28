@@ -7,33 +7,19 @@ Mithrill Plate Helm
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 22090
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Plate Helm <~:/shapes/plate-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 14400 gold
-   * - Weight
-     - 24
-   * - Defense
-     - 17
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 60
+   id: 22090
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Plate Helm <~:/shapes/plate-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '14400 gold'
+   weight: 24
+   defense: 17
+   absorption: 1
+   enchantmentCapacity: 60
 
 See also
 --------

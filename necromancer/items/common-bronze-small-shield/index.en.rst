@@ -7,33 +7,19 @@ Bronze Small Shield (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4610
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Small Shield <~:/shapes/small-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 113 gold
-   * - Weight
-     - 10
-   * - Defense
-     - 9
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 3
+   id: 4610
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Small Shield <~:/shapes/small-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '113 gold'
+   weight: 10
+   defense: 9
+   absorption: 1
+   enchantmentCapacity: 3
 
 See also
 --------

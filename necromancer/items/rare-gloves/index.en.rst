@@ -7,31 +7,18 @@ Mage's Gloves (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 64087
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Gloves <~:/shapes/gloves/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 3200 gold
-   * - Weight
-     - 1
-   * - Defense
-     - 3
-   * - Enchantment capacity
-     - 450
+   id: 64087
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Gloves <~:/shapes/gloves/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Mage'
+   baseValue: '3200 gold'
+   weight: 1
+   defense: 3
+   enchantmentCapacity: 450
 
 See also
 --------

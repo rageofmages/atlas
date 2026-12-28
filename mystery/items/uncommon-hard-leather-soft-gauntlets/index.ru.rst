@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 47672
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Прочная кожа <~:/materials/hard-leather/>`_
-   * - Форма
-     - `Кожаные перчатки <~:/shapes/soft-gauntlets/>`_
-   * - Ячейка экипировки
-     - `Кисти рук <~:/equipment-slots/hands/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 16 золотых
-   * - Вес
-     - 4
-   * - Защита
-     - 2
-   * - Магическая сила
-     - 2
+   id: 47672
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Прочная кожа <~:/materials/hard-leather/>`_'
+   shape: '`Кожаные перчатки <~:/shapes/soft-gauntlets/>`_'
+   equipmentSlot: '`Кисти рук <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Воин'
+   baseValue: '16 золотых'
+   weight: 4
+   defense: 2
+   enchantmentCapacity: 2
 
 См. также
 ---------

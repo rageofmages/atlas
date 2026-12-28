@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 13602
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Серебро <~:/materials/silver/>`_
-   * - Форма
-     - `Амулет <~:/shapes/amulet/>`_
-   * - Ячейка экипировки
-     - `Амулет <~:/equipment-slots/amulet/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 800 золотых
-   * - Вес
-     - 4
-   * - Защита
-     - 1
-   * - Магическая сила
-     - 100
+   id: 13602
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Серебро <~:/materials/silver/>`_'
+   shape: '`Амулет <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Амулет <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '800 золотых'
+   weight: 4
+   defense: 1
+   enchantmentCapacity: 100
 
 См. также
 ---------

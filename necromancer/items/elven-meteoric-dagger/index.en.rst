@@ -7,39 +7,22 @@ Meteoric Dagger (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29058
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Dagger <~:/shapes/dagger/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 80000 gold
-   * - Weight
-     - 8
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 15–23
-   * - Attack bonus
-     - 50
-   * - Enchantment capacity
-     - 500
-   * - Range
-     - 1
+   id: 29058
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Dagger <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '80000 gold'
+   weight: 8
+   attackType: 'Blade'
+   physicalDamage: '15–23'
+   attackBonus: 50
+   enchantmentCapacity: 500
+   range: 1
 
 See also
 --------

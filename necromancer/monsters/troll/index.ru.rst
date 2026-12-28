@@ -23,12 +23,12 @@
 Характеристики
 --------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
 
 Скрытые характеристики
 ----------------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
    :type: hidden
 
 Поведение
@@ -40,21 +40,19 @@
 Награда
 -------
 
-.. list-table::
-   :header-rows: 1
+.. monster-loot::
 
-   * - Уровень
-     - 1
-     - 2
-     - 3
-     - 4
-     - 5
-   * - Золото при подборе мешка
-     - 0 или 600–1500
-     - 0 или 4200–10230
-     - 0 или 29400–69800
-     - 0 или 140269–271333
-     - 0 или 551877–682927
+   levels:
+     - level: 1
+       gold: '0 или 600–1500'
+     - level: 2
+       gold: '0 или 4200–10230'
+     - level: 3
+       gold: '0 или 29400–69800'
+     - level: 4
+       gold: '0 или 140269–271333'
+     - level: 5
+       gold: '0 или 551877–682927'
 
 Встречи в кампании
 ------------------

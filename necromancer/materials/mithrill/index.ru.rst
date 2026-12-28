@@ -1,7 +1,7 @@
 Мифрил
 ======
 
-.. material-characteristics:: ./characteristics.yaml
+.. material:: ./characteristics.yaml
 
 См. также
 ---------

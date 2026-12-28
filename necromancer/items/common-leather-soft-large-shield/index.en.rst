@@ -7,29 +7,17 @@ Leather Large Shield (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 41478
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Leather <~:/materials/leather/>`_
-   * - Shape
-     - `Soft Large Shield <~:/shapes/soft-large-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 11 gold
-   * - Weight
-     - 8
-   * - Defense
-     - 5
+   id: 41478
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Leather <~:/materials/leather/>`_'
+   shape: '`Soft Large Shield <~:/shapes/soft-large-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '11 gold'
+   weight: 8
+   defense: 5
 
 See also
 --------

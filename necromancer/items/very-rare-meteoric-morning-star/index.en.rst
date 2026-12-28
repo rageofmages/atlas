@@ -7,36 +7,19 @@ Meteoric Morning Star
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29034
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Morning Star <~:/shapes/morning-star/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 600000 gold
-   * - Weight
-     - 39
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 31–60
-   * - Attack bonus
-     - 4
-   * - Enchantment capacity
-     - 400
-   * - Range
-     - 1
+   id: 29034
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Morning Star <~:/shapes/morning-star/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '600000 gold'
+   weight: 39
+   attackType: 'Bludgeon'
+   physicalDamage: '31–60'
+   attackBonus: 4
+   enchantmentCapacity: 400
+   range: 1

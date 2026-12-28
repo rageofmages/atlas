@@ -7,31 +7,18 @@ Adamantium Amulet (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 25986
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Amulet <~:/shapes/amulet/>`_
-   * - Equipment slot
-     - `Amulet <~:/equipment-slots/amulet/>`_
-   * - Required class
-     - Warrior or mage
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 5
-   * - Defense
-     - 3
-   * - Enchantment capacity
-     - 250
+   id: 25986
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Amulet <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Amulet <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Warrior or mage'
+   baseValue: '10000 gold'
+   weight: 5
+   defense: 3
+   enchantmentCapacity: 250
 
 See also
 --------

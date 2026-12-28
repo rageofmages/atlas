@@ -7,31 +7,18 @@ Mage's Shoes (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 64539
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Shoes <~:/shapes/shoes/>`_
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 3
-   * - Defense
-     - 3
-   * - Enchantment capacity
-     - 150
+   id: 64539
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Shoes <~:/shapes/shoes/>`_'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Mage'
+   baseValue: '1000 gold'
+   weight: 3
+   defense: 3
+   enchantmentCapacity: 150
 
 See also
 --------

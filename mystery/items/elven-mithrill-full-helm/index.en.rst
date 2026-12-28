@@ -7,31 +7,18 @@ Mithrill Full Helm (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 22153
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Full Helm <~:/shapes/full-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 9000 gold
-   * - Weight
-     - 15
-   * - Defense
-     - 17
-   * - Enchantment capacity
-     - 100
+   id: 22153
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Full Helm <~:/shapes/full-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '9000 gold'
+   weight: 15
+   defense: 17
+   enchantmentCapacity: 100
 
 See also
 --------

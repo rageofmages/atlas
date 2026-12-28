@@ -7,19 +7,12 @@ Fire Scroll
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3600
-   * - Base value
-     - 3000 gold
-   * - Weight
-     - 1
-   * - Magic school
-     - Fire
+   id: 3600
+   baseValue: '3000 gold'
+   weight: 1
+   magicSchool: 'Fire'
 
 See also
 --------

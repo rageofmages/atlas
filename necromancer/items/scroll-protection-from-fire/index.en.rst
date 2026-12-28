@@ -7,18 +7,10 @@ Scroll of Protection from Fire
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3593
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - `Protection from Fire <~:/spells/protection-from-fire/>`_
-   * - Spell power
-     - 50
+   id: 3593
+   baseValue: '1000 gold'
+   weight: 1
+   spell: '`Protection from Fire <~:/spells/protection-from-fire/>`_'
+   spellPower: 50

@@ -7,33 +7,19 @@ Meteoric Plate Boots
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 31870
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Plate Boots <~:/shapes/plate-boots/>`_
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 400000 gold
-   * - Weight
-     - 98
-   * - Defense
-     - 33
-   * - Absorption
-     - 2
-   * - Enchantment capacity
-     - 400
+   id: 31870
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Plate Boots <~:/shapes/plate-boots/>`_'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '400000 gold'
+   weight: 98
+   defense: 33
+   absorption: 2
+   enchantmentCapacity: 400
 
 See also
 --------

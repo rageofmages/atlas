@@ -7,39 +7,22 @@ Mithrill Dagger (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 20866
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Dagger <~:/shapes/dagger/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 6400 gold
-   * - Weight
-     - 3
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 9–14
-   * - Attack bonus
-     - 30
-   * - Enchantment capacity
-     - 100
-   * - Range
-     - 1
+   id: 20866
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Dagger <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '6400 gold'
+   weight: 3
+   attackType: 'Blade'
+   physicalDamage: '9–14'
+   attackBonus: 30
+   enchantmentCapacity: 100
+   range: 1
 
 See also
 --------

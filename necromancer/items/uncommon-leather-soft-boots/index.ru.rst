@@ -7,29 +7,17 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 44092
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Кожа <~:/materials/leather/>`_
-   * - Форма
-     - `Кожаные башмаки <~:/shapes/soft-boots/>`_
-   * - Ячейка экипировки
-     - `Ноги <~:/equipment-slots/feet/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 2 золотых
-   * - Вес
-     - 3
-   * - Защита
-     - 2
+   id: 44092
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Кожа <~:/materials/leather/>`_'
+   shape: '`Кожаные башмаки <~:/shapes/soft-boots/>`_'
+   equipmentSlot: '`Ноги <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Воин'
+   baseValue: '2 золотых'
+   weight: 3
+   defense: 2
 
 См. также
 ---------

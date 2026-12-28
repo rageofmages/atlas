@@ -7,29 +7,17 @@ Leather Helm (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 42503
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Leather <~:/materials/leather/>`_
-   * - Shape
-     - `Soft Helm <~:/shapes/soft-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 1 gold
-   * - Weight
-     - 4
-   * - Defense
-     - 1
+   id: 42503
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Leather <~:/materials/leather/>`_'
+   shape: '`Soft Helm <~:/shapes/soft-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '1 gold'
+   weight: 4
+   defense: 1
 
 See also
 --------

@@ -7,31 +7,18 @@ Bronze Scale Gauntlets (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 6714
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Scale Gauntlets <~:/shapes/scale-gauntlets/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 100 gold
-   * - Weight
-     - 6
-   * - Defense
-     - 3
-   * - Enchantment capacity
-     - 6
+   id: 6714
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Scale Gauntlets <~:/shapes/scale-gauntlets/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '100 gold'
+   weight: 6
+   defense: 3
+   enchantmentCapacity: 6
 
 See also
 --------

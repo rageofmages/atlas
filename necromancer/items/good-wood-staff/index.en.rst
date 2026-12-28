@@ -7,30 +7,16 @@ Wood Necromancers Staff
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 33229
-   * - Quality
-     - `Good <~:/qualities/good/>`_
-   * - Material
-     - `Wood <~:/materials/wood/>`_
-   * - Shape
-     - `Staff <~:/shapes/staff/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Mage
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 1333 gold
-   * - Weight
-     - 7
-   * - Enchantment capacity
-     - 100
-   * - Range
-     - 6
+   id: 33229
+   quality: '`Good <~:/qualities/good/>`_'
+   material: '`Wood <~:/materials/wood/>`_'
+   shape: '`Staff <~:/shapes/staff/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Mage'
+   handling: 'Two-handed'
+   baseValue: '1333 gold'
+   weight: 7
+   enchantmentCapacity: 100
+   range: 6

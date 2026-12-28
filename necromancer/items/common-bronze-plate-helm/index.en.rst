@@ -7,33 +7,19 @@ Bronze Plate Helm (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 5642
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Plate Helm <~:/shapes/plate-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 113 gold
-   * - Weight
-     - 20
-   * - Defense
-     - 5
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 3
+   id: 5642
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Plate Helm <~:/shapes/plate-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '113 gold'
+   weight: 20
+   defense: 5
+   absorption: 1
+   enchantmentCapacity: 3
 
 See also
 --------

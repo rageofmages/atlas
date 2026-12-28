@@ -7,17 +7,11 @@ Book of Fire Magic
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3605
-   * - Weight
-     - 1
-   * - Magic school
-     - Fire
+   id: 3605
+   weight: 1
+   magicSchool: 'Fire'
 
 See also
 --------

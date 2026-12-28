@@ -7,12 +7,7 @@ Lord's Plate Bracers
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3632
-   * - Weight
-     - 1
+   id: 3632
+   weight: 1

@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 47640
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Прочная кожа <~:/materials/hard-leather/>`_
-   * - Форма
-     - `Кожаные перчатки <~:/shapes/soft-gauntlets/>`_
-   * - Ячейка экипировки
-     - `Кисти рук <~:/equipment-slots/hands/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 8 золотых
-   * - Вес
-     - 3
-   * - Защита
-     - 1
-   * - Магическая сила
-     - 1
+   id: 47640
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Прочная кожа <~:/materials/hard-leather/>`_'
+   shape: '`Кожаные перчатки <~:/shapes/soft-gauntlets/>`_'
+   equipmentSlot: '`Кисти рук <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Воин'
+   baseValue: '8 золотых'
+   weight: 3
+   defense: 1
+   enchantmentCapacity: 1
 
 См. также
 ---------

@@ -7,35 +7,20 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 268
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Железо <~:/materials/iron/>`_
-   * - Форма
-     - `Боевой молот <~:/shapes/war-hammer/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 800 золотых
-   * - Вес
-     - 70
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 8–21
-   * - Дальность
-     - 1
+   id: 268
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Железо <~:/materials/iron/>`_'
+   shape: '`Боевой молот <~:/shapes/war-hammer/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '800 золотых'
+   weight: 70
+   attackType: 'Дубина'
+   physicalDamage: '8–21'
+   range: 1
 
 См. также
 ---------

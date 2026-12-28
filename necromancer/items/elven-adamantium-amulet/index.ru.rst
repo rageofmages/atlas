@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 25986
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Амулет <~:/shapes/amulet/>`_
-   * - Ячейка экипировки
-     - `Амулет <~:/equipment-slots/amulet/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 24000 золотых
-   * - Вес
-     - 5
-   * - Защита
-     - 3
-   * - Магическая сила
-     - 250
+   id: 25986
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Амулет <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Амулет <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '24000 золотых'
+   weight: 5
+   defense: 3
+   enchantmentCapacity: 250
 
 См. также
 ---------

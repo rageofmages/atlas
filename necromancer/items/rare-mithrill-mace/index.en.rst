@@ -7,39 +7,22 @@ Mithrill Mace
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 20809
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Mace <~:/shapes/mace/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 9280 gold
-   * - Weight
-     - 12
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 13–26
-   * - Attack bonus
-     - 4
-   * - Enchantment capacity
-     - 60
-   * - Range
-     - 1
+   id: 20809
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Mace <~:/shapes/mace/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '9280 gold'
+   weight: 12
+   attackType: 'Bludgeon'
+   physicalDamage: '13–26'
+   attackBonus: 4
+   enchantmentCapacity: 60
+   range: 1
 
 See also
 --------

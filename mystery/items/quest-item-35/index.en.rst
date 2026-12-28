@@ -7,12 +7,7 @@ Amulet
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3619
-   * - Weight
-     - 1
+   id: 3619
+   weight: 1

@@ -7,18 +7,10 @@ Scroll of Stone Curse
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3607
-   * - Base value
-     - 100000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Stone Curse
-   * - Spell power
-     - 50
+   id: 3607
+   baseValue: '100000 gold'
+   weight: 1
+   spell: 'Stone Curse'
+   spellPower: 50

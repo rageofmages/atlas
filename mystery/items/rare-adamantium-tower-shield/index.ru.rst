@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 25160
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Осадный щит <~:/shapes/tower-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 256000 золотых
-   * - Вес
-     - 120
-   * - Защита
-     - 60
-   * - Броня
-     - 3
-   * - Магическая сила
-     - 150
+   id: 25160
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Осадный щит <~:/shapes/tower-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '256000 золотых'
+   weight: 120
+   defense: 60
+   absorption: 3
+   enchantmentCapacity: 150
 
 См. также
 ---------

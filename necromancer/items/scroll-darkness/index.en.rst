@@ -7,18 +7,10 @@ Scroll of Darkness
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3603
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Darkness
-   * - Spell power
-     - 50
+   id: 3603
+   baseValue: '1000 gold'
+   weight: 1
+   spell: 'Darkness'
+   spellPower: 50

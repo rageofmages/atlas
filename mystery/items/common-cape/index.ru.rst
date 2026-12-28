@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63500
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Плащ мага <~:/shapes/cape/>`_
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 1200 золотых
-   * - Вес
-     - 8
-   * - Защита
-     - 6
-   * - Магическая сила
-     - 150
+   id: 63500
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Плащ мага <~:/shapes/cape/>`_'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Маг'
+   baseValue: '1200 золотых'
+   weight: 8
+   defense: 6
+   enchantmentCapacity: 150
 
 См. также
 ---------

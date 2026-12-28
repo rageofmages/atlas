@@ -7,34 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 24908
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Боевой молот <~:/shapes/war-hammer/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 96000 золотых
-   * - Вес
-     - 84
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 25–66
-   * - Магическая сила
-     - 150
-   * - Дальность
-     - 1
+   id: 24908
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Боевой молот <~:/shapes/war-hammer/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '96000 золотых'
+   weight: 84
+   attackType: 'Дубина'
+   physicalDamage: '25–66'
+   enchantmentCapacity: 150
+   range: 1

@@ -7,18 +7,10 @@ Elven Scroll of Protection from Water
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3626
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Protection from Water
-   * - Spell power
-     - 100
+   id: 3626
+   baseValue: '10000 gold'
+   weight: 1
+   spell: 'Protection from Water'
+   spellPower: 100

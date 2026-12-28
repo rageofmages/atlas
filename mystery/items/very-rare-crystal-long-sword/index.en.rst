@@ -7,39 +7,22 @@ Crystal Long Sword
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 57700
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Crystal <~:/materials/crystal/>`_
-   * - Shape
-     - `Long Sword <~:/shapes/long-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 480000 gold
-   * - Weight
-     - 52
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 29–58
-   * - Attack bonus
-     - 16
-   * - Enchantment capacity
-     - 600
-   * - Range
-     - 1
+   id: 57700
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Crystal <~:/materials/crystal/>`_'
+   shape: '`Long Sword <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '480000 gold'
+   weight: 52
+   attackType: 'Blade'
+   physicalDamage: '29–58'
+   attackBonus: 16
+   enchantmentCapacity: 600
+   range: 1
 
 See also
 --------

@@ -7,21 +7,13 @@ Potion of Health Regeneration
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3590
-   * - Base value
-     - 50 gold
-   * - Weight
-     - 1
-   * - Effect
-     - Life regeneration +100
-   * - Duration (game ticks)
-     - 960
+   id: 3590
+   baseValue: '50 gold'
+   weight: 1
+   effect: 'Life regeneration +100'
+   duration: 960
 
 See also
 --------

@@ -10,12 +10,7 @@ of Death to the bandits to get the notes without a fight.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3662
-   * - Weight
-     - 1
+   id: 3662
+   weight: 1

@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 45603
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Прочная кожа <~:/materials/hard-leather/>`_
-   * - Форма
-     - `Кожаный малый щит <~:/shapes/soft-small-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 88 золотых
-   * - Вес
-     - 9
-   * - Защита
-     - 9
-   * - Магическая сила
-     - 2
+   id: 45603
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Прочная кожа <~:/materials/hard-leather/>`_'
+   shape: '`Кожаный малый щит <~:/shapes/soft-small-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '88 золотых'
+   weight: 9
+   defense: 9
+   enchantmentCapacity: 2
 
 См. также
 ---------

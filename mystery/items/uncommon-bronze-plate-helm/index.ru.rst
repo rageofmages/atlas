@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 5674
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Полный шлем <~:/shapes/plate-helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 225 золотых
-   * - Вес
-     - 22
-   * - Защита
-     - 6
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 6
+   id: 5674
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Полный шлем <~:/shapes/plate-helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '225 золотых'
+   weight: 22
+   defense: 6
+   absorption: 1
+   enchantmentCapacity: 6
 
 См. также
 ---------

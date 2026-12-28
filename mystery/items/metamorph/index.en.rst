@@ -10,12 +10,7 @@ the Metamorph to turn ogres into turtles.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3617
-   * - Weight
-     - 1
+   id: 3617
+   weight: 1

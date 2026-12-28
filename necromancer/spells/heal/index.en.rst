@@ -12,23 +12,14 @@ above zero.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. spell::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24
-   * - Magic school
-     - Astral
-   * - Target
-     - One unit
-   * - Mana cost
-     - 5
-   * - Base range
-     - 6
-   * - Base healing
-     - 9–16
+   id: 24
+   magicSchool: 'Astral'
+   target: 'One unit'
+   manaCost: 5
+   baseRange: 6
+   baseHealing: '9–16'
 
 For a cast from the spellbook, spell power is Astral skill plus Mind
 minus 30, clamped to 0–255.

@@ -7,19 +7,12 @@ Great Potion of Healing
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3592
-   * - Base value
-     - 3000 gold
-   * - Weight
-     - 1
-   * - Effect
-     - Life +100
+   id: 3592
+   baseValue: '3000 gold'
+   weight: 1
+   effect: 'Life +100'
 
 See also
 --------

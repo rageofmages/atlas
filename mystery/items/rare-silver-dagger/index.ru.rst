@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 12610
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Серебро <~:/materials/silver/>`_
-   * - Форма
-     - `Кинжал <~:/shapes/dagger/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 1600 золотых
-   * - Вес
-     - 4
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 4–6
-   * - Бонус к атаке
-     - 14
-   * - Магическая сила
-     - 150
-   * - Дальность
-     - 1
+   id: 12610
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Серебро <~:/materials/silver/>`_'
+   shape: '`Кинжал <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '1600 золотых'
+   weight: 4
+   attackType: 'Меч'
+   physicalDamage: '4–6'
+   attackBonus: 14
+   enchantmentCapacity: 150
+   range: 1
 
 См. также
 ---------

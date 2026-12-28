@@ -7,30 +7,16 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 22738
-   * - Качество
-     - `Хорошее <~:/qualities/good/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Кираса <~:/shapes/cuirass/>`_
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 16000 золотых
-   * - Вес
-     - 49
-   * - Защита
-     - 31
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 100
+   id: 22738
+   quality: '`Хорошее <~:/qualities/good/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Кираса <~:/shapes/cuirass/>`_'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Воин'
+   baseValue: '16000 золотых'
+   weight: 49
+   defense: 31
+   absorption: 1
+   enchantmentCapacity: 100

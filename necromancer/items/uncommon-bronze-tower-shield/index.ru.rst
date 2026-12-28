@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 4648
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Осадный щит <~:/shapes/tower-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 1600 золотых
-   * - Вес
-     - 55
-   * - Защита
-     - 16
-   * - Броня
-     - 2
-   * - Магическая сила
-     - 6
+   id: 4648
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Осадный щит <~:/shapes/tower-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '1600 золотых'
+   weight: 55
+   defense: 16
+   absorption: 2
+   enchantmentCapacity: 6
 
 См. также
 ---------

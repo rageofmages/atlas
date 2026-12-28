@@ -7,41 +7,23 @@ Bronze Pike (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4399
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Pike <~:/shapes/pike/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 300 gold
-   * - Weight
-     - 11
-   * - Attack type
-     - Pike
-   * - Physical damage
-     - 5–9
-   * - Attack bonus
-     - 1
-   * - Defense
-     - 1
-   * - Enchantment capacity
-     - 6
-   * - Range
-     - 1
+   id: 4399
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Pike <~:/shapes/pike/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '300 gold'
+   weight: 11
+   attackType: 'Pike'
+   physicalDamage: '5–9'
+   attackBonus: 1
+   defense: 1
+   enchantmentCapacity: 6
+   range: 1
 
 See also
 --------

@@ -3,7 +3,7 @@
 
 Игра использует это значение для одежды мага, у которой нет отдельного материала.
 
-.. material-characteristics:: ./characteristics.yaml
+.. material:: ./characteristics.yaml
 
 См. также
 ---------

@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 8488
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Шипованная дубина <~:/shapes/spiked-club/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 384 золотых
-   * - Вес
-     - 14
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 5–11
-   * - Бонус к атаке
-     - 1
-   * - Магическая сила
-     - 2
-   * - Дальность
-     - 1
+   id: 8488
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Шипованная дубина <~:/shapes/spiked-club/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '384 золотых'
+   weight: 14
+   attackType: 'Дубина'
+   physicalDamage: '5–11'
+   attackBonus: 1
+   enchantmentCapacity: 2
+   range: 1
 
 См. также
 ---------

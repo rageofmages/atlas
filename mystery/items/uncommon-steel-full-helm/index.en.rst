@@ -7,31 +7,18 @@ Steel Full Helm
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 9769
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Full Helm <~:/shapes/full-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 1350 gold
-   * - Weight
-     - 43
-   * - Defense
-     - 10
-   * - Enchantment capacity
-     - 2
+   id: 9769
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Full Helm <~:/shapes/full-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '1350 gold'
+   weight: 43
+   defense: 10
+   enchantmentCapacity: 2
 
 See also
 --------

@@ -7,33 +7,19 @@ Bronze Cuirass (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 6194
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Cuirass <~:/shapes/cuirass/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 125 gold
-   * - Weight
-     - 41
-   * - Defense
-     - 9
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 6
+   id: 6194
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Cuirass <~:/shapes/cuirass/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '125 gold'
+   weight: 41
+   defense: 9
+   absorption: 1
+   enchantmentCapacity: 6
 
 See also
 --------

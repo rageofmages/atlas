@@ -7,12 +7,7 @@ Lost Sword
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3628
-   * - Weight
-     - 1
+   id: 3628
+   weight: 1

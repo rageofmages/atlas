@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 24905
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Булава <~:/shapes/mace/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 23200 золотых
-   * - Вес
-     - 24
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 16–33
-   * - Бонус к атаке
-     - 6
-   * - Магическая сила
-     - 150
-   * - Дальность
-     - 1
+   id: 24905
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Булава <~:/shapes/mace/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '23200 золотых'
+   weight: 24
+   attackType: 'Дубина'
+   physicalDamage: '16–33'
+   attackBonus: 6
+   enchantmentCapacity: 150
+   range: 1
 
 См. также
 ---------

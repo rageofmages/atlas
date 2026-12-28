@@ -4,21 +4,13 @@ Sonic Beam
 Sonic bats (``Bat_Sonic``) and succubi (``Succubus``) are equipped with this weapon.
 The game excludes it from their loot.
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 24
-   * - Category
-     - Special weapon
-   * - Base physical damage
-     - 2–4
-   * - Base attack bonus
-     - 5
-   * - Range
-     - 4
+   id: 24
+   category: 'Special weapon'
+   basePhysicalDamage: '2–4'
+   baseAttackBonus: 5
+   range: 4
 
 See also
 --------

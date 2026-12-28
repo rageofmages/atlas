@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 37412
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Волшебное дерево <~:/materials/magic-wood/>`_
-   * - Форма
-     - `Деревянный малый щит <~:/shapes/wooden-small-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 4200 золотых
-   * - Вес
-     - 15
-   * - Защита
-     - 24
-   * - Магическая сила
-     - 300
+   id: 37412
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Волшебное дерево <~:/materials/magic-wood/>`_'
+   shape: '`Деревянный малый щит <~:/shapes/wooden-small-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '4200 золотых'
+   weight: 15
+   defense: 24
+   enchantmentCapacity: 300
 
 См. также
 ---------

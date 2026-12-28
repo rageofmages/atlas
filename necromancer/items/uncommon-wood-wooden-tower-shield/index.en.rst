@@ -7,33 +7,19 @@ Wood Tower Shield
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 33321
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Wood <~:/materials/wood/>`_
-   * - Shape
-     - `Wooden Tower Shield <~:/shapes/wooden-tower-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 800 gold
-   * - Weight
-     - 55
-   * - Defense
-     - 14
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 40
+   id: 33321
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Wood <~:/materials/wood/>`_'
+   shape: '`Wooden Tower Shield <~:/shapes/wooden-tower-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '800 gold'
+   weight: 55
+   defense: 14
+   absorption: 1
+   enchantmentCapacity: 40
 
 See also
 --------

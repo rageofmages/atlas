@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 13377
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Серебро <~:/materials/silver/>`_
-   * - Форма
-     - `Браслет <~:/shapes/ring/>`_
-   * - Ячейка экипировки
-     - `Браслет <~:/equipment-slots/ring/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 800 золотых
-   * - Вес
-     - 3
-   * - Защита
-     - 1
-   * - Магическая сила
-     - 150
+   id: 13377
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Серебро <~:/materials/silver/>`_'
+   shape: '`Браслет <~:/shapes/ring/>`_'
+   equipmentSlot: '`Браслет <~:/equipment-slots/ring/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '800 золотых'
+   weight: 3
+   defense: 1
+   enchantmentCapacity: 150
 
 См. также
 ---------

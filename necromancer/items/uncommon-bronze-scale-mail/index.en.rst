@@ -7,31 +7,18 @@ Bronze Scale Mail
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 5937
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Scale Mail <~:/shapes/scale-mail/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 175 gold
-   * - Weight
-     - 33
-   * - Defense
-     - 7
-   * - Enchantment capacity
-     - 6
+   id: 5937
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Scale Mail <~:/shapes/scale-mail/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '175 gold'
+   weight: 33
+   defense: 7
+   enchantmentCapacity: 6
 
 See also
 --------

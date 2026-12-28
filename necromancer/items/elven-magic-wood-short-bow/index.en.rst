@@ -7,39 +7,22 @@ Magic Wood Short Bow (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 37268
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Magic Wood <~:/materials/magic-wood/>`_
-   * - Shape
-     - `Short Bow <~:/shapes/short-bow/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 38400 gold
-   * - Weight
-     - 4
-   * - Attack type
-     - Shooting
-   * - Physical damage
-     - 9–18
-   * - Attack bonus
-     - 32
-   * - Enchantment capacity
-     - 750
-   * - Range
-     - 4
+   id: 37268
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Magic Wood <~:/materials/magic-wood/>`_'
+   shape: '`Short Bow <~:/shapes/short-bow/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '38400 gold'
+   weight: 4
+   attackType: 'Shooting'
+   physicalDamage: '9–18'
+   attackBonus: 32
+   enchantmentCapacity: 750
+   range: 4
 
 See also
 --------

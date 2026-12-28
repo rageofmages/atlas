@@ -7,39 +7,22 @@ Mithrill Long Sword (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 20868
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Long Sword <~:/shapes/long-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 38400 gold
-   * - Weight
-     - 10
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 15–30
-   * - Attack bonus
-     - 9
-   * - Enchantment capacity
-     - 100
-   * - Range
-     - 1
+   id: 20868
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Long Sword <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '38400 gold'
+   weight: 10
+   attackType: 'Blade'
+   physicalDamage: '15–30'
+   attackBonus: 9
+   enchantmentCapacity: 100
+   range: 1
 
 See also
 --------

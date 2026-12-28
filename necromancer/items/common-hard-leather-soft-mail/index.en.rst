@@ -7,31 +7,18 @@ Hard Leather Mail (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 46863
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Hard Leather <~:/materials/hard-leather/>`_
-   * - Shape
-     - `Soft Mail <~:/shapes/soft-mail/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 38 gold
-   * - Weight
-     - 16
-   * - Defense
-     - 4
-   * - Enchantment capacity
-     - 1
+   id: 46863
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Hard Leather <~:/materials/hard-leather/>`_'
+   shape: '`Soft Mail <~:/shapes/soft-mail/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '38 gold'
+   weight: 16
+   defense: 4
+   enchantmentCapacity: 1
 
 See also
 --------

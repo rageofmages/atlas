@@ -7,33 +7,19 @@ Mithrill Cuirass
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 22610
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Cuirass <~:/shapes/cuirass/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 8000 gold
-   * - Weight
-     - 45
-   * - Defense
-     - 26
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 60
+   id: 22610
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Cuirass <~:/shapes/cuirass/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '8000 gold'
+   weight: 45
+   defense: 26
+   absorption: 1
+   enchantmentCapacity: 60
 
 See also
 --------

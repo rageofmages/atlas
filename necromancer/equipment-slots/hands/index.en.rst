@@ -1,15 +1,10 @@
 Hands
 =====
 
-.. list-table::
-   :header-rows: 1
+.. equipment-slot::
 
-   * - Characteristic
-     - Value
-   * - Slot identifier
-     - 10
-   * - Available to
-     - Warriors and mages
+   id: 10
+   availableTo: 'Warriors and mages'
 
 Shapes
 ------

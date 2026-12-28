@@ -7,37 +7,21 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 24915
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Двуручный топор <~:/shapes/two-handed-axe/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 72000 золотых
-   * - Вес
-     - 72
-   * - Тип атаки
-     - Топор
-   * - Физический урон
-     - 30–61
-   * - Магическая сила
-     - 150
-   * - Дальность
-     - 1
+   id: 24915
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Двуручный топор <~:/shapes/two-handed-axe/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '72000 золотых'
+   weight: 72
+   attackType: 'Топор'
+   physicalDamage: '30–61'
+   enchantmentCapacity: 150
+   range: 1
 
 См. также
 ---------

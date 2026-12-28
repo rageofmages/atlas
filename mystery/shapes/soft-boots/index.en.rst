@@ -1,27 +1,16 @@
 Soft Boots
 ==========
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 28
-   * - Category
-     - Armor
-   * - Required class
-     - Warrior
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Base value
-     - 100 gold
-   * - Base weight
-     - 15
-   * - Base defense
-     - 21
-   * - Materials
-     - `Leather <~:/materials/leather/>`_, `Hard Leather <~:/materials/hard-leather/>`_, `Dragon Leather <~:/materials/dragon-leather/>`_
+   id: 28
+   category: 'Armor'
+   requiredClass: 'Warrior'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   baseValue: '100 gold'
+   baseWeight: 15
+   baseDefense: 21
+   materials: '`Leather <~:/materials/leather/>`_, `Hard Leather <~:/materials/hard-leather/>`_, `Dragon Leather <~:/materials/dragon-leather/>`_'
 
 See also
 --------

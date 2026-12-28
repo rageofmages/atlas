@@ -7,34 +7,18 @@ Adamantium War Hammer
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24908
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `War Hammer <~:/shapes/war-hammer/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 96000 gold
-   * - Weight
-     - 84
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 25–66
-   * - Enchantment capacity
-     - 150
-   * - Range
-     - 1
+   id: 24908
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`War Hammer <~:/shapes/war-hammer/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '96000 gold'
+   weight: 84
+   attackType: 'Bludgeon'
+   physicalDamage: '25–66'
+   enchantmentCapacity: 150
+   range: 1

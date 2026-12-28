@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 45571
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Прочная кожа <~:/materials/hard-leather/>`_
-   * - Форма
-     - `Кожаный малый щит <~:/shapes/soft-small-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 44 золотых
-   * - Вес
-     - 8
-   * - Защита
-     - 7
-   * - Магическая сила
-     - 1
+   id: 45571
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Прочная кожа <~:/materials/hard-leather/>`_'
+   shape: '`Кожаный малый щит <~:/shapes/soft-small-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '44 золотых'
+   weight: 8
+   defense: 7
+   enchantmentCapacity: 1
 
 См. также
 ---------

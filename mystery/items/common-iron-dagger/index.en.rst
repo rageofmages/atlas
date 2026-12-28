@@ -7,37 +7,21 @@ Iron Dagger
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 258
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Dagger <~:/shapes/dagger/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 100 gold
-   * - Weight
-     - 5
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 4–5
-   * - Attack bonus
-     - 10
-   * - Range
-     - 1
+   id: 258
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Dagger <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '100 gold'
+   weight: 5
+   attackType: 'Blade'
+   physicalDamage: '4–5'
+   attackBonus: 10
+   range: 1
 
 See also
 --------

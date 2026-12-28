@@ -7,29 +7,17 @@ Leather Mail (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 42767
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Leather <~:/materials/leather/>`_
-   * - Shape
-     - `Soft Mail <~:/shapes/soft-mail/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 2 gold
-   * - Weight
-     - 8
-   * - Defense
-     - 2
+   id: 42767
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Leather <~:/materials/leather/>`_'
+   shape: '`Soft Mail <~:/shapes/soft-mail/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '2 gold'
+   weight: 8
+   defense: 2
 
 See also
 --------

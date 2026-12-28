@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 46599
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Прочная кожа <~:/materials/hard-leather/>`_
-   * - Форма
-     - `Кожаный шлем <~:/shapes/soft-helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 13 золотых
-   * - Вес
-     - 8
-   * - Защита
-     - 3
-   * - Магическая сила
-     - 1
+   id: 46599
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Прочная кожа <~:/materials/hard-leather/>`_'
+   shape: '`Кожаный шлем <~:/shapes/soft-helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '13 золотых'
+   weight: 8
+   defense: 3
+   enchantmentCapacity: 1
 
 См. также
 ---------

@@ -10,12 +10,7 @@ to lure the northern ogres to the bridge.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3616
-   * - Weight
-     - 1
+   id: 3616
+   weight: 1

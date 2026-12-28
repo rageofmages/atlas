@@ -7,31 +7,18 @@ Mage's Robe (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63277
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Robe <~:/shapes/robe/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 250 gold
-   * - Weight
-     - 9
-   * - Defense
-     - 6
-   * - Enchantment capacity
-     - 300
+   id: 63277
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Robe <~:/shapes/robe/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Mage'
+   baseValue: '250 gold'
+   weight: 9
+   defense: 6
+   enchantmentCapacity: 300
 
 See also
 --------

@@ -7,39 +7,22 @@ Meteoric Two Handed Sword (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29030
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Two-Handed Sword <~:/shapes/two-handed-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 307200 gold
-   * - Weight
-     - 78
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 39–78
-   * - Attack bonus
-     - 13
-   * - Enchantment capacity
-     - 400
-   * - Range
-     - 1
+   id: 29030
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Two-Handed Sword <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '307200 gold'
+   weight: 78
+   attackType: 'Blade'
+   physicalDamage: '39–78'
+   attackBonus: 13
+   enchantmentCapacity: 400
+   range: 1
 
 See also
 --------

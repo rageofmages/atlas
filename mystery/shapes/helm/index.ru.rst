@@ -1,27 +1,16 @@
 Шлем
 ====
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 6
-   * - Категория
-     - Доспех
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Базовая стоимость
-     - 170 золотых
-   * - Базовый вес
-     - 20
-   * - Базовая защита
-     - 24
-   * - Материалы
-     - `Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_, `метеорит <~:/materials/meteoric/>`_
+   id: 6
+   category: 'Доспех'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   baseValue: '170 золотых'
+   baseWeight: 20
+   baseDefense: 24
+   materials: '`Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_, `метеорит <~:/materials/meteoric/>`_'
 
 См. также
 ---------

@@ -7,12 +7,7 @@ Ogre Head
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3670
-   * - Weight
-     - 1
+   id: 3670
+   weight: 1

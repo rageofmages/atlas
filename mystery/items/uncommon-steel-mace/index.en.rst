@@ -7,39 +7,22 @@ Steel Mace
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8489
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Mace <~:/shapes/mace/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 1740 gold
-   * - Weight
-     - 29
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 8–17
-   * - Attack bonus
-     - 2
-   * - Enchantment capacity
-     - 2
-   * - Range
-     - 1
+   id: 8489
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Mace <~:/shapes/mace/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '1740 gold'
+   weight: 29
+   attackType: 'Bludgeon'
+   physicalDamage: '8–17'
+   attackBonus: 2
+   enchantmentCapacity: 2
+   range: 1
 
 See also
 --------

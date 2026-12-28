@@ -7,39 +7,22 @@ Wood Long Bow (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 33045
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Wood <~:/materials/wood/>`_
-   * - Shape
-     - `Long Bow <~:/shapes/long-bow/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 700 gold
-   * - Weight
-     - 5
-   * - Attack type
-     - Shooting
-   * - Physical damage
-     - 4–8
-   * - Attack bonus
-     - 5
-   * - Enchantment capacity
-     - 20
-   * - Range
-     - 5
+   id: 33045
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Wood <~:/materials/wood/>`_'
+   shape: '`Long Bow <~:/shapes/long-bow/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '700 gold'
+   weight: 5
+   attackType: 'Shooting'
+   physicalDamage: '4–8'
+   attackBonus: 5
+   enchantmentCapacity: 20
+   range: 5
 
 See also
 --------

@@ -7,12 +7,7 @@ Part of Crown (3664)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3664
-   * - Weight
-     - 1
+   id: 3664
+   weight: 1

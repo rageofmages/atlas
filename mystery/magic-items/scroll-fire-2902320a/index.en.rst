@@ -10,18 +10,10 @@ It casts Fire Ball once.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. magic-item::
 
-   * - Characteristic
-     - Value
-   * - Spell
-     - `Fire Ball <~:/spells/fireball/>`_
-   * - Spell power
-     - 10
-   * - Damage
-     - 9–17
-   * - Range
-     - 10
-   * - Identifier
-     - 3600
+   spell: '`Fire Ball <~:/spells/fireball/>`_'
+   spellPower: 10
+   damage: '9–17'
+   range: 10
+   id: 3600

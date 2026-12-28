@@ -7,31 +7,18 @@ Mage's Gloves (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 64055
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Gloves <~:/shapes/gloves/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 1600 gold
-   * - Weight
-     - 1
-   * - Defense
-     - 3
-   * - Enchantment capacity
-     - 300
+   id: 64055
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Gloves <~:/shapes/gloves/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Mage'
+   baseValue: '1600 gold'
+   weight: 1
+   defense: 3
+   enchantmentCapacity: 300
 
 See also
 --------

@@ -7,31 +7,18 @@ Silver Amulet (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 13602
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Silver <~:/materials/silver/>`_
-   * - Shape
-     - `Amulet <~:/shapes/amulet/>`_
-   * - Equipment slot
-     - `Amulet <~:/equipment-slots/amulet/>`_
-   * - Required class
-     - Warrior or mage
-   * - Base value
-     - 800 gold
-   * - Weight
-     - 4
-   * - Defense
-     - 1
-   * - Enchantment capacity
-     - 100
+   id: 13602
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Silver <~:/materials/silver/>`_'
+   shape: '`Amulet <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Amulet <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Warrior or mage'
+   baseValue: '800 gold'
+   weight: 4
+   defense: 1
+   enchantmentCapacity: 100
 
 See also
 --------

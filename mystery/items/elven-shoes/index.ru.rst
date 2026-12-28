@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 64667
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Сапоги мага <~:/shapes/shoes/>`_
-   * - Ячейка экипировки
-     - `Ноги <~:/equipment-slots/feet/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 5000 золотых
-   * - Вес
-     - 3
-   * - Защита
-     - 5
-   * - Магическая сила
-     - 750
+   id: 64667
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Сапоги мага <~:/shapes/shoes/>`_'
+   equipmentSlot: '`Ноги <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Маг'
+   baseValue: '5000 золотых'
+   weight: 3
+   defense: 5
+   enchantmentCapacity: 750
 
 См. также
 ---------

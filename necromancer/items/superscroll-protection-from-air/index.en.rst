@@ -7,18 +7,10 @@ Elven Scroll of Protection from Air
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3631
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Protection from Air
-   * - Spell power
-     - 100
+   id: 3631
+   baseValue: '10000 gold'
+   weight: 1
+   spell: 'Protection from Air'
+   spellPower: 100

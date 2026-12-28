@@ -7,37 +7,21 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 20818
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Топор <~:/shapes/axe/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 22400 золотых
-   * - Вес
-     - 18
-   * - Тип атаки
-     - Топор
-   * - Физический урон
-     - 15–32
-   * - Магическая сила
-     - 60
-   * - Дальность
-     - 1
+   id: 20818
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Топор <~:/shapes/axe/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '22400 золотых'
+   weight: 18
+   attackType: 'Топор'
+   physicalDamage: '15–32'
+   enchantmentCapacity: 60
+   range: 1
 
 См. также
 ---------

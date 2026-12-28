@@ -7,39 +7,22 @@ Gold Dagger
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 16738
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Gold <~:/materials/gold/>`_
-   * - Shape
-     - `Dagger <~:/shapes/dagger/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 6000 gold
-   * - Weight
-     - 5
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 4–6
-   * - Attack bonus
-     - 17
-   * - Enchantment capacity
-     - 400
-   * - Range
-     - 1
+   id: 16738
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Gold <~:/materials/gold/>`_'
+   shape: '`Dagger <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '6000 gold'
+   weight: 5
+   attackType: 'Blade'
+   physicalDamage: '4–6'
+   attackBonus: 17
+   enchantmentCapacity: 400
+   range: 1
 
 See also
 --------

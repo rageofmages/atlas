@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 29058
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Кинжал <~:/shapes/dagger/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 80000 золотых
-   * - Вес
-     - 8
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 15–23
-   * - Бонус к атаке
-     - 50
-   * - Магическая сила
-     - 500
-   * - Дальность
-     - 1
+   id: 29058
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Кинжал <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '80000 золотых'
+   weight: 8
+   attackType: 'Меч'
+   physicalDamage: '15–23'
+   attackBonus: 50
+   enchantmentCapacity: 500
+   range: 1
 
 См. также
 ---------

@@ -1,29 +1,17 @@
 Боевой молот
 ============
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 12
-   * - Категория
-     - Оружие
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 800 золотых
-   * - Базовый вес
-     - 70
-   * - Базовый физический урон
-     - 40–105
-   * - Материалы
-     - `Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_
+   id: 12
+   category: 'Оружие'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   handling: 'Двуручный'
+   baseValue: '800 золотых'
+   baseWeight: 70
+   basePhysicalDamage: '40–105'
+   materials: '`Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_'
 
 См. также
 ---------

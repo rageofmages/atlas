@@ -7,31 +7,18 @@ Iron Plate Bracers
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 2326
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Plate Bracers <~:/shapes/plate-bracers/>`_
-   * - Equipment slot
-     - `Bracers <~:/equipment-slots/bracers/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 300 gold
-   * - Weight
-     - 40
-   * - Defense
-     - 5
-   * - Absorption
-     - 1
+   id: 2326
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Plate Bracers <~:/shapes/plate-bracers/>`_'
+   equipmentSlot: '`Bracers <~:/equipment-slots/bracers/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '300 gold'
+   weight: 40
+   defense: 5
+   absorption: 1
 
 See also
 --------

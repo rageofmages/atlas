@@ -7,33 +7,19 @@ Mithrill Plate Bracers
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 22870
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Plate Bracers <~:/shapes/plate-bracers/>`_
-   * - Equipment slot
-     - `Bracers <~:/equipment-slots/bracers/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 9600 gold
-   * - Weight
-     - 24
-   * - Defense
-     - 12
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 60
+   id: 22870
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Plate Bracers <~:/shapes/plate-bracers/>`_'
+   equipmentSlot: '`Bracers <~:/equipment-slots/bracers/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '9600 gold'
+   weight: 24
+   defense: 12
+   absorption: 1
+   enchantmentCapacity: 60
 
 See also
 --------

@@ -3,15 +3,10 @@ Ring
 
 A character can equip one ring and one amulet at the same time.
 
-.. list-table::
-   :header-rows: 1
+.. equipment-slot::
 
-   * - Characteristic
-     - Value
-   * - Slot identifier
-     - 4
-   * - Available to
-     - Warriors and mages
+   id: 4
+   availableTo: 'Warriors and mages'
 
 Shapes
 ------

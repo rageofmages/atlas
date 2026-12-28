@@ -1,27 +1,16 @@
 Cloak
 =====
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 11
-   * - Category
-     - Armor
-   * - Required class
-     - Mage
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Base value
-     - 150 gold
-   * - Base weight
-     - 30
-   * - Base defense
-     - 28
-   * - Materials
-     - `None <~:/materials/none/>`_
+   id: 11
+   category: 'Armor'
+   requiredClass: 'Mage'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   baseValue: '150 gold'
+   baseWeight: 30
+   baseDefense: 28
+   materials: '`None <~:/materials/none/>`_'
 
 See also
 --------

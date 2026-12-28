@@ -7,33 +7,19 @@ Steel Tower Shield
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8744
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Tower Shield <~:/shapes/tower-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 19200 gold
-   * - Weight
-     - 143
-   * - Defense
-     - 30
-   * - Absorption
-     - 2
-   * - Enchantment capacity
-     - 2
+   id: 8744
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Tower Shield <~:/shapes/tower-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '19200 gold'
+   weight: 143
+   defense: 30
+   absorption: 2
+   enchantmentCapacity: 2
 
 See also
 --------

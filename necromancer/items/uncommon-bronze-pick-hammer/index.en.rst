@@ -7,39 +7,22 @@ Bronze Pick Hammer (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4395
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Pick Hammer <~:/shapes/pick-hammer/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 230 gold
-   * - Weight
-     - 19
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 6–12
-   * - Attack bonus
-     - 1
-   * - Enchantment capacity
-     - 6
-   * - Range
-     - 1
+   id: 4395
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Pick Hammer <~:/shapes/pick-hammer/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '230 gold'
+   weight: 19
+   attackType: 'Bludgeon'
+   physicalDamage: '6–12'
+   attackBonus: 1
+   enchantmentCapacity: 6
+   range: 1
 
 See also
 --------

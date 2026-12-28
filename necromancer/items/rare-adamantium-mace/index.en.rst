@@ -7,39 +7,22 @@ Adamantium Mace
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24905
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Mace <~:/shapes/mace/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 34800 gold
-   * - Weight
-     - 24
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 16–33
-   * - Attack bonus
-     - 6
-   * - Enchantment capacity
-     - 150
-   * - Range
-     - 1
+   id: 24905
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Mace <~:/shapes/mace/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '34800 gold'
+   weight: 24
+   attackType: 'Bludgeon'
+   physicalDamage: '16–33'
+   attackBonus: 6
+   enchantmentCapacity: 150
+   range: 1
 
 See also
 --------

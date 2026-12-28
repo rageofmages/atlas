@@ -7,31 +7,18 @@ Adamantium Scale Mail (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 26481
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Scale Mail <~:/shapes/scale-mail/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 105000 gold
-   * - Weight
-     - 78
-   * - Defense
-     - 30
-   * - Enchantment capacity
-     - 200
+   id: 26481
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Scale Mail <~:/shapes/scale-mail/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '105000 gold'
+   weight: 78
+   defense: 30
+   enchantmentCapacity: 200
 
 See also
 --------

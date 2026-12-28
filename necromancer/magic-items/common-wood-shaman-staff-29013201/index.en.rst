@@ -10,18 +10,10 @@ The `witch <~:/humans/witch/>`_ carries this
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. magic-item::
 
-   * - Characteristic
-     - Value
-   * - Spell
-     - `Fire Arrow <~:/spells/fire-arrow/>`_
-   * - Spell power
-     - 1
-   * - Damage
-     - 5–10
-   * - Range
-     - 5
-   * - Identifier
-     - 33038
+   spell: '`Fire Arrow <~:/spells/fire-arrow/>`_'
+   spellPower: 1
+   damage: '5–10'
+   range: 5
+   id: 33038

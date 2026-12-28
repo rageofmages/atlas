@@ -7,36 +7,19 @@ Steel Skeleton Short Sword
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8611
-   * - Quality
-     - `Bad <~:/qualities/bad/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Short Sword <~:/shapes/short-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 3000 gold
-   * - Weight
-     - 16
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 9–15
-   * - Attack bonus
-     - 7
-   * - Enchantment capacity
-     - 3
-   * - Range
-     - 1
+   id: 8611
+   quality: '`Bad <~:/qualities/bad/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Short Sword <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '3000 gold'
+   weight: 16
+   attackType: 'Blade'
+   physicalDamage: '9–15'
+   attackBonus: 7
+   enchantmentCapacity: 3
+   range: 1

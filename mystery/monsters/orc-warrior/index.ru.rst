@@ -22,12 +22,12 @@
 Характеристики
 --------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
 
 Скрытые характеристики
 ----------------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
    :type: hidden
 
 Поведение
@@ -38,24 +38,21 @@
 Награда
 -------
 
-.. list-table::
-   :header-rows: 1
+.. monster-loot::
 
-   * - Уровень
-     - 1
-     - 2
-     - 3
-     - 4
-   * - Предмет в мешке
-     - `Бронзовый длинный меч (обычное) <~:/items/common-bronze-long-sword/>`_
-     - `Бронзовый длинный меч (необычное) <~:/items/uncommon-bronze-long-sword/>`_
-     - `Железный длинный меч <~:/items/common-iron-long-sword/>`_
-     - `Стальной длинный меч <~:/items/uncommon-steel-long-sword/>`_
-   * - Золото при подборе мешка
-     - 0 или 30–120
-     - 0 или 330–1320
-     - 0 или 3630–14520
-     - 0 или 3–105462
+   levels:
+     - level: 1
+       item: '`Бронзовый длинный меч (обычное) <~:/items/common-bronze-long-sword/>`_'
+       gold: '0 или 30–120'
+     - level: 2
+       item: '`Бронзовый длинный меч (необычное) <~:/items/uncommon-bronze-long-sword/>`_'
+       gold: '0 или 330–1320'
+     - level: 3
+       item: '`Железный длинный меч <~:/items/common-iron-long-sword/>`_'
+       gold: '0 или 3630–14520'
+     - level: 4
+       item: '`Стальной длинный меч <~:/items/uncommon-steel-long-sword/>`_'
+       gold: '0 или 3–105462'
 
 Встречи в кампании
 ------------------

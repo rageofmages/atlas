@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 58465
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Кристалл <~:/materials/crystal/>`_
-   * - Форма
-     - `Браслет <~:/shapes/ring/>`_
-   * - Ячейка экипировки
-     - `Браслет <~:/equipment-slots/ring/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 40000 золотых
-   * - Вес
-     - 8
-   * - Защита
-     - 3
-   * - Магическая сила
-     - 600
+   id: 58465
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Кристалл <~:/materials/crystal/>`_'
+   shape: '`Браслет <~:/shapes/ring/>`_'
+   equipmentSlot: '`Браслет <~:/equipment-slots/ring/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '40000 золотых'
+   weight: 8
+   defense: 3
+   enchantmentCapacity: 600
 
 См. также
 ---------

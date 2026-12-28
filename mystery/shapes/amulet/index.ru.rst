@@ -1,27 +1,16 @@
 Амулет
 ======
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 2
-   * - Категория
-     - Украшение
-   * - Требуемый класс
-     - Воин или маг
-   * - Ячейка экипировки
-     - `Амулет <~:/equipment-slots/amulet/>`_
-   * - Базовая стоимость
-     - 100 золотых
-   * - Базовый вес
-     - 5
-   * - Базовая защита
-     - 3
-   * - Материалы
-     - `Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `серебро <~:/materials/silver/>`_, `золото <~:/materials/gold/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_, `метеорит <~:/materials/meteoric/>`_, `кристалл <~:/materials/crystal/>`_
+   id: 2
+   category: 'Украшение'
+   requiredClass: 'Воин или маг'
+   equipmentSlot: '`Амулет <~:/equipment-slots/amulet/>`_'
+   baseValue: '100 золотых'
+   baseWeight: 5
+   baseDefense: 3
+   materials: '`Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `серебро <~:/materials/silver/>`_, `золото <~:/materials/gold/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_, `метеорит <~:/materials/meteoric/>`_, `кристалл <~:/materials/crystal/>`_'
 
 См. также
 ---------

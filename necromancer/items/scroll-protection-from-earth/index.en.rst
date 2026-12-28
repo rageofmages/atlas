@@ -7,18 +7,10 @@ Scroll of Protection from Earth
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3608
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Protection from Earth
-   * - Spell power
-     - 50
+   id: 3608
+   baseValue: '1000 gold'
+   weight: 1
+   spell: 'Protection from Earth'
+   spellPower: 50

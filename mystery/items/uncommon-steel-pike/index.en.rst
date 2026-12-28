@@ -7,41 +7,23 @@ Steel Pike
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8495
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Pike <~:/shapes/pike/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 3600 gold
-   * - Weight
-     - 29
-   * - Attack type
-     - Pike
-   * - Physical damage
-     - 9–18
-   * - Attack bonus
-     - 1
-   * - Defense
-     - 2
-   * - Enchantment capacity
-     - 2
-   * - Range
-     - 1
+   id: 8495
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Pike <~:/shapes/pike/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '3600 gold'
+   weight: 29
+   attackType: 'Pike'
+   physicalDamage: '9–18'
+   attackBonus: 1
+   defense: 2
+   enchantmentCapacity: 2
+   range: 1
 
 See also
 --------

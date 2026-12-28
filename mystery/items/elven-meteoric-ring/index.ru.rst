@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 29825
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Браслет <~:/shapes/ring/>`_
-   * - Ячейка экипировки
-     - `Браслет <~:/equipment-slots/ring/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 12000 золотых
-   * - Вес
-     - 5
-   * - Защита
-     - 2
-   * - Магическая сила
-     - 500
+   id: 29825
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Браслет <~:/shapes/ring/>`_'
+   equipmentSlot: '`Браслет <~:/equipment-slots/ring/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '12000 золотых'
+   weight: 5
+   defense: 2
+   enchantmentCapacity: 500
 
 См. также
 ---------

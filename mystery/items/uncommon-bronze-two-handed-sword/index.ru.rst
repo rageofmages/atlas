@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 4390
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Двуручный меч <~:/shapes/two-handed-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 400 золотых
-   * - Вес
-     - 22
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 7–14
-   * - Бонус к атаке
-     - 4
-   * - Магическая сила
-     - 6
-   * - Дальность
-     - 1
+   id: 4390
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Двуручный меч <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '400 золотых'
+   weight: 22
+   attackType: 'Меч'
+   physicalDamage: '7–14'
+   attackBonus: 4
+   enchantmentCapacity: 6
+   range: 1
 
 См. также
 ---------

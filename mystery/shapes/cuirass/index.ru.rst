@@ -1,29 +1,17 @@
 Кираса
 ======
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 18
-   * - Категория
-     - Доспех
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Базовая стоимость
-     - 250 золотых
-   * - Базовый вес
-     - 75
-   * - Базовая защита
-     - 41
-   * - Базовая броня
-     - 1
-   * - Материалы
-     - `Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_, `метеорит <~:/materials/meteoric/>`_, `кристалл <~:/materials/crystal/>`_
+   id: 18
+   category: 'Доспех'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   baseValue: '250 золотых'
+   baseWeight: 75
+   baseDefense: 41
+   baseAbsorption: 1
+   materials: '`Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_, `метеорит <~:/materials/meteoric/>`_, `кристалл <~:/materials/crystal/>`_'
 
 См. также
 ---------

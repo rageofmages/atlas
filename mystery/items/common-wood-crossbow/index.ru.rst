@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 33046
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Дерево <~:/materials/wood/>`_
-   * - Форма
-     - `Арбалет <~:/shapes/crossbow/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 333 золотых
-   * - Вес
-     - 20
-   * - Тип атаки
-     - Стрельба
-   * - Физический урон
-     - 3–6
-   * - Бонус к атаке
-     - 2
-   * - Магическая сила
-     - 20
-   * - Дальность
-     - 6
+   id: 33046
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Дерево <~:/materials/wood/>`_'
+   shape: '`Арбалет <~:/shapes/crossbow/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '333 золотых'
+   weight: 20
+   attackType: 'Стрельба'
+   physicalDamage: '3–6'
+   attackBonus: 2
+   enchantmentCapacity: 20
+   range: 6
 
 См. также
 ---------

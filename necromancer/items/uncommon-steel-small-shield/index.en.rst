@@ -7,33 +7,19 @@ Steel Small Shield
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8738
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Small Shield <~:/shapes/small-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 2700 gold
-   * - Weight
-     - 29
-   * - Defense
-     - 20
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 2
+   id: 8738
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Small Shield <~:/shapes/small-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '2700 gold'
+   weight: 29
+   defense: 20
+   absorption: 1
+   enchantmentCapacity: 2
 
 See also
 --------

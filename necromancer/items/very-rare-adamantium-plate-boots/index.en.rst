@@ -7,33 +7,19 @@ Adamantium Plate Boots (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 27774
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Plate Boots <~:/shapes/plate-boots/>`_
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 120000 gold
-   * - Weight
-     - 65
-   * - Defense
-     - 27
-   * - Absorption
-     - 2
-   * - Enchantment capacity
-     - 200
+   id: 27774
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Plate Boots <~:/shapes/plate-boots/>`_'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '120000 gold'
+   weight: 65
+   defense: 27
+   absorption: 2
+   enchantmentCapacity: 200
 
 See also
 --------

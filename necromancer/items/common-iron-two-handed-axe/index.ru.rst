@@ -7,35 +7,20 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 275
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Железо <~:/materials/iron/>`_
-   * - Форма
-     - `Двуручный топор <~:/shapes/two-handed-axe/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 900 золотых
-   * - Вес
-     - 60
-   * - Тип атаки
-     - Топор
-   * - Физический урон
-     - 10–19
-   * - Дальность
-     - 1
+   id: 275
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Железо <~:/materials/iron/>`_'
+   shape: '`Двуручный топор <~:/shapes/two-handed-axe/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '900 золотых'
+   weight: 60
+   attackType: 'Топор'
+   physicalDamage: '10–19'
+   range: 1
 
 См. также
 ---------

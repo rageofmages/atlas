@@ -7,37 +7,21 @@ Steel War Hammer
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8492
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `War Hammer <~:/shapes/war-hammer/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 4800 gold
-   * - Weight
-     - 100
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 13–34
-   * - Enchantment capacity
-     - 2
-   * - Range
-     - 1
+   id: 8492
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`War Hammer <~:/shapes/war-hammer/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '4800 gold'
+   weight: 100
+   attackType: 'Bludgeon'
+   physicalDamage: '13–34'
+   enchantmentCapacity: 2
+   range: 1
 
 See also
 --------

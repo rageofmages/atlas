@@ -4,15 +4,10 @@ Weapon
 Equipping a two-handed or ranged weapon returns an equipped shield to the backpack.
 Equipping a shield returns an equipped two-handed or ranged weapon to the backpack.
 
-.. list-table::
-   :header-rows: 1
+.. equipment-slot::
 
-   * - Characteristic
-     - Value
-   * - Slot identifier
-     - 1
-   * - Available to
-     - Warriors and mages
+   id: 1
+   availableTo: 'Warriors and mages'
 
 Shapes
 ------

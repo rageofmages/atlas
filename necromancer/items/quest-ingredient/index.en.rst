@@ -7,12 +7,7 @@ Cactus juice
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3666
-   * - Weight
-     - 1
+   id: 3666
+   weight: 1

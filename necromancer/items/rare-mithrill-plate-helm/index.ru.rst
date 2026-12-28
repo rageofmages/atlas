@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 22090
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Полный шлем <~:/shapes/plate-helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 14400 золотых
-   * - Вес
-     - 24
-   * - Защита
-     - 17
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 60
+   id: 22090
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Полный шлем <~:/shapes/plate-helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '14400 золотых'
+   weight: 24
+   defense: 17
+   absorption: 1
+   enchantmentCapacity: 60
 
 См. также
 ---------

@@ -7,18 +7,10 @@ Scroll of Blizzard
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3596
-   * - Base value
-     - 15000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Blizzard
-   * - Spell power
-     - 50
+   id: 3596
+   baseValue: '15000 gold'
+   weight: 1
+   spell: 'Blizzard'
+   spellPower: 50

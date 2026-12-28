@@ -7,36 +7,19 @@ Steel Skeleton Long Sword
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8644
-   * - Quality
-     - `Good <~:/qualities/good/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Long Sword <~:/shapes/long-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 14400 gold
-   * - Weight
-     - 34
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 13–26
-   * - Attack bonus
-     - 5
-   * - Enchantment capacity
-     - 5
-   * - Range
-     - 1
+   id: 8644
+   quality: '`Good <~:/qualities/good/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Long Sword <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '14400 gold'
+   weight: 34
+   attackType: 'Blade'
+   physicalDamage: '13–26'
+   attackBonus: 5
+   enchantmentCapacity: 5
+   range: 1

@@ -7,31 +7,18 @@ Dragon Leather Large Shield
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 49766
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Dragon Leather <~:/materials/dragon-leather/>`_
-   * - Shape
-     - `Soft Large Shield <~:/shapes/soft-large-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 4050000 gold
-   * - Weight
-     - 52
-   * - Defense
-     - 87
-   * - Enchantment capacity
-     - 600
+   id: 49766
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Dragon Leather <~:/materials/dragon-leather/>`_'
+   shape: '`Soft Large Shield <~:/shapes/soft-large-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '4050000 gold'
+   weight: 52
+   defense: 87
+   enchantmentCapacity: 600
 
 See also
 --------

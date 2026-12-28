@@ -7,31 +7,18 @@ Mage's Shoes (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 64571
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Shoes <~:/shapes/shoes/>`_
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 2000 gold
-   * - Weight
-     - 3
-   * - Defense
-     - 4
-   * - Enchantment capacity
-     - 300
+   id: 64571
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Shoes <~:/shapes/shoes/>`_'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Mage'
+   baseValue: '2000 gold'
+   weight: 3
+   defense: 4
+   enchantmentCapacity: 300
 
 See also
 --------

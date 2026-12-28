@@ -1,27 +1,16 @@
 Пластинчатый доспех
 ===================
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 17
-   * - Категория
-     - Доспех
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Корпус <~:/equipment-slots/body/>`_
-   * - Базовая стоимость
-     - 350 золотых
-   * - Базовый вес
-     - 60
-   * - Базовая защита
-     - 32
-   * - Материалы
-     - `Бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_, `метеорит <~:/materials/meteoric/>`_
+   id: 17
+   category: 'Доспех'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Корпус <~:/equipment-slots/body/>`_'
+   baseValue: '350 золотых'
+   baseWeight: 60
+   baseDefense: 32
+   materials: '`Бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_, `метеорит <~:/materials/meteoric/>`_'
 
 См. также
 ---------

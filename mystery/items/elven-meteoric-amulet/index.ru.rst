@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 30082
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Амулет <~:/shapes/amulet/>`_
-   * - Ячейка экипировки
-     - `Амулет <~:/equipment-slots/amulet/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 24000 золотых
-   * - Вес
-     - 8
-   * - Защита
-     - 3
-   * - Магическая сила
-     - 500
+   id: 30082
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Амулет <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Амулет <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '24000 золотых'
+   weight: 8
+   defense: 3
+   enchantmentCapacity: 500
 
 См. также
 ---------

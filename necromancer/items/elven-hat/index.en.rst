@@ -7,31 +7,18 @@ Mage's Hat (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63107
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Hat <~:/shapes/hat/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 12800 gold
-   * - Weight
-     - 5
-   * - Defense
-     - 7
-   * - Enchantment capacity
-     - 750
+   id: 63107
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Hat <~:/shapes/hat/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Mage'
+   baseValue: '12800 gold'
+   weight: 5
+   defense: 7
+   enchantmentCapacity: 750
 
 See also
 --------

@@ -7,31 +7,18 @@ Mage's Cape (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63532
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Cape <~:/shapes/cape/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 2400 gold
-   * - Weight
-     - 9
-   * - Defense
-     - 7
-   * - Enchantment capacity
-     - 300
+   id: 63532
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Cape <~:/shapes/cape/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Mage'
+   baseValue: '2400 gold'
+   weight: 9
+   defense: 7
+   enchantmentCapacity: 300
 
 See also
 --------

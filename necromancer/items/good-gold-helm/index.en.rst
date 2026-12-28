@@ -7,28 +7,15 @@ Gold Crown
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 18118
-   * - Quality
-     - `Good <~:/qualities/good/>`_
-   * - Material
-     - `Gold <~:/materials/gold/>`_
-   * - Shape
-     - `Helm <~:/shapes/helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 8160 gold
-   * - Weight
-     - 21
-   * - Defense
-     - 6
-   * - Enchantment capacity
-     - 500
+   id: 18118
+   quality: '`Good <~:/qualities/good/>`_'
+   material: '`Gold <~:/materials/gold/>`_'
+   shape: '`Helm <~:/shapes/helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '8160 gold'
+   weight: 21
+   defense: 6
+   enchantmentCapacity: 500

@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 37449
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Волшебное дерево <~:/materials/magic-wood/>`_
-   * - Форма
-     - `Деревянный осадный щит <~:/shapes/wooden-tower-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 57600 золотых
-   * - Вес
-     - 84
-   * - Защита
-     - 44
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 450
+   id: 37449
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Волшебное дерево <~:/materials/magic-wood/>`_'
+   shape: '`Деревянный осадный щит <~:/shapes/wooden-tower-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '57600 золотых'
+   weight: 84
+   defense: 44
+   absorption: 1
+   enchantmentCapacity: 450
 
 См. также
 ---------

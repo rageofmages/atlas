@@ -7,19 +7,12 @@ Great Potion of Mana
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3595
-   * - Base value
-     - 3000 gold
-   * - Weight
-     - 1
-   * - Effect
-     - Mana +100
+   id: 3595
+   baseValue: '3000 gold'
+   weight: 1
+   effect: 'Mana +100'
 
 See also
 --------

@@ -7,39 +7,22 @@ Steel Short Sword
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8483
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Short Sword <~:/shapes/short-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 1500 gold
-   * - Weight
-     - 14
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 7–13
-   * - Attack bonus
-     - 6
-   * - Enchantment capacity
-     - 2
-   * - Range
-     - 1
+   id: 8483
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Short Sword <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '1500 gold'
+   weight: 14
+   attackType: 'Blade'
+   physicalDamage: '7–13'
+   attackBonus: 6
+   enchantmentCapacity: 2
+   range: 1
 
 See also
 --------

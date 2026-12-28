@@ -7,18 +7,10 @@ Elven Scroll of Lightning
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3628
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Lightning
-   * - Spell power
-     - 100
+   id: 3628
+   baseValue: '1000 gold'
+   weight: 1
+   spell: 'Lightning'
+   spellPower: 100

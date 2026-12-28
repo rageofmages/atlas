@@ -9,12 +9,7 @@ Unused in the original game.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3626
-   * - Weight
-     - 1
+   id: 3626
+   weight: 1

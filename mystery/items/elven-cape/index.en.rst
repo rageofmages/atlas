@@ -7,31 +7,18 @@ Mage's Cape (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63628
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Cape <~:/shapes/cape/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 6000 gold
-   * - Weight
-     - 8
-   * - Defense
-     - 9
-   * - Enchantment capacity
-     - 750
+   id: 63628
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Cape <~:/shapes/cape/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Mage'
+   baseValue: '6000 gold'
+   weight: 8
+   defense: 9
+   enchantmentCapacity: 750
 
 See also
 --------

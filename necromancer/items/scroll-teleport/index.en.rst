@@ -7,18 +7,10 @@ Scroll of Teleport
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3612
-   * - Base value
-     - 50000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Teleport
-   * - Spell power
-     - 50
+   id: 3612
+   baseValue: '50000 gold'
+   weight: 1
+   spell: 'Teleport'
+   spellPower: 50

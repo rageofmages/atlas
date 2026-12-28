@@ -9,15 +9,10 @@ The hero delivers this plague cure to Biliewell.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3614
-   * - Weight
-     - 1
+   id: 3614
+   weight: 1
 
 See also
 --------

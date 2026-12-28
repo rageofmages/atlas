@@ -7,18 +7,10 @@ Scroll of Summon
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3614
-   * - Base value
-     - 30000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Summon
-   * - Spell power
-     - 50
+   id: 3614
+   baseValue: '30000 gold'
+   weight: 1
+   spell: 'Summon'
+   spellPower: 50

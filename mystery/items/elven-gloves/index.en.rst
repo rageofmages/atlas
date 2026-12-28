@@ -7,31 +7,18 @@ Mage's Gloves (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 64151
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Gloves <~:/shapes/gloves/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 4000 gold
-   * - Weight
-     - 1
-   * - Defense
-     - 4
-   * - Enchantment capacity
-     - 750
+   id: 64151
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Gloves <~:/shapes/gloves/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Mage'
+   baseValue: '4000 gold'
+   weight: 1
+   defense: 4
+   enchantmentCapacity: 750
 
 See also
 --------

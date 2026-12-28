@@ -1,29 +1,17 @@
 Малый щит
 =========
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 2
-   * - Категория
-     - Щит
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Базовая стоимость
-     - 450 золотых
-   * - Базовый вес
-     - 20
-   * - Базовая защита
-     - 49
-   * - Базовая броня
-     - 1
-   * - Материалы
-     - `Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_
+   id: 2
+   category: 'Щит'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   baseValue: '450 золотых'
+   baseWeight: 20
+   baseDefense: 49
+   baseAbsorption: 1
+   materials: '`Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_'
 
 См. также
 ---------

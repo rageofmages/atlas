@@ -7,39 +7,22 @@ Steel Two Handed Sword
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8486
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Two-Handed Sword <~:/shapes/two-handed-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 4800 gold
-   * - Weight
-     - 57
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 13–26
-   * - Attack bonus
-     - 4
-   * - Enchantment capacity
-     - 2
-   * - Range
-     - 1
+   id: 8486
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Two-Handed Sword <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '4800 gold'
+   weight: 57
+   attackType: 'Blade'
+   physicalDamage: '13–26'
+   attackBonus: 4
+   enchantmentCapacity: 2
+   range: 1
 
 See also
 --------

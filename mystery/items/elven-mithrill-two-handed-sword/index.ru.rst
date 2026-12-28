@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 20870
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Двуручный меч <~:/shapes/two-handed-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 32000 золотых
-   * - Вес
-     - 20
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 22–43
-   * - Бонус к атаке
-     - 9
-   * - Магическая сила
-     - 100
-   * - Дальность
-     - 1
+   id: 20870
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Двуручный меч <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '32000 золотых'
+   weight: 20
+   attackType: 'Меч'
+   physicalDamage: '22–43'
+   attackBonus: 9
+   enchantmentCapacity: 100
+   range: 1
 
 См. также
 ---------

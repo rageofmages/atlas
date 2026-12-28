@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63245
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Одеяние мага <~:/shapes/robe/>`_
-   * - Ячейка экипировки
-     - `Корпус <~:/equipment-slots/body/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 125 золотых
-   * - Вес
-     - 8
-   * - Защита
-     - 5
-   * - Магическая сила
-     - 150
+   id: 63245
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Одеяние мага <~:/shapes/robe/>`_'
+   equipmentSlot: '`Корпус <~:/equipment-slots/body/>`_'
+   requiredClass: 'Маг'
+   baseValue: '125 золотых'
+   weight: 8
+   defense: 5
+   enchantmentCapacity: 150
 
 См. также
 ---------

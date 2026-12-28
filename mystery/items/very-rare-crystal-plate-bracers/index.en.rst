@@ -7,33 +7,19 @@ Crystal Plate Bracers
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 59766
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Crystal <~:/materials/crystal/>`_
-   * - Shape
-     - `Plate Bracers <~:/shapes/plate-bracers/>`_
-   * - Equipment slot
-     - `Bracers <~:/equipment-slots/bracers/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 240000 gold
-   * - Weight
-     - 104
-   * - Defense
-     - 26
-   * - Absorption
-     - 2
-   * - Enchantment capacity
-     - 600
+   id: 59766
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Crystal <~:/materials/crystal/>`_'
+   shape: '`Plate Bracers <~:/shapes/plate-bracers/>`_'
+   equipmentSlot: '`Bracers <~:/equipment-slots/bracers/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '240000 gold'
+   weight: 104
+   defense: 26
+   absorption: 2
+   enchantmentCapacity: 600
 
 See also
 --------

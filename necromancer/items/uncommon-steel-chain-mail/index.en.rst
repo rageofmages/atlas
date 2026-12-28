@@ -7,31 +7,18 @@ Steel Chain Mail
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 10032
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Chain Mail <~:/shapes/chain-mail/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 1020 gold
-   * - Weight
-     - 57
-   * - Defense
-     - 10
-   * - Enchantment capacity
-     - 2
+   id: 10032
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Chain Mail <~:/shapes/chain-mail/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '1020 gold'
+   weight: 57
+   defense: 10
+   enchantmentCapacity: 2
 
 See also
 --------

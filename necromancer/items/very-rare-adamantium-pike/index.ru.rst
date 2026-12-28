@@ -7,41 +7,23 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 24943
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Копьё <~:/shapes/pike/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 180000 золотых
-   * - Вес
-     - 26
-   * - Тип атаки
-     - Копьё
-   * - Физический урон
-     - 21–43
-   * - Бонус к атаке
-     - 3
-   * - Защита
-     - 6
-   * - Магическая сила
-     - 200
-   * - Дальность
-     - 1
+   id: 24943
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Копьё <~:/shapes/pike/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '180000 золотых'
+   weight: 26
+   attackType: 'Копьё'
+   physicalDamage: '21–43'
+   attackBonus: 3
+   defense: 6
+   enchantmentCapacity: 200
+   range: 1
 
 См. также
 ---------

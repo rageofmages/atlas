@@ -1,27 +1,16 @@
 Hat
 ===
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 3
-   * - Category
-     - Armor
-   * - Required class
-     - Mage
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Base value
-     - 1600 gold
-   * - Base weight
-     - 25
-   * - Base defense
-     - 40
-   * - Materials
-     - `None <~:/materials/none/>`_
+   id: 3
+   category: 'Armor'
+   requiredClass: 'Mage'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   baseValue: '1600 gold'
+   baseWeight: 25
+   baseDefense: 40
+   materials: '`None <~:/materials/none/>`_'
 
 See also
 --------

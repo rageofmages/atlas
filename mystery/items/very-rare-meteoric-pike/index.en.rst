@@ -7,41 +7,23 @@ Meteoric Pike
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29039
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Pike <~:/shapes/pike/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 230400 gold
-   * - Weight
-     - 39
-   * - Attack type
-     - Pike
-   * - Physical damage
-     - 27–54
-   * - Attack bonus
-     - 4
-   * - Defense
-     - 7
-   * - Enchantment capacity
-     - 400
-   * - Range
-     - 1
+   id: 29039
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Pike <~:/shapes/pike/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '230400 gold'
+   weight: 39
+   attackType: 'Pike'
+   physicalDamage: '27–54'
+   attackBonus: 4
+   defense: 7
+   enchantmentCapacity: 400
+   range: 1
 
 See also
 --------

@@ -7,39 +7,22 @@ Magic Wood Long Bow (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 37269
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Magic Wood <~:/materials/magic-wood/>`_
-   * - Shape
-     - `Long Bow <~:/shapes/long-bow/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 126000 gold
-   * - Weight
-     - 7
-   * - Attack type
-     - Shooting
-   * - Physical damage
-     - 15–30
-   * - Attack bonus
-     - 20
-   * - Enchantment capacity
-     - 750
-   * - Range
-     - 5
+   id: 37269
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Magic Wood <~:/materials/magic-wood/>`_'
+   shape: '`Long Bow <~:/shapes/long-bow/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '126000 gold'
+   weight: 7
+   attackType: 'Shooting'
+   physicalDamage: '15–30'
+   attackBonus: 20
+   enchantmentCapacity: 750
+   range: 5
 
 See also
 --------

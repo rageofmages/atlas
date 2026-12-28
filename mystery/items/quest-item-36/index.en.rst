@@ -7,12 +7,7 @@ Lamp
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3620
-   * - Weight
-     - 1
+   id: 3620
+   weight: 1

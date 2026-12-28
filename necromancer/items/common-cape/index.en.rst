@@ -7,31 +7,18 @@ Mage's Cape (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63500
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Cape <~:/shapes/cape/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 1200 gold
-   * - Weight
-     - 8
-   * - Defense
-     - 6
-   * - Enchantment capacity
-     - 150
+   id: 63500
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Cape <~:/shapes/cape/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Mage'
+   baseValue: '1200 gold'
+   weight: 8
+   defense: 6
+   enchantmentCapacity: 150
 
 See also
 --------

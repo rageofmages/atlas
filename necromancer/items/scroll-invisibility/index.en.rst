@@ -7,18 +7,10 @@ Scroll of Invisibility
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3601
-   * - Base value
-     - 80000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Invisibility
-   * - Spell power
-     - 50
+   id: 3601
+   baseValue: '80000 gold'
+   weight: 1
+   spell: 'Invisibility'
+   spellPower: 50

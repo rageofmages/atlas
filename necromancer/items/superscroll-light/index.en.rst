@@ -7,18 +7,10 @@ Elven Scroll of Light
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3633
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Light
-   * - Spell power
-     - 100
+   id: 3633
+   baseValue: '10000 gold'
+   weight: 1
+   spell: 'Light'
+   spellPower: 100

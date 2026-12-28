@@ -7,37 +7,21 @@ Bronze Two Handed Axe (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4403
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Two-Handed Axe <~:/shapes/two-handed-axe/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 450 gold
-   * - Weight
-     - 33
-   * - Attack type
-     - Axe
-   * - Physical damage
-     - 8–16
-   * - Enchantment capacity
-     - 6
-   * - Range
-     - 1
+   id: 4403
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Two-Handed Axe <~:/shapes/two-handed-axe/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '450 gold'
+   weight: 33
+   attackType: 'Axe'
+   physicalDamage: '8–16'
+   enchantmentCapacity: 6
+   range: 1
 
 See also
 --------

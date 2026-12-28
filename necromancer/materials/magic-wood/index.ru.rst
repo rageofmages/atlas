@@ -4,7 +4,7 @@
 Из волшебного дерева делают дубины, посохи, резные посохи, короткие и
 длинные луки, а также малые, большие и осадные щиты.
 
-.. material-characteristics:: ./characteristics.yaml
+.. material:: ./characteristics.yaml
 
 Из этого материала сделан `посох из волшебного дерева <~:/items/magic-wood-staff/>`_.
 

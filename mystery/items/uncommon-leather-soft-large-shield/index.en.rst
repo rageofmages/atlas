@@ -7,29 +7,17 @@ Leather Large Shield (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 41510
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Leather <~:/materials/leather/>`_
-   * - Shape
-     - `Soft Large Shield <~:/shapes/soft-large-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 21 gold
-   * - Weight
-     - 9
-   * - Defense
-     - 6
+   id: 41510
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Leather <~:/materials/leather/>`_'
+   shape: '`Soft Large Shield <~:/shapes/soft-large-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '21 gold'
+   weight: 9
+   defense: 6
 
 See also
 --------

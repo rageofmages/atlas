@@ -10,12 +10,7 @@ fragment of the Crown of Yases to Igles.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3663
-   * - Weight
-     - 1
+   id: 3663
+   weight: 1

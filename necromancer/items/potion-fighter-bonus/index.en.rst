@@ -7,21 +7,13 @@ Potion of Fighter Bonus
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3659
-   * - Base value
-     - 5000 gold
-   * - Weight
-     - 1
-   * - Effect
-     - Life regeneration +250
-   * - Duration (game ticks)
-     - 1920
+   id: 3659
+   baseValue: '5000 gold'
+   weight: 1
+   effect: 'Life regeneration +250'
+   duration: 1920
 
 See also
 --------

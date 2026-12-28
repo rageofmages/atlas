@@ -7,39 +7,22 @@ Meteoric Short Sword (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29059
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Short Sword <~:/shapes/short-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 60000 gold
-   * - Weight
-     - 15
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 19–34
-   * - Attack bonus
-     - 25
-   * - Enchantment capacity
-     - 500
-   * - Range
-     - 1
+   id: 29059
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Short Sword <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '60000 gold'
+   weight: 15
+   attackType: 'Blade'
+   physicalDamage: '19–34'
+   attackBonus: 25
+   enchantmentCapacity: 500
+   range: 1
 
 See also
 --------

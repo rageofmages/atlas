@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 29040
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Алебарда <~:/shapes/halberd/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 800000 золотых
-   * - Вес
-     - 68
-   * - Тип атаки
-     - Копьё
-   * - Физический урон
-     - 28–55
-   * - Защита
-     - 12
-   * - Магическая сила
-     - 400
-   * - Дальность
-     - 1
+   id: 29040
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Алебарда <~:/shapes/halberd/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '800000 золотых'
+   weight: 68
+   attackType: 'Копьё'
+   physicalDamage: '28–55'
+   defense: 12
+   enchantmentCapacity: 400
+   range: 1
 
 См. также
 ---------

@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 29027
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Короткий меч <~:/shapes/short-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 250000 золотых
-   * - Вес
-     - 20
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 22–38
-   * - Бонус к атаке
-     - 22
-   * - Магическая сила
-     - 400
-   * - Дальность
-     - 1
+   id: 29027
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Короткий меч <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '250000 золотых'
+   weight: 20
+   attackType: 'Меч'
+   physicalDamage: '22–38'
+   attackBonus: 22
+   enchantmentCapacity: 400
+   range: 1
 
 См. также
 ---------

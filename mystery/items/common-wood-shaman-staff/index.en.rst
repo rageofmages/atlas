@@ -7,33 +7,19 @@ Wood Shaman Staff (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 33038
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Wood <~:/materials/wood/>`_
-   * - Shape
-     - `Shaman Staff <~:/shapes/shaman-staff/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Mage
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 83 gold
-   * - Weight
-     - 5
-   * - Enchantment capacity
-     - 20
-   * - Range
-     - 4
+   id: 33038
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Wood <~:/materials/wood/>`_'
+   shape: '`Shaman Staff <~:/shapes/shaman-staff/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Mage'
+   handling: 'Two-handed'
+   baseValue: '83 gold'
+   weight: 5
+   enchantmentCapacity: 20
+   range: 4
 
 See also
 --------

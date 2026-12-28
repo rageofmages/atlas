@@ -7,31 +7,18 @@ Magic Wood Small Shield (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 37444
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Magic Wood <~:/materials/magic-wood/>`_
-   * - Shape
-     - `Wooden Small Shield <~:/shapes/wooden-small-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 8400 gold
-   * - Weight
-     - 17
-   * - Defense
-     - 28
-   * - Enchantment capacity
-     - 450
+   id: 37444
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Magic Wood <~:/materials/magic-wood/>`_'
+   shape: '`Wooden Small Shield <~:/shapes/wooden-small-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '8400 gold'
+   weight: 17
+   defense: 28
+   enchantmentCapacity: 450
 
 See also
 --------

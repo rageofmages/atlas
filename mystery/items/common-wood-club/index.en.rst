@@ -7,39 +7,22 @@ Wood Club (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 33031
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Wood <~:/materials/wood/>`_
-   * - Shape
-     - `Club <~:/shapes/club/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 4 gold
-   * - Weight
-     - 4
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 2–3
-   * - Attack bonus
-     - 2
-   * - Enchantment capacity
-     - 20
-   * - Range
-     - 1
+   id: 33031
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Wood <~:/materials/wood/>`_'
+   shape: '`Club <~:/shapes/club/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '4 gold'
+   weight: 4
+   attackType: 'Bludgeon'
+   physicalDamage: '2–3'
+   attackBonus: 2
+   enchantmentCapacity: 20
+   range: 1
 
 See also
 --------

@@ -9,12 +9,12 @@ The healer of Biliewell is unarmed.
 Characteristics
 ---------------
 
-.. human-characteristics:: ./characteristics.yaml
+.. human:: ./characteristics.yaml
 
 Hidden characteristics
 ----------------------
 
-.. human-characteristics:: ./characteristics.yaml
+.. human:: ./characteristics.yaml
    :type: hidden
 
 Campaign encounter

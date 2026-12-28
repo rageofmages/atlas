@@ -7,29 +7,17 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 42799
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Кожа <~:/materials/leather/>`_
-   * - Форма
-     - `Кожаный доспех <~:/shapes/soft-mail/>`_
-   * - Ячейка экипировки
-     - `Корпус <~:/equipment-slots/body/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 5 золотых
-   * - Вес
-     - 9
-   * - Защита
-     - 3
+   id: 42799
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Кожа <~:/materials/leather/>`_'
+   shape: '`Кожаный доспех <~:/shapes/soft-mail/>`_'
+   equipmentSlot: '`Корпус <~:/equipment-slots/body/>`_'
+   requiredClass: 'Воин'
+   baseValue: '5 золотых'
+   weight: 9
+   defense: 3
 
 См. также
 ---------

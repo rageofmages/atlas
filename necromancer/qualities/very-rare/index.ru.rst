@@ -4,7 +4,7 @@
 При расчёте характеристик предмета игра учитывает множители качества
 и материала.
 
-.. quality-characteristics:: ./characteristics.yaml
+.. quality:: ./characteristics.yaml
 
 К этому качеству относится `посох из волшебного дерева <~:/items/magic-wood-staff/>`_.
 

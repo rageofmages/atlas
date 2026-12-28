@@ -1,27 +1,16 @@
 Пластинчатые перчатки
 =====================
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 26
-   * - Категория
-     - Доспех
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Кисти рук <~:/equipment-slots/hands/>`_
-   * - Базовая стоимость
-     - 200 золотых
-   * - Базовый вес
-     - 10
-   * - Базовая защита
-     - 13
-   * - Материалы
-     - `Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_, `метеорит <~:/materials/meteoric/>`_, `кристалл <~:/materials/crystal/>`_
+   id: 26
+   category: 'Доспех'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Кисти рук <~:/equipment-slots/hands/>`_'
+   baseValue: '200 золотых'
+   baseWeight: 10
+   baseDefense: 13
+   materials: '`Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_, `метеорит <~:/materials/meteoric/>`_, `кристалл <~:/materials/crystal/>`_'
 
 См. также
 ---------

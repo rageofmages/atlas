@@ -7,39 +7,22 @@ Meteoric Two Handed Sword (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29062
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Two-Handed Sword <~:/shapes/two-handed-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 192000 gold
-   * - Weight
-     - 60
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 35–69
-   * - Attack bonus
-     - 15
-   * - Enchantment capacity
-     - 500
-   * - Range
-     - 1
+   id: 29062
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Two-Handed Sword <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '192000 gold'
+   weight: 60
+   attackType: 'Blade'
+   physicalDamage: '35–69'
+   attackBonus: 15
+   enchantmentCapacity: 500
+   range: 1
 
 See also
 --------

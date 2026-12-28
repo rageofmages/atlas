@@ -7,12 +7,7 @@ Tenses's Bracer
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3608
-   * - Weight
-     - 1
+   id: 3608
+   weight: 1

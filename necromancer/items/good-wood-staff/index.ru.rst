@@ -7,30 +7,16 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 33229
-   * - Качество
-     - `Хорошее <~:/qualities/good/>`_
-   * - Материал
-     - `Дерево <~:/materials/wood/>`_
-   * - Форма
-     - `Посох <~:/shapes/staff/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Маг
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 1333 золотых
-   * - Вес
-     - 7
-   * - Магическая сила
-     - 100
-   * - Дальность
-     - 6
+   id: 33229
+   quality: '`Хорошее <~:/qualities/good/>`_'
+   material: '`Дерево <~:/materials/wood/>`_'
+   shape: '`Посох <~:/shapes/staff/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Маг'
+   handling: 'Двуручный'
+   baseValue: '1333 золотых'
+   weight: 7
+   enchantmentCapacity: 100
+   range: 6

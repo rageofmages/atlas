@@ -1,27 +1,16 @@
 Кожаный доспех
 ==============
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 15
-   * - Категория
-     - Доспех
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Корпус <~:/equipment-slots/body/>`_
-   * - Базовая стоимость
-     - 300 золотых
-   * - Базовый вес
-     - 40
-   * - Базовая защита
-     - 30
-   * - Материалы
-     - `Кожа <~:/materials/leather/>`_, `прочная кожа <~:/materials/hard-leather/>`_, `драконья кожа <~:/materials/dragon-leather/>`_
+   id: 15
+   category: 'Доспех'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Корпус <~:/equipment-slots/body/>`_'
+   baseValue: '300 золотых'
+   baseWeight: 40
+   baseDefense: 30
+   materials: '`Кожа <~:/materials/leather/>`_, `прочная кожа <~:/materials/hard-leather/>`_, `драконья кожа <~:/materials/dragon-leather/>`_'
 
 См. также
 ---------

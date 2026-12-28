@@ -1,29 +1,17 @@
 Полные наручи
 =============
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 22
-   * - Категория
-     - Доспех
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Наручи <~:/equipment-slots/bracers/>`_
-   * - Базовая стоимость
-     - 300 золотых
-   * - Базовый вес
-     - 40
-   * - Базовая защита
-     - 20
-   * - Базовая броня
-     - 1
-   * - Материалы
-     - `Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_, `метеорит <~:/materials/meteoric/>`_, `кристалл <~:/materials/crystal/>`_
+   id: 22
+   category: 'Доспех'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Наручи <~:/equipment-slots/bracers/>`_'
+   baseValue: '300 золотых'
+   baseWeight: 40
+   baseDefense: 20
+   baseAbsorption: 1
+   materials: '`Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_, `метеорит <~:/materials/meteoric/>`_, `кристалл <~:/materials/crystal/>`_'
 
 См. также
 ---------

@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 23646
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Полные поножи <~:/shapes/plate-boots/>`_
-   * - Ячейка экипировки
-     - `Ноги <~:/equipment-slots/feet/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 12800 золотых
-   * - Вес
-     - 30
-   * - Защита
-     - 17
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 60
+   id: 23646
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Полные поножи <~:/shapes/plate-boots/>`_'
+   equipmentSlot: '`Ноги <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Воин'
+   baseValue: '12800 золотых'
+   weight: 30
+   defense: 17
+   absorption: 1
+   enchantmentCapacity: 60
 
 См. также
 ---------

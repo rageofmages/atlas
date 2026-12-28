@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 64023
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Перчатки мага <~:/shapes/gloves/>`_
-   * - Ячейка экипировки
-     - `Кисти рук <~:/equipment-slots/hands/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 800 золотых
-   * - Вес
-     - 1
-   * - Защита
-     - 2
-   * - Магическая сила
-     - 150
+   id: 64023
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Перчатки мага <~:/shapes/gloves/>`_'
+   equipmentSlot: '`Кисти рук <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Маг'
+   baseValue: '800 золотых'
+   weight: 1
+   defense: 2
+   enchantmentCapacity: 150
 
 См. также
 ---------

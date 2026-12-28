@@ -7,37 +7,21 @@ Iron Long Sword
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 260
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Long Sword <~:/shapes/long-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 600 gold
-   * - Weight
-     - 20
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 6–11
-   * - Attack bonus
-     - 3
-   * - Range
-     - 1
+   id: 260
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Long Sword <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '600 gold'
+   weight: 20
+   attackType: 'Blade'
+   physicalDamage: '6–11'
+   attackBonus: 3
+   range: 1
 
 See also
 --------

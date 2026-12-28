@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 48156
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Прочная кожа <~:/materials/hard-leather/>`_
-   * - Форма
-     - `Кожаные башмаки <~:/shapes/soft-boots/>`_
-   * - Ячейка экипировки
-     - `Ноги <~:/equipment-slots/feet/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 13 золотых
-   * - Вес
-     - 6
-   * - Защита
-     - 3
-   * - Магическая сила
-     - 1
+   id: 48156
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Прочная кожа <~:/materials/hard-leather/>`_'
+   shape: '`Кожаные башмаки <~:/shapes/soft-boots/>`_'
+   equipmentSlot: '`Ноги <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Воин'
+   baseValue: '13 золотых'
+   weight: 6
+   defense: 3
+   enchantmentCapacity: 1
 
 См. также
 ---------

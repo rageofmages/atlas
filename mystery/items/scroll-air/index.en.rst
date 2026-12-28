@@ -7,16 +7,9 @@ Air Scroll
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3598
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Magic school
-     - Air
+   id: 3598
+   baseValue: '1000 gold'
+   weight: 1
+   magicSchool: 'Air'

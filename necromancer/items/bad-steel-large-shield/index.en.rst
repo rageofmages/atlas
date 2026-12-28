@@ -7,30 +7,16 @@ Steel Skeleton Shield
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8869
-   * - Quality
-     - `Bad <~:/qualities/bad/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Large Shield <~:/shapes/large-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 12600 gold
-   * - Weight
-     - 62
-   * - Defense
-     - 29
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 3
+   id: 8869
+   quality: '`Bad <~:/qualities/bad/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Large Shield <~:/shapes/large-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '12600 gold'
+   weight: 62
+   defense: 29
+   absorption: 1
+   enchantmentCapacity: 3

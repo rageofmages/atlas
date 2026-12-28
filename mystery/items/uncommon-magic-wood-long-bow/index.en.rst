@@ -7,39 +7,22 @@ Magic Wood Long Bow (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 37173
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Magic Wood <~:/materials/magic-wood/>`_
-   * - Shape
-     - `Long Bow <~:/shapes/long-bow/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 50400 gold
-   * - Weight
-     - 8
-   * - Attack type
-     - Shooting
-   * - Physical damage
-     - 12–23
-   * - Attack bonus
-     - 12
-   * - Enchantment capacity
-     - 300
-   * - Range
-     - 5
+   id: 37173
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Magic Wood <~:/materials/magic-wood/>`_'
+   shape: '`Long Bow <~:/shapes/long-bow/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '50400 gold'
+   weight: 8
+   attackType: 'Shooting'
+   physicalDamage: '12–23'
+   attackBonus: 12
+   enchantmentCapacity: 300
+   range: 5
 
 See also
 --------

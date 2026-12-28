@@ -7,41 +7,23 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 8495
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Копьё <~:/shapes/pike/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 3600 золотых
-   * - Вес
-     - 29
-   * - Тип атаки
-     - Копьё
-   * - Физический урон
-     - 9–18
-   * - Бонус к атаке
-     - 1
-   * - Защита
-     - 2
-   * - Магическая сила
-     - 2
-   * - Дальность
-     - 1
+   id: 8495
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Копьё <~:/shapes/pike/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '3600 золотых'
+   weight: 29
+   attackType: 'Копьё'
+   physicalDamage: '9–18'
+   attackBonus: 1
+   defense: 2
+   enchantmentCapacity: 2
+   range: 1
 
 См. также
 ---------

@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63499
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Мантия мага <~:/shapes/cloak/>`_
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 150 золотых
-   * - Вес
-     - 6
-   * - Защита
-     - 3
-   * - Магическая сила
-     - 150
+   id: 63499
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Мантия мага <~:/shapes/cloak/>`_'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Маг'
+   baseValue: '150 золотых'
+   weight: 6
+   defense: 3
+   enchantmentCapacity: 150
 
 См. также
 ---------

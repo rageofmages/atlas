@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 37268
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Волшебное дерево <~:/materials/magic-wood/>`_
-   * - Форма
-     - `Короткий лук <~:/shapes/short-bow/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 24000 золотых
-   * - Вес
-     - 4
-   * - Тип атаки
-     - Стрельба
-   * - Физический урон
-     - 9–18
-   * - Бонус к атаке
-     - 32
-   * - Магическая сила
-     - 750
-   * - Дальность
-     - 4
+   id: 37268
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Волшебное дерево <~:/materials/magic-wood/>`_'
+   shape: '`Короткий лук <~:/shapes/short-bow/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '24000 золотых'
+   weight: 4
+   attackType: 'Стрельба'
+   physicalDamage: '9–18'
+   attackBonus: 32
+   enchantmentCapacity: 750
+   range: 4
 
 См. также
 ---------

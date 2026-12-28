@@ -7,39 +7,22 @@ Bronze Dagger (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4354
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Dagger <~:/shapes/dagger/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 25 gold
-   * - Weight
-     - 3
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 3–4
-   * - Attack bonus
-     - 10
-   * - Enchantment capacity
-     - 3
-   * - Range
-     - 1
+   id: 4354
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Dagger <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '25 gold'
+   weight: 3
+   attackType: 'Blade'
+   physicalDamage: '3–4'
+   attackBonus: 10
+   enchantmentCapacity: 3
+   range: 1
 
 See also
 --------

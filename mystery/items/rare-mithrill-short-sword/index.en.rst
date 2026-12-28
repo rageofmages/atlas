@@ -7,39 +7,22 @@ Mithrill Short Sword (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 20803
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Short Sword <~:/shapes/short-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 8000 gold
-   * - Weight
-     - 6
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 11–20
-   * - Attack bonus
-     - 11
-   * - Enchantment capacity
-     - 60
-   * - Range
-     - 1
+   id: 20803
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Short Sword <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '8000 gold'
+   weight: 6
+   attackType: 'Blade'
+   physicalDamage: '11–20'
+   attackBonus: 11
+   enchantmentCapacity: 60
+   range: 1
 
 See also
 --------

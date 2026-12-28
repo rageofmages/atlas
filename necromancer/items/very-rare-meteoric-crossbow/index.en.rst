@@ -7,39 +7,22 @@ Meteoric Crossbow
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29046
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Crossbow <~:/shapes/crossbow/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 2000000 gold
-   * - Weight
-     - 78
-   * - Attack type
-     - Shooting
-   * - Physical damage
-     - 25–50
-   * - Attack bonus
-     - 9
-   * - Enchantment capacity
-     - 400
-   * - Range
-     - 6
+   id: 29046
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Crossbow <~:/shapes/crossbow/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '2000000 gold'
+   weight: 78
+   attackType: 'Shooting'
+   physicalDamage: '25–50'
+   attackBonus: 9
+   enchantmentCapacity: 400
+   range: 6
 
 See also
 --------

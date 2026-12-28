@@ -7,31 +7,18 @@ Hard Leather Bracers (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 47381
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Hard Leather <~:/materials/hard-leather/>`_
-   * - Shape
-     - `Soft Bracers <~:/shapes/soft-bracers/>`_
-   * - Equipment slot
-     - `Bracers <~:/equipment-slots/bracers/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 8 gold
-   * - Weight
-     - 6
-   * - Defense
-     - 2
-   * - Enchantment capacity
-     - 1
+   id: 47381
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Hard Leather <~:/materials/hard-leather/>`_'
+   shape: '`Soft Bracers <~:/shapes/soft-bracers/>`_'
+   equipmentSlot: '`Bracers <~:/equipment-slots/bracers/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '8 gold'
+   weight: 6
+   defense: 2
+   enchantmentCapacity: 1
 
 See also
 --------

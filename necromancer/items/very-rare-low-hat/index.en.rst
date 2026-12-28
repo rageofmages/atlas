@@ -7,31 +7,18 @@ Mage's Low Hat (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63077
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Low Hat <~:/shapes/low-hat/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 5
-   * - Defense
-     - 5
-   * - Enchantment capacity
-     - 600
+   id: 63077
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Low Hat <~:/shapes/low-hat/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Mage'
+   baseValue: '1000 gold'
+   weight: 5
+   defense: 5
+   enchantmentCapacity: 600
 
 See also
 --------

@@ -7,17 +7,11 @@ Book of Water Magic
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3586
-   * - Weight
-     - 1
-   * - Magic school
-     - Water
+   id: 3586
+   weight: 1
+   magicSchool: 'Water'
 
 See also
 --------

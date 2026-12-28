@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 4392
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Шипованная дубина <~:/shapes/spiked-club/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 32 золотых
-   * - Вес
-     - 6
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 3–6
-   * - Бонус к атаке
-     - 1
-   * - Магическая сила
-     - 6
-   * - Дальность
-     - 1
+   id: 4392
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Шипованная дубина <~:/shapes/spiked-club/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '32 золотых'
+   weight: 6
+   attackType: 'Дубина'
+   physicalDamage: '3–6'
+   attackBonus: 1
+   enchantmentCapacity: 6
+   range: 1
 
 См. также
 ---------

@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 33321
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Дерево <~:/materials/wood/>`_
-   * - Форма
-     - `Деревянный осадный щит <~:/shapes/wooden-tower-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 800 золотых
-   * - Вес
-     - 55
-   * - Защита
-     - 14
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 40
+   id: 33321
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Дерево <~:/materials/wood/>`_'
+   shape: '`Деревянный осадный щит <~:/shapes/wooden-tower-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '800 золотых'
+   weight: 55
+   defense: 14
+   absorption: 1
+   enchantmentCapacity: 40
 
 См. также
 ---------

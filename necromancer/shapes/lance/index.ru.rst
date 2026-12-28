@@ -1,31 +1,18 @@
 Пика
 ====
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 17
-   * - Категория
-     - Оружие
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 1600 золотых
-   * - Базовый вес
-     - 60
-   * - Базовый физический урон
-     - 36–71
-   * - Базовая защита
-     - 10
-   * - Материалы
-     - `Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_
+   id: 17
+   category: 'Оружие'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   handling: 'Одноручный'
+   baseValue: '1600 золотых'
+   baseWeight: 60
+   basePhysicalDamage: '36–71'
+   baseDefense: 10
+   materials: '`Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_'
 
 См. также
 ---------

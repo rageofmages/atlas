@@ -7,39 +7,22 @@ Steel Pick Hammer
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8491
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Pick Hammer <~:/shapes/pick-hammer/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 2760 gold
-   * - Weight
-     - 50
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 11–22
-   * - Attack bonus
-     - 1
-   * - Enchantment capacity
-     - 2
-   * - Range
-     - 1
+   id: 8491
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Pick Hammer <~:/shapes/pick-hammer/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '2760 gold'
+   weight: 50
+   attackType: 'Bludgeon'
+   physicalDamage: '11–22'
+   attackBonus: 1
+   enchantmentCapacity: 2
+   range: 1
 
 See also
 --------

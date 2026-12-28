@@ -7,18 +7,10 @@ Elven Scroll of Invisibility
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3630
-   * - Base value
-     - 800000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Invisibility
-   * - Spell power
-     - 100
+   id: 3630
+   baseValue: '800000 gold'
+   weight: 1
+   spell: 'Invisibility'
+   spellPower: 100

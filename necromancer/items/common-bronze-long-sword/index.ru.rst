@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 4356
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Длинный меч <~:/shapes/long-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 150 золотых
-   * - Вес
-     - 10
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 4–8
-   * - Бонус к атаке
-     - 3
-   * - Магическая сила
-     - 3
-   * - Дальность
-     - 1
+   id: 4356
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Длинный меч <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '150 золотых'
+   weight: 10
+   attackType: 'Меч'
+   physicalDamage: '4–8'
+   attackBonus: 3
+   enchantmentCapacity: 3
+   range: 1
 
 См. также
 ---------

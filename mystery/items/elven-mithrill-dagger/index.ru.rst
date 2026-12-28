@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 20866
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Кинжал <~:/shapes/dagger/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 4000 золотых
-   * - Вес
-     - 3
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 9–14
-   * - Бонус к атаке
-     - 30
-   * - Магическая сила
-     - 100
-   * - Дальность
-     - 1
+   id: 20866
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Кинжал <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '4000 золотых'
+   weight: 3
+   attackType: 'Меч'
+   physicalDamage: '9–14'
+   attackBonus: 30
+   enchantmentCapacity: 100
+   range: 1
 
 См. также
 ---------

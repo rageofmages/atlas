@@ -3,7 +3,7 @@ Bone
 
 Bone has a row in the material table. It is unused in the game.
 
-.. material-characteristics:: ./characteristics.yaml
+.. material:: ./characteristics.yaml
 
 See also
 --------

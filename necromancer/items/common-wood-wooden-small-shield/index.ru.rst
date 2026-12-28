@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 33284
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Дерево <~:/materials/wood/>`_
-   * - Форма
-     - `Деревянный малый щит <~:/shapes/wooden-small-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 58 золотых
-   * - Вес
-     - 10
-   * - Защита
-     - 8
-   * - Магическая сила
-     - 20
+   id: 33284
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Дерево <~:/materials/wood/>`_'
+   shape: '`Деревянный малый щит <~:/shapes/wooden-small-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '58 золотых'
+   weight: 10
+   defense: 8
+   enchantmentCapacity: 20
 
 См. также
 ---------

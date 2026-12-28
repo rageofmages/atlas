@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 20806
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Двуручный меч <~:/shapes/two-handed-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 25600 золотых
-   * - Вес
-     - 24
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 20–41
-   * - Бонус к атаке
-     - 6
-   * - Магическая сила
-     - 60
-   * - Дальность
-     - 1
+   id: 20806
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Двуручный меч <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '25600 золотых'
+   weight: 24
+   attackType: 'Меч'
+   physicalDamage: '20–41'
+   attackBonus: 6
+   enchantmentCapacity: 60
+   range: 1
 
 См. также
 ---------

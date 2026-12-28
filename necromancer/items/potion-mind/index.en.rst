@@ -7,19 +7,12 @@ Potion of Mind
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3651
-   * - Base value
-     - 1000000 gold
-   * - Weight
-     - 1
-   * - Effect
-     - Mind +1
+   id: 3651
+   baseValue: '1000000 gold'
+   weight: 1
+   effect: 'Mind +1'
 
 See also
 --------

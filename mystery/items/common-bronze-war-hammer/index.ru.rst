@@ -7,37 +7,21 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 4364
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Боевой молот <~:/shapes/war-hammer/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 200 золотых
-   * - Вес
-     - 35
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 6–15
-   * - Магическая сила
-     - 3
-   * - Дальность
-     - 1
+   id: 4364
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Боевой молот <~:/shapes/war-hammer/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '200 золотых'
+   weight: 35
+   attackType: 'Дубина'
+   physicalDamage: '6–15'
+   enchantmentCapacity: 3
+   range: 1
 
 См. также
 ---------

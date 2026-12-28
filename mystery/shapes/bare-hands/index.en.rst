@@ -4,17 +4,11 @@ Bare Hands
 Physical attacks with an empty weapon slot deal damage based on Body. The
 damage in the table comes from the ``BareHands`` row.
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 1
-   * - Category
-     - Special weapon
-   * - Base physical damage
-     - 1–2
+   id: 1
+   category: 'Special weapon'
+   basePhysicalDamage: '1–2'
 
 See also
 --------

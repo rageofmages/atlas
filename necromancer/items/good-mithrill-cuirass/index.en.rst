@@ -7,30 +7,16 @@ Mithrill Skeleton Cuirass
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 22738
-   * - Quality
-     - `Good <~:/qualities/good/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Cuirass <~:/shapes/cuirass/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 16000 gold
-   * - Weight
-     - 49
-   * - Defense
-     - 31
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 100
+   id: 22738
+   quality: '`Good <~:/qualities/good/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Cuirass <~:/shapes/cuirass/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '16000 gold'
+   weight: 49
+   defense: 31
+   absorption: 1
+   enchantmentCapacity: 100

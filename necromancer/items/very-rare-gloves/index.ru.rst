@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 64119
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Перчатки мага <~:/shapes/gloves/>`_
-   * - Ячейка экипировки
-     - `Кисти рук <~:/equipment-slots/hands/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 8000 золотых
-   * - Вес
-     - 1
-   * - Защита
-     - 4
-   * - Магическая сила
-     - 600
+   id: 64119
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Перчатки мага <~:/shapes/gloves/>`_'
+   equipmentSlot: '`Кисти рук <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Маг'
+   baseValue: '8000 золотых'
+   weight: 1
+   defense: 4
+   enchantmentCapacity: 600
 
 См. также
 ---------

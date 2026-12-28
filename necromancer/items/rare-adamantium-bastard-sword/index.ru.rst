@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 24901
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Полуторный меч <~:/shapes/bastard-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 108000 золотых
-   * - Вес
-     - 36
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 18–42
-   * - Бонус к атаке
-     - 3
-   * - Магическая сила
-     - 150
-   * - Дальность
-     - 1
+   id: 24901
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Полуторный меч <~:/shapes/bastard-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '108000 золотых'
+   weight: 36
+   attackType: 'Меч'
+   physicalDamage: '18–42'
+   attackBonus: 3
+   enchantmentCapacity: 150
+   range: 1
 
 См. также
 ---------

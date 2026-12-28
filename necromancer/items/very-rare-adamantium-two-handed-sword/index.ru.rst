@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 24934
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Двуручный меч <~:/shapes/two-handed-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 240000 золотых
-   * - Вес
-     - 52
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 31–62
-   * - Бонус к атаке
-     - 10
-   * - Магическая сила
-     - 200
-   * - Дальность
-     - 1
+   id: 24934
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Двуручный меч <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '240000 золотых'
+   weight: 52
+   attackType: 'Меч'
+   physicalDamage: '31–62'
+   attackBonus: 10
+   enchantmentCapacity: 200
+   range: 1
 
 См. также
 ---------

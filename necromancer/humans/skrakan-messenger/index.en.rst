@@ -10,12 +10,12 @@ to Rakhl-Uimoir tower and warns of creatures along the road.
 Characteristics
 ---------------
 
-.. human-characteristics:: ./characteristics.yaml
+.. human:: ./characteristics.yaml
 
 Hidden characteristics
 ----------------------
 
-.. human-characteristics:: ./characteristics.yaml
+.. human:: ./characteristics.yaml
    :type: hidden
 
 Spells

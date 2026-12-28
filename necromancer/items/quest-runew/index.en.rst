@@ -7,12 +7,7 @@ Rune of Water
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3679
-   * - Weight
-     - 1
+   id: 3679
+   weight: 1

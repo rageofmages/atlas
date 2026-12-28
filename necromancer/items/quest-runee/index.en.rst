@@ -7,12 +7,7 @@ Rune of Earth
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3677
-   * - Weight
-     - 1
+   id: 3677
+   weight: 1

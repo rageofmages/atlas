@@ -7,39 +7,22 @@ Steel Dagger
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8482
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Dagger <~:/shapes/dagger/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 600 gold
-   * - Weight
-     - 7
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 6–9
-   * - Attack bonus
-     - 12
-   * - Enchantment capacity
-     - 2
-   * - Range
-     - 1
+   id: 8482
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Dagger <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '600 gold'
+   weight: 7
+   attackType: 'Blade'
+   physicalDamage: '6–9'
+   attackBonus: 12
+   enchantmentCapacity: 2
+   range: 1
 
 See also
 --------

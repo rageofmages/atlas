@@ -7,31 +7,18 @@ Meteoric Ring (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29825
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Ring <~:/shapes/ring/>`_
-   * - Equipment slot
-     - `Ring <~:/equipment-slots/ring/>`_
-   * - Required class
-     - Warrior or mage
-   * - Base value
-     - 12000 gold
-   * - Weight
-     - 5
-   * - Defense
-     - 2
-   * - Enchantment capacity
-     - 500
+   id: 29825
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Ring <~:/shapes/ring/>`_'
+   equipmentSlot: '`Ring <~:/equipment-slots/ring/>`_'
+   requiredClass: 'Warrior or mage'
+   baseValue: '12000 gold'
+   weight: 5
+   defense: 2
+   enchantmentCapacity: 500
 
 See also
 --------

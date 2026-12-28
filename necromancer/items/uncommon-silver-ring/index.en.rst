@@ -7,31 +7,18 @@ Silver Ring (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 13345
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Silver <~:/materials/silver/>`_
-   * - Shape
-     - `Ring <~:/shapes/ring/>`_
-   * - Equipment slot
-     - `Ring <~:/equipment-slots/ring/>`_
-   * - Required class
-     - Warrior or mage
-   * - Base value
-     - 400 gold
-   * - Weight
-     - 2
-   * - Defense
-     - 1
-   * - Enchantment capacity
-     - 100
+   id: 13345
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Silver <~:/materials/silver/>`_'
+   shape: '`Ring <~:/shapes/ring/>`_'
+   equipmentSlot: '`Ring <~:/equipment-slots/ring/>`_'
+   requiredClass: 'Warrior or mage'
+   baseValue: '400 gold'
+   weight: 2
+   defense: 1
+   enchantmentCapacity: 100
 
 See also
 --------

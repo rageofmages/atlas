@@ -7,37 +7,21 @@ Crystal Axe
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 57714
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Crystal <~:/materials/crystal/>`_
-   * - Shape
-     - `Axe <~:/shapes/axe/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 6300000 gold
-   * - Weight
-     - 78
-   * - Attack type
-     - Axe
-   * - Physical damage
-     - 31–67
-   * - Enchantment capacity
-     - 600
-   * - Range
-     - 1
+   id: 57714
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Crystal <~:/materials/crystal/>`_'
+   shape: '`Axe <~:/shapes/axe/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '6300000 gold'
+   weight: 78
+   attackType: 'Axe'
+   physicalDamage: '31–67'
+   enchantmentCapacity: 600
+   range: 1
 
 See also
 --------

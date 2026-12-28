@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 33037
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Дерево <~:/materials/wood/>`_
-   * - Форма
-     - `Посох <~:/shapes/staff/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Маг
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 167 золотых
-   * - Вес
-     - 5
-   * - Магическая сила
-     - 20
-   * - Дальность
-     - 5
+   id: 33037
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Дерево <~:/materials/wood/>`_'
+   shape: '`Посох <~:/shapes/staff/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Маг'
+   handling: 'Двуручный'
+   baseValue: '167 золотых'
+   weight: 5
+   enchantmentCapacity: 20
+   range: 5
 
 См. также
 ---------

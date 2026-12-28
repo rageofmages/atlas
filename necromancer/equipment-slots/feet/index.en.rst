@@ -1,15 +1,10 @@
 Feet
 ====
 
-.. list-table::
-   :header-rows: 1
+.. equipment-slot::
 
-   * - Characteristic
-     - Value
-   * - Slot identifier
-     - 12
-   * - Available to
-     - Warriors and mages
+   id: 12
+   availableTo: 'Warriors and mages'
 
 Shapes
 ------

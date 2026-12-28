@@ -7,33 +7,19 @@ Adamantium Plate Helm (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 26218
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Plate Helm <~:/shapes/plate-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 135000 gold
-   * - Weight
-     - 52
-   * - Defense
-     - 27
-   * - Absorption
-     - 2
-   * - Enchantment capacity
-     - 200
+   id: 26218
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Plate Helm <~:/shapes/plate-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '135000 gold'
+   weight: 52
+   defense: 27
+   absorption: 2
+   enchantmentCapacity: 200
 
 See also
 --------

@@ -7,12 +7,7 @@ Valuable Documents
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3612
-   * - Weight
-     - 1
+   id: 3612
+   weight: 1

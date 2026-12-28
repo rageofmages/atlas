@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 29030
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Двуручный меч <~:/shapes/two-handed-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 307200 золотых
-   * - Вес
-     - 78
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 39–78
-   * - Бонус к атаке
-     - 13
-   * - Магическая сила
-     - 400
-   * - Дальность
-     - 1
+   id: 29030
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Двуручный меч <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '307200 золотых'
+   weight: 78
+   attackType: 'Меч'
+   physicalDamage: '39–78'
+   attackBonus: 13
+   enchantmentCapacity: 400
+   range: 1
 
 См. также
 ---------

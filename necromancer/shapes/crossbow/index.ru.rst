@@ -1,33 +1,19 @@
 Арбалет
 =======
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 22
-   * - Категория
-     - Оружие
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 2000 золотых
-   * - Базовый вес
-     - 40
-   * - Базовый физический урон
-     - 26–52
-   * - Базовый бонус к атаке
-     - 2
-   * - Дистанция
-     - 6
-   * - Материалы
-     - `Сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_, `метеорит <~:/materials/meteoric/>`_, `дерево <~:/materials/wood/>`_
+   id: 22
+   category: 'Оружие'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   handling: 'Двуручный'
+   baseValue: '2000 золотых'
+   baseWeight: 40
+   basePhysicalDamage: '26–52'
+   baseAttackBonus: 2
+   range: 6
+   materials: '`Сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_, `метеорит <~:/materials/meteoric/>`_, `дерево <~:/materials/wood/>`_'
 
 См. также
 ---------

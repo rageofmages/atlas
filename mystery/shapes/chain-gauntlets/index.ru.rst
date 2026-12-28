@@ -1,27 +1,16 @@
 Кольчужные перчатки
 ===================
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 25
-   * - Категория
-     - Доспех
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Кисти рук <~:/equipment-slots/hands/>`_
-   * - Базовая стоимость
-     - 125 золотых
-   * - Базовый вес
-     - 8
-   * - Базовая защита
-     - 11
-   * - Материалы
-     - `Сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_
+   id: 25
+   category: 'Доспех'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Кисти рук <~:/equipment-slots/hands/>`_'
+   baseValue: '125 золотых'
+   baseWeight: 8
+   baseDefense: 11
+   materials: '`Сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_'
 
 См. также
 ---------

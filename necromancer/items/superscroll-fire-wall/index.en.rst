@@ -7,18 +7,10 @@ Elven Scroll of Wall of Fire
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3621
-   * - Base value
-     - 50000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - `Wall of Fire <~:/spells/wall-of-fire/>`_
-   * - Spell power
-     - 100
+   id: 3621
+   baseValue: '50000 gold'
+   weight: 1
+   spell: '`Wall of Fire <~:/spells/wall-of-fire/>`_'
+   spellPower: 100

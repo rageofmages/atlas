@@ -1,29 +1,17 @@
 Осадный щит
 ===========
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 8
-   * - Категория
-     - Щит
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Базовая стоимость
-     - 3200 золотых
-   * - Базовый вес
-     - 100
-   * - Базовая защита
-     - 76
-   * - Базовая броня
-     - 2
-   * - Материалы
-     - `Бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_
+   id: 8
+   category: 'Щит'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   baseValue: '3200 золотых'
+   baseWeight: 100
+   baseDefense: 76
+   baseAbsorption: 2
+   materials: '`Бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_'
 
 См. также
 ---------

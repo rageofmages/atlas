@@ -7,17 +7,11 @@ Book of Air Magic
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3585
-   * - Weight
-     - 1
-   * - Magic school
-     - Air
+   id: 3585
+   weight: 1
+   magicSchool: 'Air'
 
 See also
 --------

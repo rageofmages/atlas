@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 33063
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Дерево <~:/materials/wood/>`_
-   * - Форма
-     - `Дубина <~:/shapes/club/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 7 золотых
-   * - Вес
-     - 4
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 2–4
-   * - Бонус к атаке
-     - 2
-   * - Магическая сила
-     - 40
-   * - Дальность
-     - 1
+   id: 33063
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Дерево <~:/materials/wood/>`_'
+   shape: '`Дубина <~:/shapes/club/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '7 золотых'
+   weight: 4
+   attackType: 'Дубина'
+   physicalDamage: '2–4'
+   attackBonus: 2
+   enchantmentCapacity: 40
+   range: 1
 
 См. также
 ---------

@@ -7,31 +7,18 @@ Hard Leather Helm (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 46631
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Hard Leather <~:/materials/hard-leather/>`_
-   * - Shape
-     - `Soft Helm <~:/shapes/soft-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 25 gold
-   * - Weight
-     - 9
-   * - Defense
-     - 4
-   * - Enchantment capacity
-     - 2
+   id: 46631
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Hard Leather <~:/materials/hard-leather/>`_'
+   shape: '`Soft Helm <~:/shapes/soft-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '25 gold'
+   weight: 9
+   defense: 4
+   enchantmentCapacity: 2
 
 See also
 --------

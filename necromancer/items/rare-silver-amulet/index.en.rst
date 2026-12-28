@@ -7,31 +7,18 @@ Silver Amulet (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 13634
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Silver <~:/materials/silver/>`_
-   * - Shape
-     - `Amulet <~:/shapes/amulet/>`_
-   * - Equipment slot
-     - `Amulet <~:/equipment-slots/amulet/>`_
-   * - Required class
-     - Warrior or mage
-   * - Base value
-     - 1600 gold
-   * - Weight
-     - 4
-   * - Defense
-     - 1
-   * - Enchantment capacity
-     - 150
+   id: 13634
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Silver <~:/materials/silver/>`_'
+   shape: '`Amulet <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Amulet <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Warrior or mage'
+   baseValue: '1600 gold'
+   weight: 4
+   defense: 1
+   enchantmentCapacity: 150
 
 See also
 --------

@@ -7,12 +7,7 @@ Tenses's Fistula
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3610
-   * - Weight
-     - 1
+   id: 3610
+   weight: 1

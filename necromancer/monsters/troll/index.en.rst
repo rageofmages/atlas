@@ -23,12 +23,12 @@ The troll fights with its bare hands. This massive creature occupies
 Characteristics
 ---------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
 
 Hidden characteristics
 ----------------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
    :type: hidden
 
 Behavior
@@ -39,21 +39,19 @@ At levels 4 and 5, the troll sometimes casts Stone Curse on its opponent.
 Rewards
 -------
 
-.. list-table::
-   :header-rows: 1
+.. monster-loot::
 
-   * - Level
-     - 1
-     - 2
-     - 3
-     - 4
-     - 5
-   * - Gold collected from sack
-     - 0 or 600–1500
-     - 0 or 4200–10230
-     - 0 or 29400–69800
-     - 0 or 140269–271333
-     - 0 or 551877–682927
+   levels:
+     - level: 1
+       gold: '0 or 600–1500'
+     - level: 2
+       gold: '0 or 4200–10230'
+     - level: 3
+       gold: '0 or 29400–69800'
+     - level: 4
+       gold: '0 or 140269–271333'
+     - level: 5
+       gold: '0 or 551877–682927'
 
 Campaign encounters
 -------------------

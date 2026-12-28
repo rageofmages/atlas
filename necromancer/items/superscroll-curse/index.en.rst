@@ -7,18 +7,10 @@ Elven Scroll of Curse
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3646
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Curse
-   * - Spell power
-     - 100
+   id: 3646
+   baseValue: '1000 gold'
+   weight: 1
+   spell: 'Curse'
+   spellPower: 100

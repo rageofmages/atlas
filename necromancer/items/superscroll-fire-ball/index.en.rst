@@ -7,18 +7,10 @@ Elven Scroll of Fireball
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3620
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - `Fireball <~:/spells/fireball/>`_
-   * - Spell power
-     - 100
+   id: 3620
+   baseValue: '10000 gold'
+   weight: 1
+   spell: '`Fireball <~:/spells/fireball/>`_'
+   spellPower: 100

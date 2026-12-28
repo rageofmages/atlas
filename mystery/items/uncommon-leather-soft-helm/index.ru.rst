@@ -7,29 +7,17 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 42535
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Кожа <~:/materials/leather/>`_
-   * - Форма
-     - `Кожаный шлем <~:/shapes/soft-helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 2 золотых
-   * - Вес
-     - 4
-   * - Защита
-     - 2
+   id: 42535
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Кожа <~:/materials/leather/>`_'
+   shape: '`Кожаный шлем <~:/shapes/soft-helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '2 золотых'
+   weight: 4
+   defense: 2
 
 См. также
 ---------

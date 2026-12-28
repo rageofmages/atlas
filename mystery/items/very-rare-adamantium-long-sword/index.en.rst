@@ -7,39 +7,22 @@ Adamantium Long Sword (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24932
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Long Sword <~:/shapes/long-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 96000 gold
-   * - Weight
-     - 26
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 21–43
-   * - Attack bonus
-     - 10
-   * - Enchantment capacity
-     - 200
-   * - Range
-     - 1
+   id: 24932
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Long Sword <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '96000 gold'
+   weight: 26
+   attackType: 'Blade'
+   physicalDamage: '21–43'
+   attackBonus: 10
+   enchantmentCapacity: 200
+   range: 1
 
 See also
 --------

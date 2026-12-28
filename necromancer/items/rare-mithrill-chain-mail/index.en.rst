@@ -7,31 +7,18 @@ Mithrill Chain Mail (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 22352
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Chain Mail <~:/shapes/chain-mail/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 5440 gold
-   * - Weight
-     - 24
-   * - Defense
-     - 16
-   * - Enchantment capacity
-     - 60
+   id: 22352
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Chain Mail <~:/shapes/chain-mail/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '5440 gold'
+   weight: 24
+   defense: 16
+   enchantmentCapacity: 60
 
 See also
 --------

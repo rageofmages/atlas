@@ -10,18 +10,10 @@ It casts Heal once.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. magic-item::
 
-   * - Characteristic
-     - Value
-   * - Spell
-     - `Heal <~:/spells/heal/>`_
-   * - Spell power
-     - 10
-   * - Life restored
-     - 11–21
-   * - Range
-     - 6
-   * - Identifier
-     - 3599
+   spell: '`Heal <~:/spells/heal/>`_'
+   spellPower: 10
+   lifeRestored: '11–21'
+   range: 6
+   id: 3599

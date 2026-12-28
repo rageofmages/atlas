@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 4363
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Клевец <~:/shapes/pick-hammer/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 115 золотых
-   * - Вес
-     - 18
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 5–10
-   * - Бонус к атаке
-     - 1
-   * - Магическая сила
-     - 3
-   * - Дальность
-     - 1
+   id: 4363
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Клевец <~:/shapes/pick-hammer/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '115 золотых'
+   weight: 18
+   attackType: 'Дубина'
+   physicalDamage: '5–10'
+   attackBonus: 1
+   enchantmentCapacity: 3
+   range: 1
 
 См. также
 ---------

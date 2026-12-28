@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 20822
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Арбалет <~:/shapes/crossbow/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 64000 золотых
-   * - Вес
-     - 24
-   * - Тип атаки
-     - Стрельба
-   * - Физический урон
-     - 13–26
-   * - Бонус к атаке
-     - 4
-   * - Магическая сила
-     - 60
-   * - Дальность
-     - 6
+   id: 20822
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Арбалет <~:/shapes/crossbow/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '64000 золотых'
+   weight: 24
+   attackType: 'Стрельба'
+   physicalDamage: '13–26'
+   attackBonus: 4
+   enchantmentCapacity: 60
+   range: 6
 
 См. также
 ---------

@@ -1,15 +1,10 @@
 Bracers
 =======
 
-.. list-table::
-   :header-rows: 1
+.. equipment-slot::
 
-   * - Characteristic
-     - Value
-   * - Slot identifier
-     - 9
-   * - Available to
-     - Warriors only
+   id: 9
+   availableTo: 'Warriors only'
 
 Shapes
 ------

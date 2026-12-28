@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63107
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Шляпа мага <~:/shapes/hat/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 8000 золотых
-   * - Вес
-     - 5
-   * - Защита
-     - 7
-   * - Магическая сила
-     - 750
+   id: 63107
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Шляпа мага <~:/shapes/hat/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Маг'
+   baseValue: '8000 золотых'
+   weight: 5
+   defense: 7
+   enchantmentCapacity: 750
 
 См. также
 ---------

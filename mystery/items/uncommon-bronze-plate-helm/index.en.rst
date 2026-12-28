@@ -7,33 +7,19 @@ Bronze Plate Helm (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 5674
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Plate Helm <~:/shapes/plate-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 225 gold
-   * - Weight
-     - 22
-   * - Defense
-     - 6
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 6
+   id: 5674
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Plate Helm <~:/shapes/plate-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '225 gold'
+   weight: 22
+   defense: 6
+   absorption: 1
+   enchantmentCapacity: 6
 
 See also
 --------

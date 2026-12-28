@@ -7,34 +7,18 @@ Meteoric War Hammer
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29036
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `War Hammer <~:/shapes/war-hammer/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 800000 gold
-   * - Weight
-     - 137
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 38–100
-   * - Enchantment capacity
-     - 400
-   * - Range
-     - 1
+   id: 29036
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`War Hammer <~:/shapes/war-hammer/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '800000 gold'
+   weight: 137
+   attackType: 'Bludgeon'
+   physicalDamage: '38–100'
+   enchantmentCapacity: 400
+   range: 1

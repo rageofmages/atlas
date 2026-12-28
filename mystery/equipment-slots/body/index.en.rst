@@ -4,15 +4,10 @@ Body
 Robes and mail use the same slot. A cloak or cuirass uses the separate
 `Outer layer <~:/equipment-slots/outer-layer/>`_ slot.
 
-.. list-table::
-   :header-rows: 1
+.. equipment-slot::
 
-   * - Characteristic
-     - Value
-   * - Slot identifier
-     - 7
-   * - Available to
-     - Warriors and mages
+   id: 7
+   availableTo: 'Warriors and mages'
 
 Shapes
 ------

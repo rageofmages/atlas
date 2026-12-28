@@ -7,16 +7,9 @@ Earth Scroll
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3601
-   * - Base value
-     - 5000 gold
-   * - Weight
-     - 1
-   * - Magic school
-     - Earth
+   id: 3601
+   baseValue: '5000 gold'
+   weight: 1
+   magicSchool: 'Earth'

@@ -7,36 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 57705
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Кристалл <~:/materials/crystal/>`_
-   * - Форма
-     - `Булава <~:/shapes/mace/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 2610000 золотых
-   * - Вес
-     - 52
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 27–54
-   * - Бонус к атаке
-     - 10
-   * - Магическая сила
-     - 600
-   * - Дальность
-     - 1
+   id: 57705
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Кристалл <~:/materials/crystal/>`_'
+   shape: '`Булава <~:/shapes/mace/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '2610000 золотых'
+   weight: 52
+   attackType: 'Дубина'
+   physicalDamage: '27–54'
+   attackBonus: 10
+   enchantmentCapacity: 600
+   range: 1

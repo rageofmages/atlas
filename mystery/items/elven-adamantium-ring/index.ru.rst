@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 25729
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Браслет <~:/shapes/ring/>`_
-   * - Ячейка экипировки
-     - `Браслет <~:/equipment-slots/ring/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 5000 золотых
-   * - Вес
-     - 3
-   * - Защита
-     - 2
-   * - Магическая сила
-     - 250
+   id: 25729
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Браслет <~:/shapes/ring/>`_'
+   equipmentSlot: '`Браслет <~:/equipment-slots/ring/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '5000 золотых'
+   weight: 3
+   defense: 2
+   enchantmentCapacity: 250
 
 См. также
 ---------

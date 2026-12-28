@@ -1,27 +1,16 @@
 Chain Helm
 ==========
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 8
-   * - Category
-     - Armor
-   * - Required class
-     - Warrior
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Base value
-     - 140 gold
-   * - Base weight
-     - 20
-   * - Base defense
-     - 23
-   * - Materials
-     - `Steel <~:/materials/steel/>`_, `Mithrill <~:/materials/mithrill/>`_, `Adamantium <~:/materials/adamantium/>`_
+   id: 8
+   category: 'Armor'
+   requiredClass: 'Warrior'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   baseValue: '140 gold'
+   baseWeight: 20
+   baseDefense: 23
+   materials: '`Steel <~:/materials/steel/>`_, `Mithrill <~:/materials/mithrill/>`_, `Adamantium <~:/materials/adamantium/>`_'
 
 See also
 --------

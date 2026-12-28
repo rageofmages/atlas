@@ -9,23 +9,14 @@ The arrow homes in on a single unit and deals fire damage.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. spell::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 1
-   * - Magic school
-     - Fire
-   * - Target
-     - One unit
-   * - Mana cost
-     - 3
-   * - Base range
-     - 7
-   * - Base damage
-     - 4–8
+   id: 1
+   magicSchool: 'Fire'
+   target: 'One unit'
+   manaCost: 3
+   baseRange: 7
+   baseDamage: '4–8'
 
 For a cast from the spellbook, spell power is Fire skill plus Mind minus 30,
 clamped to 0–100:

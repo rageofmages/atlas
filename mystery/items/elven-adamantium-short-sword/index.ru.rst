@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 24963
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Короткий меч <~:/shapes/short-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 25000 золотых
-   * - Вес
-     - 10
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 15–27
-   * - Бонус к атаке
-     - 20
-   * - Магическая сила
-     - 250
-   * - Дальность
-     - 1
+   id: 24963
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Короткий меч <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '25000 золотых'
+   weight: 10
+   attackType: 'Меч'
+   physicalDamage: '15–27'
+   attackBonus: 20
+   enchantmentCapacity: 250
+   range: 1
 
 См. также
 ---------

@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 26249
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Закрытый шлем <~:/shapes/full-helm/>`_
-   * - Ячейка экипировки
-     - `Голова <~:/equipment-slots/head/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 22500 золотых
-   * - Вес
-     - 30
-   * - Защита
-     - 22
-   * - Магическая сила
-     - 250
+   id: 26249
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Закрытый шлем <~:/shapes/full-helm/>`_'
+   equipmentSlot: '`Голова <~:/equipment-slots/head/>`_'
+   requiredClass: 'Воин'
+   baseValue: '22500 золотых'
+   weight: 30
+   defense: 22
+   enchantmentCapacity: 250
 
 См. также
 ---------

@@ -7,31 +7,18 @@ Mage's Gloves (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 64023
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Gloves <~:/shapes/gloves/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 800 gold
-   * - Weight
-     - 1
-   * - Defense
-     - 2
-   * - Enchantment capacity
-     - 150
+   id: 64023
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Gloves <~:/shapes/gloves/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Mage'
+   baseValue: '800 gold'
+   weight: 1
+   defense: 2
+   enchantmentCapacity: 150
 
 See also
 --------

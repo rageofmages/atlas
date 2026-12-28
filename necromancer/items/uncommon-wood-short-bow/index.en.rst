@@ -7,39 +7,22 @@ Wood Short Bow (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 33076
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Wood <~:/materials/wood/>`_
-   * - Shape
-     - `Short Bow <~:/shapes/short-bow/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 267 gold
-   * - Weight
-     - 3
-   * - Attack type
-     - Shooting
-   * - Physical damage
-     - 3–5
-   * - Attack bonus
-     - 10
-   * - Enchantment capacity
-     - 40
-   * - Range
-     - 4
+   id: 33076
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Wood <~:/materials/wood/>`_'
+   shape: '`Short Bow <~:/shapes/short-bow/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '267 gold'
+   weight: 3
+   attackType: 'Shooting'
+   physicalDamage: '3–5'
+   attackBonus: 10
+   enchantmentCapacity: 40
+   range: 4
 
 See also
 --------

@@ -7,21 +7,13 @@ Potion of Mana Regeneration
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3593
-   * - Base value
-     - 50 gold
-   * - Weight
-     - 1
-   * - Effect
-     - Mana regeneration +100
-   * - Duration (game ticks)
-     - 960
+   id: 3593
+   baseValue: '50 gold'
+   weight: 1
+   effect: 'Mana regeneration +100'
+   duration: 960
 
 See also
 --------

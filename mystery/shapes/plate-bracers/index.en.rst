@@ -1,29 +1,17 @@
 Plate Bracers
 =============
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 22
-   * - Category
-     - Armor
-   * - Required class
-     - Warrior
-   * - Equipment slot
-     - `Bracers <~:/equipment-slots/bracers/>`_
-   * - Base value
-     - 300 gold
-   * - Base weight
-     - 40
-   * - Base defense
-     - 20
-   * - Base absorption
-     - 1
-   * - Materials
-     - `Iron <~:/materials/iron/>`_, `Bronze <~:/materials/bronze/>`_, `Steel <~:/materials/steel/>`_, `Mithrill <~:/materials/mithrill/>`_, `Adamantium <~:/materials/adamantium/>`_, `Meteoric <~:/materials/meteoric/>`_, `Crystal <~:/materials/crystal/>`_
+   id: 22
+   category: 'Armor'
+   requiredClass: 'Warrior'
+   equipmentSlot: '`Bracers <~:/equipment-slots/bracers/>`_'
+   baseValue: '300 gold'
+   baseWeight: 40
+   baseDefense: 20
+   baseAbsorption: 1
+   materials: '`Iron <~:/materials/iron/>`_, `Bronze <~:/materials/bronze/>`_, `Steel <~:/materials/steel/>`_, `Mithrill <~:/materials/mithrill/>`_, `Adamantium <~:/materials/adamantium/>`_, `Meteoric <~:/materials/meteoric/>`_, `Crystal <~:/materials/crystal/>`_'
 
 See also
 --------

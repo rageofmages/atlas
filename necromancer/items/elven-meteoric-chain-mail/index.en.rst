@@ -7,31 +7,18 @@ Meteoric Chain Mail
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 30608
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Chain Mail <~:/shapes/chain-mail/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 136000 gold
-   * - Weight
-     - 60
-   * - Defense
-     - 27
-   * - Enchantment capacity
-     - 500
+   id: 30608
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Chain Mail <~:/shapes/chain-mail/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '136000 gold'
+   weight: 60
+   defense: 27
+   enchantmentCapacity: 500
 
 See also
 --------

@@ -7,18 +7,10 @@ Elven Scroll of Drain Life
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3644
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Drain Life
-   * - Spell power
-     - 100
+   id: 3644
+   baseValue: '1000 gold'
+   weight: 1
+   spell: 'Drain Life'
+   spellPower: 100

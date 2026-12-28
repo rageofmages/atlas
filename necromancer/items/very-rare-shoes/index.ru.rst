@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 64635
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Сапоги мага <~:/shapes/shoes/>`_
-   * - Ячейка экипировки
-     - `Ноги <~:/equipment-slots/feet/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 10000 золотых
-   * - Вес
-     - 4
-   * - Защита
-     - 6
-   * - Магическая сила
-     - 600
+   id: 64635
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Сапоги мага <~:/shapes/shoes/>`_'
+   equipmentSlot: '`Ноги <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Маг'
+   baseValue: '10000 золотых'
+   weight: 4
+   defense: 6
+   enchantmentCapacity: 600
 
 См. также
 ---------

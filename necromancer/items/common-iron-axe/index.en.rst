@@ -7,35 +7,20 @@ Iron Axe
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 274
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Axe <~:/shapes/axe/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 700 gold
-   * - Weight
-     - 30
-   * - Attack type
-     - Axe
-   * - Physical damage
-     - 6–13
-   * - Range
-     - 1
+   id: 274
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Axe <~:/shapes/axe/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '700 gold'
+   weight: 30
+   attackType: 'Axe'
+   physicalDamage: '6–13'
+   range: 1
 
 See also
 --------

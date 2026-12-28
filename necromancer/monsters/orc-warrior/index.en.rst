@@ -22,12 +22,12 @@ The orc warrior fights with a long sword in melee.
 Characteristics
 ---------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
 
 Hidden characteristics
 ----------------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
    :type: hidden
 
 Behavior
@@ -38,27 +38,24 @@ At levels 4 and 5, an orc warrior can use Teleport to get closer to an enemy.
 Rewards
 -------
 
-.. list-table::
-   :header-rows: 1
+.. monster-loot::
 
-   * - Level
-     - 1
-     - 2
-     - 3
-     - 4
-     - 5
-   * - Item in sack
-     - `Bronze Long Sword (Common) <~:/items/common-bronze-long-sword/>`_
-     - `Bronze Long Sword (Uncommon) <~:/items/uncommon-bronze-long-sword/>`_
-     - `Iron Long Sword <~:/items/common-iron-long-sword/>`_
-     - `Steel Long Sword <~:/items/uncommon-steel-long-sword/>`_
-     - `Steel Long Sword <~:/items/uncommon-steel-long-sword/>`_
-   * - Gold collected from sack
-     - 0 or 90–360
-     - 0 or 630–2439
-     - 0 or 4410–16530
-     - 0 or 30870–96404
-     - 0 or 27075–158140
+   levels:
+     - level: 1
+       item: '`Bronze Long Sword (Common) <~:/items/common-bronze-long-sword/>`_'
+       gold: '0 or 90–360'
+     - level: 2
+       item: '`Bronze Long Sword (Uncommon) <~:/items/uncommon-bronze-long-sword/>`_'
+       gold: '0 or 630–2439'
+     - level: 3
+       item: '`Iron Long Sword <~:/items/common-iron-long-sword/>`_'
+       gold: '0 or 4410–16530'
+     - level: 4
+       item: '`Steel Long Sword <~:/items/uncommon-steel-long-sword/>`_'
+       gold: '0 or 30870–96404'
+     - level: 5
+       item: '`Steel Long Sword <~:/items/uncommon-steel-long-sword/>`_'
+       gold: '0 or 27075–158140'
 
 The sack can also contain one randomly generated item.
 

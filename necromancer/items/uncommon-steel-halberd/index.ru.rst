@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 8496
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Алебарда <~:/shapes/halberd/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 4800 золотых
-   * - Вес
-     - 50
-   * - Тип атаки
-     - Копьё
-   * - Физический урон
-     - 9–19
-   * - Защита
-     - 4
-   * - Магическая сила
-     - 2
-   * - Дальность
-     - 1
+   id: 8496
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Алебарда <~:/shapes/halberd/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '4800 золотых'
+   weight: 50
+   attackType: 'Копьё'
+   physicalDamage: '9–19'
+   defense: 4
+   enchantmentCapacity: 2
+   range: 1
 
 См. также
 ---------

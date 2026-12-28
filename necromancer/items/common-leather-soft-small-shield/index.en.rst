@@ -7,29 +7,17 @@ Leather Small Shield (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 41475
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Leather <~:/materials/leather/>`_
-   * - Shape
-     - `Soft Small Shield <~:/shapes/soft-small-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 3 gold
-   * - Weight
-     - 4
-   * - Defense
-     - 3
+   id: 41475
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Leather <~:/materials/leather/>`_'
+   shape: '`Soft Small Shield <~:/shapes/soft-small-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '3 gold'
+   weight: 4
+   defense: 3
 
 See also
 --------

@@ -7,28 +7,15 @@ Mithrill Skeleton Full Helm
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 22217
-   * - Quality
-     - `Good <~:/qualities/good/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Full Helm <~:/shapes/full-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 14400 gold
-   * - Weight
-     - 20
-   * - Defense
-     - 19
-   * - Enchantment capacity
-     - 100
+   id: 22217
+   quality: '`Good <~:/qualities/good/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Full Helm <~:/shapes/full-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '14400 gold'
+   weight: 20
+   defense: 19
+   enchantmentCapacity: 100

@@ -3,7 +3,7 @@
 
 Кость есть в таблице материалов. В игре не используется.
 
-.. material-characteristics:: ./characteristics.yaml
+.. material:: ./characteristics.yaml
 
 См. также
 ---------

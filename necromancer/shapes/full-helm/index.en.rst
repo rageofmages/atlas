@@ -1,27 +1,16 @@
 Full Helm
 =========
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 9
-   * - Category
-     - Armor
-   * - Required class
-     - Warrior
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Base value
-     - 225 gold
-   * - Base weight
-     - 30
-   * - Base defense
-     - 26
-   * - Materials
-     - `Bronze <~:/materials/bronze/>`_, `Steel <~:/materials/steel/>`_, `Gold <~:/materials/gold/>`_, `Mithrill <~:/materials/mithrill/>`_, `Adamantium <~:/materials/adamantium/>`_, `Meteoric <~:/materials/meteoric/>`_
+   id: 9
+   category: 'Armor'
+   requiredClass: 'Warrior'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   baseValue: '225 gold'
+   baseWeight: 30
+   baseDefense: 26
+   materials: '`Bronze <~:/materials/bronze/>`_, `Steel <~:/materials/steel/>`_, `Gold <~:/materials/gold/>`_, `Mithrill <~:/materials/mithrill/>`_, `Adamantium <~:/materials/adamantium/>`_, `Meteoric <~:/materials/meteoric/>`_'
 
 See also
 --------

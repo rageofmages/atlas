@@ -7,29 +7,17 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 41507
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Кожа <~:/materials/leather/>`_
-   * - Форма
-     - `Кожаный малый щит <~:/shapes/soft-small-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 5 золотых
-   * - Вес
-     - 4
-   * - Защита
-     - 4
+   id: 41507
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Кожа <~:/materials/leather/>`_'
+   shape: '`Кожаный малый щит <~:/shapes/soft-small-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '5 золотых'
+   weight: 4
+   defense: 4
 
 См. также
 ---------

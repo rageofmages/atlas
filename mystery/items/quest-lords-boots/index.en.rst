@@ -7,12 +7,7 @@ Lord's Plate Boots
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3633
-   * - Weight
-     - 1
+   id: 3633
+   weight: 1

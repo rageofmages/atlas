@@ -7,39 +7,22 @@ Steel Long Sword
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8484
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Long Sword <~:/shapes/long-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 3600 gold
-   * - Weight
-     - 29
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 9–18
-   * - Attack bonus
-     - 4
-   * - Enchantment capacity
-     - 2
-   * - Range
-     - 1
+   id: 8484
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Long Sword <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '3600 gold'
+   weight: 29
+   attackType: 'Blade'
+   physicalDamage: '9–18'
+   attackBonus: 4
+   enchantmentCapacity: 2
+   range: 1
 
 See also
 --------

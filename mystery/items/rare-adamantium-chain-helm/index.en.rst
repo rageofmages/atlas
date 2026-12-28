@@ -7,31 +7,18 @@ Adamantium Chain Helm
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 26184
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Chain Helm <~:/shapes/chain-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 11200 gold
-   * - Weight
-     - 24
-   * - Defense
-     - 18
-   * - Enchantment capacity
-     - 150
+   id: 26184
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Chain Helm <~:/shapes/chain-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '11200 gold'
+   weight: 24
+   defense: 18
+   enchantmentCapacity: 150
 
 See also
 --------

@@ -7,32 +7,17 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 434
-   * - Качество
-     - `Плохое <~:/qualities/bad/>`_
-   * - Материал
-     - `Железо <~:/materials/iron/>`_
-   * - Форма
-     - `Топор <~:/shapes/axe/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 2800 золотых
-   * - Вес
-     - 36
-   * - Тип атаки
-     - Топор
-   * - Физический урон
-     - 9–19
-   * - Дальность
-     - 1
+   id: 434
+   quality: '`Плохое <~:/qualities/bad/>`_'
+   material: '`Железо <~:/materials/iron/>`_'
+   shape: '`Топор <~:/shapes/axe/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '2800 золотых'
+   weight: 36
+   attackType: 'Топор'
+   physicalDamage: '9–19'
+   range: 1

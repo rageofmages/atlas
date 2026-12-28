@@ -7,33 +7,19 @@ Steel Plate Boots
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 11326
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Plate Boots <~:/shapes/plate-boots/>`_
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 2400 gold
-   * - Weight
-     - 72
-   * - Defense
-     - 11
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 2
+   id: 11326
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Plate Boots <~:/shapes/plate-boots/>`_'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '2400 gold'
+   weight: 72
+   defense: 11
+   absorption: 1
+   enchantmentCapacity: 2
 
 See also
 --------

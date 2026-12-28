@@ -7,32 +7,17 @@ Iron Skeleton Axe
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 434
-   * - Quality
-     - `Bad <~:/qualities/bad/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Axe <~:/shapes/axe/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 2800 gold
-   * - Weight
-     - 36
-   * - Attack type
-     - Axe
-   * - Physical damage
-     - 9–19
-   * - Range
-     - 1
+   id: 434
+   quality: '`Bad <~:/qualities/bad/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Axe <~:/shapes/axe/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '2800 gold'
+   weight: 36
+   attackType: 'Axe'
+   physicalDamage: '9–19'
+   range: 1

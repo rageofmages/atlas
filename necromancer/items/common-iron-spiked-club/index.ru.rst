@@ -7,37 +7,21 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 264
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Железо <~:/materials/iron/>`_
-   * - Форма
-     - `Шипованная дубина <~:/shapes/spiked-club/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 64 золотых
-   * - Вес
-     - 10
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 3–7
-   * - Бонус к атаке
-     - 1
-   * - Дальность
-     - 1
+   id: 264
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Железо <~:/materials/iron/>`_'
+   shape: '`Шипованная дубина <~:/shapes/spiked-club/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '64 золотых'
+   weight: 10
+   attackType: 'Дубина'
+   physicalDamage: '3–7'
+   attackBonus: 1
+   range: 1
 
 См. также
 ---------

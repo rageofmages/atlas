@@ -7,31 +7,18 @@ Mage's Cap (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 62980
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Cap <~:/shapes/cap/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 10 gold
-   * - Weight
-     - 3
-   * - Defense
-     - 1
-   * - Enchantment capacity
-     - 150
+   id: 62980
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Cap <~:/shapes/cap/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Mage'
+   baseValue: '10 gold'
+   weight: 3
+   defense: 1
+   enchantmentCapacity: 150
 
 See also
 --------

@@ -7,18 +7,10 @@ Elven Scroll of Darkness
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3632
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Darkness
-   * - Spell power
-     - 100
+   id: 3632
+   baseValue: '10000 gold'
+   weight: 1
+   spell: 'Darkness'
+   spellPower: 100

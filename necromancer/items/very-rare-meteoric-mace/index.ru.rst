@@ -7,36 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 29033
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Булава <~:/shapes/mace/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 290000 золотых
-   * - Вес
-     - 39
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 25–50
-   * - Бонус к атаке
-     - 9
-   * - Магическая сила
-     - 400
-   * - Дальность
-     - 1
+   id: 29033
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Булава <~:/shapes/mace/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '290000 золотых'
+   weight: 39
+   attackType: 'Дубина'
+   physicalDamage: '25–50'
+   attackBonus: 9
+   enchantmentCapacity: 400
+   range: 1

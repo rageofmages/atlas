@@ -7,18 +7,10 @@ Elven Scroll of Slow
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3647
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Slow
-   * - Spell power
-     - 100
+   id: 3647
+   baseValue: '1000 gold'
+   weight: 1
+   spell: 'Slow'
+   spellPower: 100

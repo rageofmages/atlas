@@ -7,31 +7,18 @@ Mage's Dress (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63246
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Dress <~:/shapes/dress/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 2000 gold
-   * - Weight
-     - 12
-   * - Defense
-     - 10
-   * - Enchantment capacity
-     - 150
+   id: 63246
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Dress <~:/shapes/dress/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Mage'
+   baseValue: '2000 gold'
+   weight: 12
+   defense: 10
+   enchantmentCapacity: 150
 
 See also
 --------

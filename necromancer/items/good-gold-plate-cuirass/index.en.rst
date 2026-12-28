@@ -7,30 +7,16 @@ Gold Skeleton Plate Cuirass
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 18643
-   * - Quality
-     - `Good <~:/qualities/good/>`_
-   * - Material
-     - `Gold <~:/materials/gold/>`_
-   * - Shape
-     - `Plate Cuirass <~:/shapes/plate-cuirass/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 33600 gold
-   * - Weight
-     - 104
-   * - Defense
-     - 12
-   * - Absorption
-     - 2
-   * - Enchantment capacity
-     - 500
+   id: 18643
+   quality: '`Good <~:/qualities/good/>`_'
+   material: '`Gold <~:/materials/gold/>`_'
+   shape: '`Plate Cuirass <~:/shapes/plate-cuirass/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '33600 gold'
+   weight: 104
+   defense: 12
+   absorption: 2
+   enchantmentCapacity: 500

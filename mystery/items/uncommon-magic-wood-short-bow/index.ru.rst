@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 37172
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Волшебное дерево <~:/materials/magic-wood/>`_
-   * - Форма
-     - `Короткий лук <~:/shapes/short-bow/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 9600 золотых
-   * - Вес
-     - 4
-   * - Тип атаки
-     - Стрельба
-   * - Физический урон
-     - 7–14
-   * - Бонус к атаке
-     - 19
-   * - Магическая сила
-     - 300
-   * - Дальность
-     - 4
+   id: 37172
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Волшебное дерево <~:/materials/magic-wood/>`_'
+   shape: '`Короткий лук <~:/shapes/short-bow/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '9600 золотых'
+   weight: 4
+   attackType: 'Стрельба'
+   physicalDamage: '7–14'
+   attackBonus: 19
+   enchantmentCapacity: 300
+   range: 4
 
 См. также
 ---------

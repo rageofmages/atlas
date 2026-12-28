@@ -7,39 +7,22 @@ Adamantium Bastard Sword
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24901
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Bastard Sword <~:/shapes/bastard-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 72000 gold
-   * - Weight
-     - 36
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 18–42
-   * - Attack bonus
-     - 3
-   * - Enchantment capacity
-     - 150
-   * - Range
-     - 1
+   id: 24901
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Bastard Sword <~:/shapes/bastard-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '72000 gold'
+   weight: 36
+   attackType: 'Blade'
+   physicalDamage: '18–42'
+   attackBonus: 3
+   enchantmentCapacity: 150
+   range: 1
 
 See also
 --------

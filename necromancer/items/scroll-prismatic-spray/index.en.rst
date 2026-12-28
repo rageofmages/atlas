@@ -7,18 +7,10 @@ Scroll of Prismatic Spray
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3600
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Prismatic Spray
-   * - Spell power
-     - 50
+   id: 3600
+   baseValue: '10000 gold'
+   weight: 1
+   spell: 'Prismatic Spray'
+   spellPower: 50

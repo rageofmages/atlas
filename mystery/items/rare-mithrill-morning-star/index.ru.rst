@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 20810
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Утренняя звезда <~:/shapes/morning-star/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 19200 золотых
-   * - Вес
-     - 12
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 16–31
-   * - Бонус к атаке
-     - 2
-   * - Магическая сила
-     - 60
-   * - Дальность
-     - 1
+   id: 20810
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Утренняя звезда <~:/shapes/morning-star/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '19200 золотых'
+   weight: 12
+   attackType: 'Дубина'
+   physicalDamage: '16–31'
+   attackBonus: 2
+   enchantmentCapacity: 60
+   range: 1
 
 См. также
 ---------

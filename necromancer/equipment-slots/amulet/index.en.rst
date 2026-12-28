@@ -3,15 +3,10 @@ Amulet
 
 Beard and Magic Beard also use the Amulet shape and occupy this slot.
 
-.. list-table::
-   :header-rows: 1
+.. equipment-slot::
 
-   * - Characteristic
-     - Value
-   * - Slot identifier
-     - 5
-   * - Available to
-     - Warriors and mages
+   id: 5
+   availableTo: 'Warriors and mages'
 
 Shapes
 ------

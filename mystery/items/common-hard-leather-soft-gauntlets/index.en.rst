@@ -7,31 +7,18 @@ Hard Leather Gauntlets (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 47640
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Hard Leather <~:/materials/hard-leather/>`_
-   * - Shape
-     - `Soft Gauntlets <~:/shapes/soft-gauntlets/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 8 gold
-   * - Weight
-     - 3
-   * - Defense
-     - 1
-   * - Enchantment capacity
-     - 1
+   id: 47640
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Hard Leather <~:/materials/hard-leather/>`_'
+   shape: '`Soft Gauntlets <~:/shapes/soft-gauntlets/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '8 gold'
+   weight: 3
+   defense: 1
+   enchantmentCapacity: 1
 
 See also
 --------

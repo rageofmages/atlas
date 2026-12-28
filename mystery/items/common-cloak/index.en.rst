@@ -7,31 +7,18 @@ Mage's Cloak (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63499
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Cloak <~:/shapes/cloak/>`_
-   * - Equipment slot
-     - `Outer layer <~:/equipment-slots/outer-layer/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 150 gold
-   * - Weight
-     - 6
-   * - Defense
-     - 3
-   * - Enchantment capacity
-     - 150
+   id: 63499
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Cloak <~:/shapes/cloak/>`_'
+   equipmentSlot: '`Outer layer <~:/equipment-slots/outer-layer/>`_'
+   requiredClass: 'Mage'
+   baseValue: '150 gold'
+   weight: 6
+   defense: 3
+   enchantmentCapacity: 150
 
 See also
 --------

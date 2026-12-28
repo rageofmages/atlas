@@ -7,39 +7,22 @@ Meteoric Long Sword (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29060
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Long Sword <~:/shapes/long-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 480000 gold
-   * - Weight
-     - 30
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 24–47
-   * - Attack bonus
-     - 15
-   * - Enchantment capacity
-     - 500
-   * - Range
-     - 1
+   id: 29060
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Long Sword <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '480000 gold'
+   weight: 30
+   attackType: 'Blade'
+   physicalDamage: '24–47'
+   attackBonus: 15
+   enchantmentCapacity: 500
+   range: 1
 
 See also
 --------

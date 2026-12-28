@@ -1,33 +1,19 @@
 Short Bow
 =========
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 20
-   * - Category
-     - Weapon
-   * - Required class
-     - Warrior
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 800 gold
-   * - Base weight
-     - 5
-   * - Base physical damage
-     - 18–36
-   * - Base attack bonus
-     - 8
-   * - Range
-     - 4
-   * - Materials
-     - `Wood <~:/materials/wood/>`_, `Magic Wood <~:/materials/magic-wood/>`_
+   id: 20
+   category: 'Weapon'
+   requiredClass: 'Warrior'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   handling: 'Two-handed'
+   baseValue: '800 gold'
+   baseWeight: 5
+   basePhysicalDamage: '18–36'
+   baseAttackBonus: 8
+   range: 4
+   materials: '`Wood <~:/materials/wood/>`_, `Magic Wood <~:/materials/magic-wood/>`_'
 
 See also
 --------

@@ -7,39 +7,22 @@ Wood Crossbow
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 33046
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Wood <~:/materials/wood/>`_
-   * - Shape
-     - `Crossbow <~:/shapes/crossbow/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 333 gold
-   * - Weight
-     - 20
-   * - Attack type
-     - Shooting
-   * - Physical damage
-     - 3–6
-   * - Attack bonus
-     - 2
-   * - Enchantment capacity
-     - 20
-   * - Range
-     - 6
+   id: 33046
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Wood <~:/materials/wood/>`_'
+   shape: '`Crossbow <~:/shapes/crossbow/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '333 gold'
+   weight: 20
+   attackType: 'Shooting'
+   physicalDamage: '3–6'
+   attackBonus: 2
+   enchantmentCapacity: 20
+   range: 6
 
 See also
 --------

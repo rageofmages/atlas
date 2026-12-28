@@ -7,17 +7,11 @@ Book of Earth Magic
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3606
-   * - Weight
-     - 1
-   * - Magic school
-     - Earth
+   id: 3606
+   weight: 1
+   magicSchool: 'Earth'
 
 See also
 --------

@@ -7,33 +7,19 @@ Steel Plate Helm
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 9770
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Plate Helm <~:/shapes/plate-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 2700 gold
-   * - Weight
-     - 57
-   * - Defense
-     - 11
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 2
+   id: 9770
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Plate Helm <~:/shapes/plate-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '2700 gold'
+   weight: 57
+   defense: 11
+   absorption: 1
+   enchantmentCapacity: 2
 
 See also
 --------

@@ -7,37 +7,21 @@ Crystal Two Handed Axe
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 57715
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Crystal <~:/materials/crystal/>`_
-   * - Shape
-     - `Two-Handed Axe <~:/shapes/two-handed-axe/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 720000 gold
-   * - Weight
-     - 156
-   * - Attack type
-     - Axe
-   * - Physical damage
-     - 50–100
-   * - Enchantment capacity
-     - 600
-   * - Range
-     - 1
+   id: 57715
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Crystal <~:/materials/crystal/>`_'
+   shape: '`Two-Handed Axe <~:/shapes/two-handed-axe/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '720000 gold'
+   weight: 156
+   attackType: 'Axe'
+   physicalDamage: '50–100'
+   enchantmentCapacity: 600
+   range: 1
 
 See also
 --------

@@ -7,31 +7,18 @@ Hard Leather Large Shield (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 45606
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Hard Leather <~:/materials/hard-leather/>`_
-   * - Shape
-     - `Soft Large Shield <~:/shapes/soft-large-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 338 gold
-   * - Weight
-     - 18
-   * - Defense
-     - 12
-   * - Enchantment capacity
-     - 2
+   id: 45606
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Hard Leather <~:/materials/hard-leather/>`_'
+   shape: '`Soft Large Shield <~:/shapes/soft-large-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '338 gold'
+   weight: 18
+   defense: 12
+   enchantmentCapacity: 2
 
 See also
 --------

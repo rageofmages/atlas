@@ -1,31 +1,18 @@
 Утренняя звезда
 ===============
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 10
-   * - Категория
-     - Оружие
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 600 золотых
-   * - Базовый вес
-     - 20
-   * - Базовый физический урон
-     - 32–63
-   * - Базовый бонус к атаке
-     - 1
-   * - Материалы
-     - `Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_
+   id: 10
+   category: 'Оружие'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   handling: 'Одноручный'
+   baseValue: '600 золотых'
+   baseWeight: 20
+   basePhysicalDamage: '32–63'
+   baseAttackBonus: 1
+   materials: '`Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_'
 
 См. также
 ---------

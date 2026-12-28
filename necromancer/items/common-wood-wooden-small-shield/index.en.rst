@@ -7,31 +7,18 @@ Wood Small Shield (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 33284
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Wood <~:/materials/wood/>`_
-   * - Shape
-     - `Wooden Small Shield <~:/shapes/wooden-small-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 58 gold
-   * - Weight
-     - 10
-   * - Defense
-     - 8
-   * - Enchantment capacity
-     - 20
+   id: 33284
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Wood <~:/materials/wood/>`_'
+   shape: '`Wooden Small Shield <~:/shapes/wooden-small-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '58 gold'
+   weight: 10
+   defense: 8
+   enchantmentCapacity: 20
 
 See also
 --------

@@ -7,36 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 57706
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Кристалл <~:/materials/crystal/>`_
-   * - Форма
-     - `Утренняя звезда <~:/shapes/morning-star/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 5400000 золотых
-   * - Вес
-     - 52
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 33–65
-   * - Бонус к атаке
-     - 5
-   * - Магическая сила
-     - 600
-   * - Дальность
-     - 1
+   id: 57706
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Кристалл <~:/materials/crystal/>`_'
+   shape: '`Утренняя звезда <~:/shapes/morning-star/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '5400000 золотых'
+   weight: 52
+   attackType: 'Дубина'
+   physicalDamage: '33–65'
+   attackBonus: 5
+   enchantmentCapacity: 600
+   range: 1

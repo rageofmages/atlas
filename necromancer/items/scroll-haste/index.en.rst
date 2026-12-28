@@ -7,18 +7,10 @@ Scroll of Haste
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3610
-   * - Base value
-     - 5000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Haste
-   * - Spell power
-     - 50
+   id: 3610
+   baseValue: '5000 gold'
+   weight: 1
+   spell: 'Haste'
+   spellPower: 50

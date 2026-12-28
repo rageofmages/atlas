@@ -7,41 +7,23 @@ Adamantium Pike (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24943
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Pike <~:/shapes/pike/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 180000 gold
-   * - Weight
-     - 26
-   * - Attack type
-     - Pike
-   * - Physical damage
-     - 21–43
-   * - Attack bonus
-     - 3
-   * - Defense
-     - 6
-   * - Enchantment capacity
-     - 200
-   * - Range
-     - 1
+   id: 24943
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Pike <~:/shapes/pike/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '180000 gold'
+   weight: 26
+   attackType: 'Pike'
+   physicalDamage: '21–43'
+   attackBonus: 3
+   defense: 6
+   enchantmentCapacity: 200
+   range: 1
 
 See also
 --------

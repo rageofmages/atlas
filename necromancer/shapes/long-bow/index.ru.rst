@@ -1,33 +1,19 @@
 Длинный лук
 ===========
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 21
-   * - Категория
-     - Оружие
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 4200 золотых
-   * - Базовый вес
-     - 10
-   * - Базовый физический урон
-     - 31–61
-   * - Базовый бонус к атаке
-     - 5
-   * - Дистанция
-     - 5
-   * - Материалы
-     - `Дерево <~:/materials/wood/>`_, `волшебное дерево <~:/materials/magic-wood/>`_
+   id: 21
+   category: 'Оружие'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   handling: 'Двуручный'
+   baseValue: '4200 золотых'
+   baseWeight: 10
+   basePhysicalDamage: '31–61'
+   baseAttackBonus: 5
+   range: 5
+   materials: '`Дерево <~:/materials/wood/>`_, `волшебное дерево <~:/materials/magic-wood/>`_'
 
 См. также
 ---------

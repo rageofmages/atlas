@@ -7,18 +7,10 @@ Elven Scroll of Teleport
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3641
-   * - Base value
-     - 500000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Teleport
-   * - Spell power
-     - 100
+   id: 3641
+   baseValue: '500000 gold'
+   weight: 1
+   spell: 'Teleport'
+   spellPower: 100

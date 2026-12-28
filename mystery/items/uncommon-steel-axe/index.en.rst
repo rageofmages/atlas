@@ -7,37 +7,21 @@ Steel Axe
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8498
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Axe <~:/shapes/axe/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 4200 gold
-   * - Weight
-     - 43
-   * - Attack type
-     - Axe
-   * - Physical damage
-     - 10–21
-   * - Enchantment capacity
-     - 2
-   * - Range
-     - 1
+   id: 8498
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Axe <~:/shapes/axe/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '4200 gold'
+   weight: 43
+   attackType: 'Axe'
+   physicalDamage: '10–21'
+   enchantmentCapacity: 2
+   range: 1
 
 See also
 --------

@@ -7,39 +7,22 @@ Adamantium Long Sword (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24964
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Long Sword <~:/shapes/long-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 60000 gold
-   * - Weight
-     - 20
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 19–38
-   * - Attack bonus
-     - 12
-   * - Enchantment capacity
-     - 250
-   * - Range
-     - 1
+   id: 24964
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Long Sword <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '60000 gold'
+   weight: 20
+   attackType: 'Blade'
+   physicalDamage: '19–38'
+   attackBonus: 12
+   enchantmentCapacity: 250
+   range: 1
 
 See also
 --------

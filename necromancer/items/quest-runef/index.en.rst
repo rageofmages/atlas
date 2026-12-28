@@ -7,12 +7,7 @@ Rune of Fire
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3678
-   * - Weight
-     - 1
+   id: 3678
+   weight: 1

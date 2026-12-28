@@ -1,31 +1,18 @@
 Полуторный меч
 ==============
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 5
-   * - Категория
-     - Оружие
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 900 золотых
-   * - Базовый вес
-     - 30
-   * - Базовый физический урон
-     - 28–67
-   * - Базовый бонус к атаке
-     - 1
-   * - Материалы
-     - `Сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_
+   id: 5
+   category: 'Оружие'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   handling: 'Одноручный'
+   baseValue: '900 золотых'
+   baseWeight: 30
+   basePhysicalDamage: '28–67'
+   baseAttackBonus: 1
+   materials: '`Сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_'
 
 См. также
 ---------

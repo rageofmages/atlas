@@ -7,31 +7,18 @@ Gold Amulet (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 17794
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Gold <~:/materials/gold/>`_
-   * - Shape
-     - `Amulet <~:/shapes/amulet/>`_
-   * - Equipment slot
-     - `Amulet <~:/equipment-slots/amulet/>`_
-   * - Required class
-     - Warrior or mage
-   * - Base value
-     - 3000 gold
-   * - Weight
-     - 4
-   * - Defense
-     - 1
-   * - Enchantment capacity
-     - 500
+   id: 17794
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Gold <~:/materials/gold/>`_'
+   shape: '`Amulet <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Amulet <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Warrior or mage'
+   baseValue: '3000 gold'
+   weight: 4
+   defense: 1
+   enchantmentCapacity: 500
 
 See also
 --------

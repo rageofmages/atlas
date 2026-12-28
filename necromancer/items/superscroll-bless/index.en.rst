@@ -7,18 +7,10 @@ Elven Scroll of Bless
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3638
-   * - Base value
-     - 50000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Bless
-   * - Spell power
-     - 100
+   id: 3638
+   baseValue: '50000 gold'
+   weight: 1
+   spell: 'Bless'
+   spellPower: 100

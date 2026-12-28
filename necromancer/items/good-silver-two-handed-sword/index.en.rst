@@ -7,36 +7,19 @@ Silver Skeleton Two Handed Sword
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 12742
-   * - Quality
-     - `Good <~:/qualities/good/>`_
-   * - Material
-     - `Silver <~:/materials/silver/>`_
-   * - Shape
-     - `Two-Handed Sword <~:/shapes/two-handed-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 25600 gold
-   * - Weight
-     - 36
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 12–24
-   * - Attack bonus
-     - 5
-   * - Enchantment capacity
-     - 250
-   * - Range
-     - 1
+   id: 12742
+   quality: '`Good <~:/qualities/good/>`_'
+   material: '`Silver <~:/materials/silver/>`_'
+   shape: '`Two-Handed Sword <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '25600 gold'
+   weight: 36
+   attackType: 'Blade'
+   physicalDamage: '12–24'
+   attackBonus: 5
+   enchantmentCapacity: 250
+   range: 1

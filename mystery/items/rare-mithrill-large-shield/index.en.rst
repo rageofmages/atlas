@@ -7,33 +7,19 @@ Mithrill Large Shield
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 21061
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Large Shield <~:/shapes/large-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 33600 gold
-   * - Weight
-     - 24
-   * - Defense
-     - 38
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 60
+   id: 21061
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Large Shield <~:/shapes/large-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '33600 gold'
+   weight: 24
+   defense: 38
+   absorption: 1
+   enchantmentCapacity: 60
 
 See also
 --------

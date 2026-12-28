@@ -7,39 +7,22 @@ Steel Spiked Club
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8488
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Spiked Club <~:/shapes/spiked-club/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 384 gold
-   * - Weight
-     - 14
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 5–11
-   * - Attack bonus
-     - 1
-   * - Enchantment capacity
-     - 2
-   * - Range
-     - 1
+   id: 8488
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Spiked Club <~:/shapes/spiked-club/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '384 gold'
+   weight: 14
+   attackType: 'Bludgeon'
+   physicalDamage: '5–11'
+   attackBonus: 1
+   enchantmentCapacity: 2
+   range: 1
 
 See also
 --------

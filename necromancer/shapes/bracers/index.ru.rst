@@ -1,27 +1,16 @@
 Наручи
 ======
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 20
-   * - Категория
-     - Доспех
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Наручи <~:/equipment-slots/bracers/>`_
-   * - Базовая стоимость
-     - 100 золотых
-   * - Базовый вес
-     - 15
-   * - Базовая защита
-     - 18
-   * - Материалы
-     - `Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_
+   id: 20
+   category: 'Доспех'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Наручи <~:/equipment-slots/bracers/>`_'
+   baseValue: '100 золотых'
+   baseWeight: 15
+   baseDefense: 18
+   materials: '`Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_, `сталь <~:/materials/steel/>`_, `мифрил <~:/materials/mithrill/>`_, `адамантин <~:/materials/adamantium/>`_'
 
 См. также
 ---------

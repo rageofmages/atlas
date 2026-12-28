@@ -7,39 +7,22 @@ Meteoric Long Sword (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29028
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Long Sword <~:/shapes/long-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 600000 gold
-   * - Weight
-     - 39
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 27–54
-   * - Attack bonus
-     - 13
-   * - Enchantment capacity
-     - 400
-   * - Range
-     - 1
+   id: 29028
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Long Sword <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '600000 gold'
+   weight: 39
+   attackType: 'Blade'
+   physicalDamage: '27–54'
+   attackBonus: 13
+   enchantmentCapacity: 400
+   range: 1
 
 See also
 --------

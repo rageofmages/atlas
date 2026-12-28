@@ -7,18 +7,10 @@ Elven Scroll of Acid Stream
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3627
-   * - Base value
-     - 400000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Acid Stream
-   * - Spell power
-     - 100
+   id: 3627
+   baseValue: '400000 gold'
+   weight: 1
+   spell: 'Acid Stream'
+   spellPower: 100

@@ -10,18 +10,10 @@ Magic Wood Staff with Lightning
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. magic-item::
 
-   * - Characteristic
-     - Value
-   * - Spell
-     - Lightning
-   * - Spell power
-     - 99
-   * - Damage
-     - 21–43
-   * - Range
-     - 6
-   * - Identifier
-     - 37229
+   spell: 'Lightning'
+   spellPower: 99
+   damage: '21–43'
+   range: 6
+   id: 37229

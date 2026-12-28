@@ -7,12 +7,7 @@ Lord's Plate Gauntlets
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3631
-   * - Weight
-     - 1
+   id: 3631
+   weight: 1

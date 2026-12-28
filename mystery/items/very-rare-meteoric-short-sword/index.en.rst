@@ -7,39 +7,22 @@ Meteoric Short Sword (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29027
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Short Sword <~:/shapes/short-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 96000 gold
-   * - Weight
-     - 20
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 22–38
-   * - Attack bonus
-     - 22
-   * - Enchantment capacity
-     - 400
-   * - Range
-     - 1
+   id: 29027
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Short Sword <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '96000 gold'
+   weight: 20
+   attackType: 'Blade'
+   physicalDamage: '22–38'
+   attackBonus: 22
+   enchantmentCapacity: 400
+   range: 1
 
 See also
 --------

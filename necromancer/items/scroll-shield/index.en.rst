@@ -7,18 +7,10 @@ Scroll of Shield
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3616
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Shield
-   * - Spell power
-     - 50
+   id: 3616
+   baseValue: '10000 gold'
+   weight: 1
+   spell: 'Shield'
+   spellPower: 50

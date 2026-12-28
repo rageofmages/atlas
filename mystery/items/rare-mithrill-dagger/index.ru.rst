@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 20802
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Кинжал <~:/shapes/dagger/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 3200 золотых
-   * - Вес
-     - 3
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 9–13
-   * - Бонус к атаке
-     - 22
-   * - Магическая сила
-     - 60
-   * - Дальность
-     - 1
+   id: 20802
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Кинжал <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '3200 золотых'
+   weight: 3
+   attackType: 'Меч'
+   physicalDamage: '9–13'
+   attackBonus: 22
+   enchantmentCapacity: 60
+   range: 1
 
 См. также
 ---------

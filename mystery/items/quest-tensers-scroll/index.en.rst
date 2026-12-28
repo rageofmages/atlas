@@ -7,12 +7,7 @@ Tenses's Scroll
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3611
-   * - Weight
-     - 1
+   id: 3611
+   weight: 1

@@ -1,27 +1,16 @@
 Robe
 ====
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 13
-   * - Category
-     - Armor
-   * - Required class
-     - Mage
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Base value
-     - 125 gold
-   * - Base weight
-     - 40
-   * - Base defense
-     - 40
-   * - Materials
-     - `None <~:/materials/none/>`_
+   id: 13
+   category: 'Armor'
+   requiredClass: 'Mage'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   baseValue: '125 gold'
+   baseWeight: 40
+   baseDefense: 40
+   materials: '`None <~:/materials/none/>`_'
 
 See also
 --------

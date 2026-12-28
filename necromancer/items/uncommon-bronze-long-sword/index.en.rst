@@ -7,39 +7,22 @@ Bronze Long Sword (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4388
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Long Sword <~:/shapes/long-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 300 gold
-   * - Weight
-     - 11
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 5–9
-   * - Attack bonus
-     - 4
-   * - Enchantment capacity
-     - 6
-   * - Range
-     - 1
+   id: 4388
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Long Sword <~:/shapes/long-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '300 gold'
+   weight: 11
+   attackType: 'Blade'
+   physicalDamage: '5–9'
+   attackBonus: 4
+   enchantmentCapacity: 6
+   range: 1
 
 See also
 --------

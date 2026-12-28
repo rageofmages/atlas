@@ -7,31 +7,18 @@ Gold Amulet (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 17762
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Gold <~:/materials/gold/>`_
-   * - Shape
-     - `Amulet <~:/shapes/amulet/>`_
-   * - Equipment slot
-     - `Amulet <~:/equipment-slots/amulet/>`_
-   * - Required class
-     - Warrior or mage
-   * - Base value
-     - 6000 gold
-   * - Weight
-     - 5
-   * - Defense
-     - 1
-   * - Enchantment capacity
-     - 400
+   id: 17762
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Gold <~:/materials/gold/>`_'
+   shape: '`Amulet <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Amulet <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Warrior or mage'
+   baseValue: '6000 gold'
+   weight: 5
+   defense: 1
+   enchantmentCapacity: 400
 
 See also
 --------

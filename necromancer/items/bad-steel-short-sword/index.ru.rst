@@ -7,36 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 8611
-   * - Качество
-     - `Плохое <~:/qualities/bad/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Короткий меч <~:/shapes/short-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 3000 золотых
-   * - Вес
-     - 16
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 9–15
-   * - Бонус к атаке
-     - 7
-   * - Магическая сила
-     - 3
-   * - Дальность
-     - 1
+   id: 8611
+   quality: '`Плохое <~:/qualities/bad/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Короткий меч <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '3000 золотых'
+   weight: 16
+   attackType: 'Меч'
+   physicalDamage: '9–15'
+   attackBonus: 7
+   enchantmentCapacity: 3
+   range: 1

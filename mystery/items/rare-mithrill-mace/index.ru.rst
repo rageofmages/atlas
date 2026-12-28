@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 20809
-   * - Качество
-     - `Редкое <~:/qualities/rare/>`_
-   * - Материал
-     - `Мифрил <~:/materials/mithrill/>`_
-   * - Форма
-     - `Булава <~:/shapes/mace/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 9280 золотых
-   * - Вес
-     - 12
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 13–26
-   * - Бонус к атаке
-     - 4
-   * - Магическая сила
-     - 60
-   * - Дальность
-     - 1
+   id: 20809
+   quality: '`Редкое <~:/qualities/rare/>`_'
+   material: '`Мифрил <~:/materials/mithrill/>`_'
+   shape: '`Булава <~:/shapes/mace/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '9280 золотых'
+   weight: 12
+   attackType: 'Дубина'
+   physicalDamage: '13–26'
+   attackBonus: 4
+   enchantmentCapacity: 60
+   range: 1
 
 См. также
 ---------

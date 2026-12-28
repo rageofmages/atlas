@@ -7,18 +7,10 @@ Elven Scroll of Heal
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3642
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - `Heal <~:/spells/heal/>`_
-   * - Spell power
-     - 100
+   id: 3642
+   baseValue: '1000 gold'
+   weight: 1
+   spell: '`Heal <~:/spells/heal/>`_'
+   spellPower: 100

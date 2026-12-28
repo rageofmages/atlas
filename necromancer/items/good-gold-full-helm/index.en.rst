@@ -7,28 +7,15 @@ Gold Skeleton Full Helm
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 18121
-   * - Quality
-     - `Good <~:/qualities/good/>`_
-   * - Material
-     - `Gold <~:/materials/gold/>`_
-   * - Shape
-     - `Full Helm <~:/shapes/full-helm/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 10800 gold
-   * - Weight
-     - 31
-   * - Defense
-     - 7
-   * - Enchantment capacity
-     - 500
+   id: 18121
+   quality: '`Good <~:/qualities/good/>`_'
+   material: '`Gold <~:/materials/gold/>`_'
+   shape: '`Full Helm <~:/shapes/full-helm/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '10800 gold'
+   weight: 31
+   defense: 7
+   enchantmentCapacity: 500

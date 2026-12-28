@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 8482
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Кинжал <~:/shapes/dagger/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 600 золотых
-   * - Вес
-     - 7
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 6–9
-   * - Бонус к атаке
-     - 12
-   * - Магическая сила
-     - 2
-   * - Дальность
-     - 1
+   id: 8482
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Кинжал <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '600 золотых'
+   weight: 7
+   attackType: 'Меч'
+   physicalDamage: '6–9'
+   attackBonus: 12
+   enchantmentCapacity: 2
+   range: 1
 
 См. также
 ---------

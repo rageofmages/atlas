@@ -7,31 +7,18 @@ Dragon Leather Mail
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 51055
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Dragon Leather <~:/materials/dragon-leather/>`_
-   * - Shape
-     - `Soft Mail <~:/shapes/soft-mail/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 9600 gold
-   * - Weight
-     - 52
-   * - Defense
-     - 19
-   * - Enchantment capacity
-     - 120
+   id: 51055
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Dragon Leather <~:/materials/dragon-leather/>`_'
+   shape: '`Soft Mail <~:/shapes/soft-mail/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '9600 gold'
+   weight: 52
+   defense: 19
+   enchantmentCapacity: 120
 
 See also
 --------

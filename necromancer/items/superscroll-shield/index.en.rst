@@ -7,18 +7,10 @@ Elven Scroll of Shield
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3645
-   * - Base value
-     - 100000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Shield
-   * - Spell power
-     - 100
+   id: 3645
+   baseValue: '100000 gold'
+   weight: 1
+   spell: 'Shield'
+   spellPower: 100

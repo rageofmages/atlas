@@ -7,12 +7,12 @@ Axeman
 Characteristics
 ---------------
 
-.. human-characteristics:: ./characteristics.yaml
+.. human:: ./characteristics.yaml
 
 Hidden characteristics
 ----------------------
 
-.. human-characteristics:: ./characteristics.yaml
+.. human:: ./characteristics.yaml
    :type: hidden
 
 Equipment

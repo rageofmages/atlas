@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 8491
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Клевец <~:/shapes/pick-hammer/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 2760 золотых
-   * - Вес
-     - 50
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 11–22
-   * - Бонус к атаке
-     - 1
-   * - Магическая сила
-     - 2
-   * - Дальность
-     - 1
+   id: 8491
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Клевец <~:/shapes/pick-hammer/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '2760 золотых'
+   weight: 50
+   attackType: 'Дубина'
+   physicalDamage: '11–22'
+   attackBonus: 1
+   enchantmentCapacity: 2
+   range: 1
 
 См. также
 ---------

@@ -7,35 +7,20 @@ Iron Two Handed Axe
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 275
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Two-Handed Axe <~:/shapes/two-handed-axe/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 900 gold
-   * - Weight
-     - 60
-   * - Attack type
-     - Axe
-   * - Physical damage
-     - 10–19
-   * - Range
-     - 1
+   id: 275
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Two-Handed Axe <~:/shapes/two-handed-axe/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '900 gold'
+   weight: 60
+   attackType: 'Axe'
+   physicalDamage: '10–19'
+   range: 1
 
 See also
 --------

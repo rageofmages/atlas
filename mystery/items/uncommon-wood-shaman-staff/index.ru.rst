@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 33070
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Дерево <~:/materials/wood/>`_
-   * - Форма
-     - `Резной посох <~:/shapes/shaman-staff/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Маг
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 167 золотых
-   * - Вес
-     - 6
-   * - Магическая сила
-     - 40
-   * - Дальность
-     - 4
+   id: 33070
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Дерево <~:/materials/wood/>`_'
+   shape: '`Резной посох <~:/shapes/shaman-staff/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Маг'
+   handling: 'Двуручный'
+   baseValue: '167 золотых'
+   weight: 6
+   enchantmentCapacity: 40
+   range: 4
 
 См. также
 ---------

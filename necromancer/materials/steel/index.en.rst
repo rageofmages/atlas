@@ -1,7 +1,7 @@
 Steel
 =====
 
-.. material-characteristics:: ./characteristics.yaml
+.. material:: ./characteristics.yaml
 
 See also
 --------

@@ -7,37 +7,21 @@ Iron Mace
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 265
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Mace <~:/shapes/mace/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 290 gold
-   * - Weight
-     - 20
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 5–10
-   * - Attack bonus
-     - 2
-   * - Range
-     - 1
+   id: 265
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Mace <~:/shapes/mace/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '290 gold'
+   weight: 20
+   attackType: 'Bludgeon'
+   physicalDamage: '5–10'
+   attackBonus: 2
+   range: 1
 
 See also
 --------

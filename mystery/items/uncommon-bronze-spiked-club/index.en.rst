@@ -7,39 +7,22 @@ Bronze Spiked Club (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4392
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Spiked Club <~:/shapes/spiked-club/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 32 gold
-   * - Weight
-     - 6
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 3–6
-   * - Attack bonus
-     - 1
-   * - Enchantment capacity
-     - 6
-   * - Range
-     - 1
+   id: 4392
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Spiked Club <~:/shapes/spiked-club/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '32 gold'
+   weight: 6
+   attackType: 'Bludgeon'
+   physicalDamage: '3–6'
+   attackBonus: 1
+   enchantmentCapacity: 6
+   range: 1
 
 See also
 --------

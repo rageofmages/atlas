@@ -1,27 +1,16 @@
 Low Hat
 =======
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 5
-   * - Category
-     - Armor
-   * - Required class
-     - Mage
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Base value
-     - 100 gold
-   * - Base weight
-     - 20
-   * - Base defense
-     - 22
-   * - Materials
-     - `None <~:/materials/none/>`_
+   id: 5
+   category: 'Armor'
+   requiredClass: 'Mage'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   baseValue: '100 gold'
+   baseWeight: 20
+   baseDefense: 22
+   materials: '`None <~:/materials/none/>`_'
 
 See also
 --------

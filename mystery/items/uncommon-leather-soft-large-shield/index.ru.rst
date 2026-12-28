@@ -7,29 +7,17 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 41510
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Кожа <~:/materials/leather/>`_
-   * - Форма
-     - `Кожаный большой щит <~:/shapes/soft-large-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 21 золотых
-   * - Вес
-     - 9
-   * - Защита
-     - 6
+   id: 41510
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Кожа <~:/materials/leather/>`_'
+   shape: '`Кожаный большой щит <~:/shapes/soft-large-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '21 золотых'
+   weight: 9
+   defense: 6
 
 См. также
 ---------

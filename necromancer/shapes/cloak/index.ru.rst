@@ -1,27 +1,16 @@
 Мантия мага
 ===========
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 11
-   * - Категория
-     - Доспех
-   * - Требуемый класс
-     - Маг
-   * - Ячейка экипировки
-     - `Верхний слой <~:/equipment-slots/outer-layer/>`_
-   * - Базовая стоимость
-     - 150 золотых
-   * - Базовый вес
-     - 30
-   * - Базовая защита
-     - 28
-   * - Материалы
-     - `Никакой <~:/materials/none/>`_
+   id: 11
+   category: 'Доспех'
+   requiredClass: 'Маг'
+   equipmentSlot: '`Верхний слой <~:/equipment-slots/outer-layer/>`_'
+   baseValue: '150 золотых'
+   baseWeight: 30
+   baseDefense: 28
+   materials: '`Никакой <~:/materials/none/>`_'
 
 См. также
 ---------

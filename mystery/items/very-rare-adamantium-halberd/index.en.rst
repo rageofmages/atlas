@@ -7,39 +7,22 @@ Adamantium Halberd (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24944
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Halberd <~:/shapes/halberd/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 128000 gold
-   * - Weight
-     - 46
-   * - Attack type
-     - Pike
-   * - Physical damage
-     - 22–44
-   * - Defense
-     - 9
-   * - Enchantment capacity
-     - 200
-   * - Range
-     - 1
+   id: 24944
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Halberd <~:/shapes/halberd/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '128000 gold'
+   weight: 46
+   attackType: 'Pike'
+   physicalDamage: '22–44'
+   defense: 9
+   enchantmentCapacity: 200
+   range: 1
 
 See also
 --------

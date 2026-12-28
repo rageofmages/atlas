@@ -1,31 +1,18 @@
 Дубина
 ======
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 7
-   * - Категория
-     - Оружие
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 21 золотой
-   * - Базовый вес
-     - 8
-   * - Базовый физический урон
-     - 13–26
-   * - Базовый бонус к атаке
-     - 2
-   * - Материалы
-     - `Дерево <~:/materials/wood/>`_, `волшебное дерево <~:/materials/magic-wood/>`_
+   id: 7
+   category: 'Оружие'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   handling: 'Одноручный'
+   baseValue: '21 золотой'
+   baseWeight: 8
+   basePhysicalDamage: '13–26'
+   baseAttackBonus: 2
+   materials: '`Дерево <~:/materials/wood/>`_, `волшебное дерево <~:/materials/magic-wood/>`_'
 
 См. также
 ---------

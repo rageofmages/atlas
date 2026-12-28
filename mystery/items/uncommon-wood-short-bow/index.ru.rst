@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 33076
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Дерево <~:/materials/wood/>`_
-   * - Форма
-     - `Короткий лук <~:/shapes/short-bow/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 267 золотых
-   * - Вес
-     - 3
-   * - Тип атаки
-     - Стрельба
-   * - Физический урон
-     - 3–5
-   * - Бонус к атаке
-     - 10
-   * - Магическая сила
-     - 40
-   * - Дальность
-     - 4
+   id: 33076
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Дерево <~:/materials/wood/>`_'
+   shape: '`Короткий лук <~:/shapes/short-bow/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '267 золотых'
+   weight: 3
+   attackType: 'Стрельба'
+   physicalDamage: '3–5'
+   attackBonus: 10
+   enchantmentCapacity: 40
+   range: 4
 
 См. также
 ---------

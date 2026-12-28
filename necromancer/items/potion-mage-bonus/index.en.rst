@@ -7,21 +7,13 @@ Potion of Mage Bonus
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3660
-   * - Base value
-     - 5000 gold
-   * - Weight
-     - 1
-   * - Effect
-     - Mana regeneration +250
-   * - Duration (game ticks)
-     - 1920
+   id: 3660
+   baseValue: '5000 gold'
+   weight: 1
+   effect: 'Mana regeneration +250'
+   duration: 1920
 
 See also
 --------

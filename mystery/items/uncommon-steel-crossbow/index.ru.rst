@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 8502
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Арбалет <~:/shapes/crossbow/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 12000 золотых
-   * - Вес
-     - 57
-   * - Тип атаки
-     - Стрельба
-   * - Физический урон
-     - 8–17
-   * - Бонус к атаке
-     - 2
-   * - Магическая сила
-     - 2
-   * - Дальность
-     - 6
+   id: 8502
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Арбалет <~:/shapes/crossbow/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '12000 золотых'
+   weight: 57
+   attackType: 'Стрельба'
+   physicalDamage: '8–17'
+   attackBonus: 2
+   enchantmentCapacity: 2
+   range: 6
 
 См. также
 ---------

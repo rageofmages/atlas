@@ -7,33 +7,19 @@ Magic Wood Tower Shield (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 37449
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Magic Wood <~:/materials/magic-wood/>`_
-   * - Shape
-     - `Wooden Tower Shield <~:/shapes/wooden-tower-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 57600 gold
-   * - Weight
-     - 84
-   * - Defense
-     - 44
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 450
+   id: 37449
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Magic Wood <~:/materials/magic-wood/>`_'
+   shape: '`Wooden Tower Shield <~:/shapes/wooden-tower-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '57600 gold'
+   weight: 84
+   defense: 44
+   absorption: 1
+   enchantmentCapacity: 450
 
 See also
 --------

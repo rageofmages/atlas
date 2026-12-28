@@ -1,27 +1,16 @@
 Кожаные перчатки
 ================
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 24
-   * - Категория
-     - Доспех
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Кисти рук <~:/equipment-slots/hands/>`_
-   * - Базовая стоимость
-     - 64 золотых
-   * - Базовый вес
-     - 8
-   * - Базовая защита
-     - 10
-   * - Материалы
-     - `Кожа <~:/materials/leather/>`_, `прочная кожа <~:/materials/hard-leather/>`_, `драконья кожа <~:/materials/dragon-leather/>`_
+   id: 24
+   category: 'Доспех'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Кисти рук <~:/equipment-slots/hands/>`_'
+   baseValue: '64 золотых'
+   baseWeight: 8
+   baseDefense: 10
+   materials: '`Кожа <~:/materials/leather/>`_, `прочная кожа <~:/materials/hard-leather/>`_, `драконья кожа <~:/materials/dragon-leather/>`_'
 
 См. также
 ---------

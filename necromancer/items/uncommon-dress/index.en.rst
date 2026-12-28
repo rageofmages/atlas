@@ -7,31 +7,18 @@ Mage's Dress (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63278
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Dress <~:/shapes/dress/>`_
-   * - Equipment slot
-     - `Body <~:/equipment-slots/body/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 4000 gold
-   * - Weight
-     - 13
-   * - Defense
-     - 11
-   * - Enchantment capacity
-     - 300
+   id: 63278
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Dress <~:/shapes/dress/>`_'
+   equipmentSlot: '`Body <~:/equipment-slots/body/>`_'
+   requiredClass: 'Mage'
+   baseValue: '4000 gold'
+   weight: 13
+   defense: 11
+   enchantmentCapacity: 300
 
 See also
 --------

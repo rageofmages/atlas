@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 17505
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Золото <~:/materials/gold/>`_
-   * - Форма
-     - `Браслет <~:/shapes/ring/>`_
-   * - Ячейка экипировки
-     - `Браслет <~:/equipment-slots/ring/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 2400 золотых
-   * - Вес
-     - 3
-   * - Защита
-     - 1
-   * - Магическая сила
-     - 400
+   id: 17505
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Золото <~:/materials/gold/>`_'
+   shape: '`Браслет <~:/shapes/ring/>`_'
+   equipmentSlot: '`Браслет <~:/equipment-slots/ring/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '2400 золотых'
+   weight: 3
+   defense: 1
+   enchantmentCapacity: 400
 
 См. также
 ---------

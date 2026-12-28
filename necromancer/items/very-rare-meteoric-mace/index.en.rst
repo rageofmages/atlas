@@ -7,36 +7,19 @@ Meteoric Mace
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 29033
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Meteoric <~:/materials/meteoric/>`_
-   * - Shape
-     - `Mace <~:/shapes/mace/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 290000 gold
-   * - Weight
-     - 39
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 25–50
-   * - Attack bonus
-     - 9
-   * - Enchantment capacity
-     - 400
-   * - Range
-     - 1
+   id: 29033
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Meteoric <~:/materials/meteoric/>`_'
+   shape: '`Mace <~:/shapes/mace/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '290000 gold'
+   weight: 39
+   attackType: 'Bludgeon'
+   physicalDamage: '25–50'
+   attackBonus: 9
+   enchantmentCapacity: 400
+   range: 1

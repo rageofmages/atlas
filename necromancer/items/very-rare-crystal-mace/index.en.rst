@@ -7,36 +7,19 @@ Crystal Mace
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 57705
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Crystal <~:/materials/crystal/>`_
-   * - Shape
-     - `Mace <~:/shapes/mace/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 2610000 gold
-   * - Weight
-     - 52
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 27–54
-   * - Attack bonus
-     - 10
-   * - Enchantment capacity
-     - 600
-   * - Range
-     - 1
+   id: 57705
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Crystal <~:/materials/crystal/>`_'
+   shape: '`Mace <~:/shapes/mace/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '2610000 gold'
+   weight: 52
+   attackType: 'Bludgeon'
+   physicalDamage: '27–54'
+   attackBonus: 10
+   enchantmentCapacity: 600
+   range: 1

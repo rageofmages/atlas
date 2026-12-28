@@ -7,18 +7,10 @@ Elven Scroll of Summon
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3643
-   * - Base value
-     - 300000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Summon
-   * - Spell power
-     - 100
+   id: 3643
+   baseValue: '300000 gold'
+   weight: 1
+   spell: 'Summon'
+   spellPower: 100

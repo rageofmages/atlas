@@ -7,39 +7,22 @@ Mithrill Short Sword (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 20867
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Short Sword <~:/shapes/short-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 5
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 12–21
-   * - Attack bonus
-     - 15
-   * - Enchantment capacity
-     - 100
-   * - Range
-     - 1
+   id: 20867
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Short Sword <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '10000 gold'
+   weight: 5
+   attackType: 'Blade'
+   physicalDamage: '12–21'
+   attackBonus: 15
+   enchantmentCapacity: 100
+   range: 1
 
 See also
 --------

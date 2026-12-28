@@ -7,37 +7,21 @@ Iron Morning Star
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 266
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Morning Star <~:/shapes/morning-star/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 600 gold
-   * - Weight
-     - 20
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 6–13
-   * - Attack bonus
-     - 1
-   * - Range
-     - 1
+   id: 266
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Morning Star <~:/shapes/morning-star/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '600 gold'
+   weight: 20
+   attackType: 'Bludgeon'
+   physicalDamage: '6–13'
+   attackBonus: 1
+   range: 1
 
 See also
 --------

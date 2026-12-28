@@ -7,41 +7,23 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 4367
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Копьё <~:/shapes/pike/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 150 золотых
-   * - Вес
-     - 10
-   * - Тип атаки
-     - Копьё
-   * - Физический урон
-     - 4–8
-   * - Бонус к атаке
-     - 1
-   * - Защита
-     - 1
-   * - Магическая сила
-     - 3
-   * - Дальность
-     - 1
+   id: 4367
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Копьё <~:/shapes/pike/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '150 золотых'
+   weight: 10
+   attackType: 'Копьё'
+   physicalDamage: '4–8'
+   attackBonus: 1
+   defense: 1
+   enchantmentCapacity: 3
+   range: 1
 
 См. также
 ---------

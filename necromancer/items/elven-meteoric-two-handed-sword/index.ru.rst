@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 29062
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Двуручный меч <~:/shapes/two-handed-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 640000 золотых
-   * - Вес
-     - 60
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 35–69
-   * - Бонус к атаке
-     - 15
-   * - Магическая сила
-     - 500
-   * - Дальность
-     - 1
+   id: 29062
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Двуручный меч <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '640000 золотых'
+   weight: 60
+   attackType: 'Меч'
+   physicalDamage: '35–69'
+   attackBonus: 15
+   enchantmentCapacity: 500
+   range: 1
 
 См. также
 ---------

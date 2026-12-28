@@ -7,31 +7,18 @@ Mage's Cap (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63012
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Cap <~:/shapes/cap/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 20 gold
-   * - Weight
-     - 3
-   * - Defense
-     - 1
-   * - Enchantment capacity
-     - 300
+   id: 63012
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Cap <~:/shapes/cap/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Mage'
+   baseValue: '20 gold'
+   weight: 3
+   defense: 1
+   enchantmentCapacity: 300
 
 See also
 --------

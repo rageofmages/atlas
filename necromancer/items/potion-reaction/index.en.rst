@@ -7,19 +7,12 @@ Potion of Reaction
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3650
-   * - Base value
-     - 1000000 gold
-   * - Weight
-     - 1
-   * - Effect
-     - Reaction +1
+   id: 3650
+   baseValue: '1000000 gold'
+   weight: 1
+   effect: 'Reaction +1'
 
 See also
 --------

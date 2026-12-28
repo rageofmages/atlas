@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 29046
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Метеорит <~:/materials/meteoric/>`_
-   * - Форма
-     - `Арбалет <~:/shapes/crossbow/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 768000 золотых
-   * - Вес
-     - 78
-   * - Тип атаки
-     - Стрельба
-   * - Физический урон
-     - 25–50
-   * - Бонус к атаке
-     - 9
-   * - Магическая сила
-     - 400
-   * - Дальность
-     - 6
+   id: 29046
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Метеорит <~:/materials/meteoric/>`_'
+   shape: '`Арбалет <~:/shapes/crossbow/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Двуручный'
+   baseValue: '768000 золотых'
+   weight: 78
+   attackType: 'Стрельба'
+   physicalDamage: '25–50'
+   attackBonus: 9
+   enchantmentCapacity: 400
+   range: 6
 
 См. также
 ---------

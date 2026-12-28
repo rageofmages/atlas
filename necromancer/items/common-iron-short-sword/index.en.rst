@@ -7,37 +7,21 @@ Iron Short Sword
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 259
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Short Sword <~:/shapes/short-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 250 gold
-   * - Weight
-     - 10
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 5–8
-   * - Attack bonus
-     - 5
-   * - Range
-     - 1
+   id: 259
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Short Sword <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '250 gold'
+   weight: 10
+   attackType: 'Blade'
+   physicalDamage: '5–8'
+   attackBonus: 5
+   range: 1
 
 See also
 --------

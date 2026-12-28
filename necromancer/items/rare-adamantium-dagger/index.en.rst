@@ -7,39 +7,22 @@ Adamantium Dagger (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24898
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Dagger <~:/shapes/dagger/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 12000 gold
-   * - Weight
-     - 6
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 11–17
-   * - Attack bonus
-     - 29
-   * - Enchantment capacity
-     - 150
-   * - Range
-     - 1
+   id: 24898
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Dagger <~:/shapes/dagger/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '12000 gold'
+   weight: 6
+   attackType: 'Blade'
+   physicalDamage: '11–17'
+   attackBonus: 29
+   enchantmentCapacity: 150
+   range: 1
 
 See also
 --------

@@ -7,33 +7,19 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 33287
-   * - Качество
-     - `Обычное <~:/qualities/common/>`_
-   * - Материал
-     - `Дерево <~:/materials/wood/>`_
-   * - Форма
-     - `Деревянный большой щит <~:/shapes/wooden-large-shield/>`_
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Требуемый класс
-     - Воин
-   * - Базовая стоимость
-     - 175 золотых
-   * - Вес
-     - 20
-   * - Защита
-     - 10
-   * - Броня
-     - 1
-   * - Магическая сила
-     - 20
+   id: 33287
+   quality: '`Обычное <~:/qualities/common/>`_'
+   material: '`Дерево <~:/materials/wood/>`_'
+   shape: '`Деревянный большой щит <~:/shapes/wooden-large-shield/>`_'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Воин'
+   baseValue: '175 золотых'
+   weight: 20
+   defense: 10
+   absorption: 1
+   enchantmentCapacity: 20
 
 См. также
 ---------

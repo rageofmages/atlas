@@ -7,37 +7,21 @@ Mithrill Two Handed Axe
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 20819
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Mithrill <~:/materials/mithrill/>`_
-   * - Shape
-     - `Two-Handed Axe <~:/shapes/two-handed-axe/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 28800 gold
-   * - Weight
-     - 36
-   * - Attack type
-     - Axe
-   * - Physical damage
-     - 24–48
-   * - Enchantment capacity
-     - 60
-   * - Range
-     - 1
+   id: 20819
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Mithrill <~:/materials/mithrill/>`_'
+   shape: '`Two-Handed Axe <~:/shapes/two-handed-axe/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '28800 gold'
+   weight: 36
+   attackType: 'Axe'
+   physicalDamage: '24–48'
+   enchantmentCapacity: 60
+   range: 1
 
 See also
 --------

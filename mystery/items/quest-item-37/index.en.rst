@@ -7,12 +7,7 @@ Dragon's Tooth
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3621
-   * - Weight
-     - 1
+   id: 3621
+   weight: 1

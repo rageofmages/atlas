@@ -1,27 +1,16 @@
 Кожаный малый щит
 =================
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 3
-   * - Категория
-     - Щит
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Базовая стоимость
-     - 350 золотых
-   * - Базовый вес
-     - 20
-   * - Базовая защита
-     - 49
-   * - Материалы
-     - `Кожа <~:/materials/leather/>`_, `прочная кожа <~:/materials/hard-leather/>`_, `драконья кожа <~:/materials/dragon-leather/>`_
+   id: 3
+   category: 'Щит'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   baseValue: '350 золотых'
+   baseWeight: 20
+   baseDefense: 49
+   materials: '`Кожа <~:/materials/leather/>`_, `прочная кожа <~:/materials/hard-leather/>`_, `драконья кожа <~:/materials/dragon-leather/>`_'
 
 См. также
 ---------

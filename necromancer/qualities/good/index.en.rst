@@ -1,7 +1,7 @@
 Good
 ====
 
-.. quality-characteristics:: ./characteristics.yaml
+.. quality:: ./characteristics.yaml
 
 See also
 --------

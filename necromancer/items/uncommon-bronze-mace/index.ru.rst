@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 4393
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Бронза <~:/materials/bronze/>`_
-   * - Форма
-     - `Булава <~:/shapes/mace/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 145 золотых
-   * - Вес
-     - 11
-   * - Тип атаки
-     - Дубина
-   * - Физический урон
-     - 4–9
-   * - Бонус к атаке
-     - 2
-   * - Магическая сила
-     - 6
-   * - Дальность
-     - 1
+   id: 4393
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Бронза <~:/materials/bronze/>`_'
+   shape: '`Булава <~:/shapes/mace/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '145 золотых'
+   weight: 11
+   attackType: 'Дубина'
+   physicalDamage: '4–9'
+   attackBonus: 2
+   enchantmentCapacity: 6
+   range: 1
 
 См. также
 ---------

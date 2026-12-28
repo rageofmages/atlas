@@ -7,39 +7,22 @@ Bronze Short Sword (Common)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4355
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Short Sword <~:/shapes/short-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 63 gold
-   * - Weight
-     - 5
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 3–6
-   * - Attack bonus
-     - 5
-   * - Enchantment capacity
-     - 3
-   * - Range
-     - 1
+   id: 4355
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Short Sword <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '63 gold'
+   weight: 5
+   attackType: 'Blade'
+   physicalDamage: '3–6'
+   attackBonus: 5
+   enchantmentCapacity: 3
+   range: 1
 
 See also
 --------

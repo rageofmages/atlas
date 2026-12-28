@@ -15,25 +15,15 @@ for each of them.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. spell::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3
-   * - Magic school
-     - Fire
-   * - Target
-     - Map cell
-   * - Mana cost
-     - 30
-   * - Base range
-     - 6
-   * - Base damage per pulse
-     - 1–3
-   * - Base duration
-     - 15 game seconds (240 ticks)
+   id: 3
+   magicSchool: 'Fire'
+   target: 'Map cell'
+   manaCost: 30
+   baseRange: 6
+   baseDamagePerPulse: '1–3'
+   baseDuration: '15 game seconds (240 ticks)'
 
 For a cast from the spellbook, spell power is Fire skill plus Mind minus 30,
 clamped to 0–100:

@@ -7,37 +7,21 @@ Adamantium Axe (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24946
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Axe <~:/shapes/axe/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 210000 gold
-   * - Weight
-     - 39
-   * - Attack type
-     - Axe
-   * - Physical damage
-     - 23–49
-   * - Enchantment capacity
-     - 200
-   * - Range
-     - 1
+   id: 24946
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Axe <~:/shapes/axe/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '210000 gold'
+   weight: 39
+   attackType: 'Axe'
+   physicalDamage: '23–49'
+   enchantmentCapacity: 200
+   range: 1
 
 See also
 --------

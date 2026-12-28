@@ -1,27 +1,16 @@
 Кулачный щит
 ============
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 1
-   * - Категория
-     - Щит
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Щит <~:/equipment-slots/shield/>`_
-   * - Базовая стоимость
-     - 12 золотых
-   * - Базовый вес
-     - 10
-   * - Базовая защита
-     - 20
-   * - Материалы
-     - `Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_
+   id: 1
+   category: 'Щит'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Щит <~:/equipment-slots/shield/>`_'
+   baseValue: '12 золотых'
+   baseWeight: 10
+   baseDefense: 20
+   materials: '`Железо <~:/materials/iron/>`_, `бронза <~:/materials/bronze/>`_'
 
 См. также
 ---------

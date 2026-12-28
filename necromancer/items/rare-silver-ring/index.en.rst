@@ -7,31 +7,18 @@ Silver Ring (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 13377
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Silver <~:/materials/silver/>`_
-   * - Shape
-     - `Ring <~:/shapes/ring/>`_
-   * - Equipment slot
-     - `Ring <~:/equipment-slots/ring/>`_
-   * - Required class
-     - Warrior or mage
-   * - Base value
-     - 800 gold
-   * - Weight
-     - 3
-   * - Defense
-     - 1
-   * - Enchantment capacity
-     - 150
+   id: 13377
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Silver <~:/materials/silver/>`_'
+   shape: '`Ring <~:/shapes/ring/>`_'
+   equipmentSlot: '`Ring <~:/equipment-slots/ring/>`_'
+   requiredClass: 'Warrior or mage'
+   baseValue: '800 gold'
+   weight: 3
+   defense: 1
+   enchantmentCapacity: 150
 
 See also
 --------

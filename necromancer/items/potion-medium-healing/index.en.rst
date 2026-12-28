@@ -7,19 +7,12 @@ Small Potion of Healing
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3654
-   * - Base value
-     - 1000 gold
-   * - Weight
-     - 1
-   * - Effect
-     - Life +30
+   id: 3654
+   baseValue: '1000 gold'
+   weight: 1
+   effect: 'Life +30'
 
 See also
 --------

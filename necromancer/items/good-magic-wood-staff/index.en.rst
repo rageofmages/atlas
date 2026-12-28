@@ -7,30 +7,16 @@ Magic Wood Skeleton Staff
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 37325
-   * - Quality
-     - `Good <~:/qualities/good/>`_
-   * - Material
-     - `Magic Wood <~:/materials/magic-wood/>`_
-   * - Shape
-     - `Staff <~:/shapes/staff/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Mage
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 48000 gold
-   * - Weight
-     - 9
-   * - Enchantment capacity
-     - 750
-   * - Range
-     - 6
+   id: 37325
+   quality: '`Good <~:/qualities/good/>`_'
+   material: '`Magic Wood <~:/materials/magic-wood/>`_'
+   shape: '`Staff <~:/shapes/staff/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Mage'
+   handling: 'Two-handed'
+   baseValue: '48000 gold'
+   weight: 9
+   enchantmentCapacity: 750
+   range: 6

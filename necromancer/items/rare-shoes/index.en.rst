@@ -7,31 +7,18 @@ Mage's Shoes (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 64603
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Shoes <~:/shapes/shoes/>`_
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 4000 gold
-   * - Weight
-     - 4
-   * - Defense
-     - 5
-   * - Enchantment capacity
-     - 450
+   id: 64603
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Shoes <~:/shapes/shoes/>`_'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Mage'
+   baseValue: '4000 gold'
+   weight: 4
+   defense: 5
+   enchantmentCapacity: 450
 
 See also
 --------

@@ -7,31 +7,18 @@ Mage's Cap (Elven)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63108
-   * - Quality
-     - `Elven <~:/qualities/elven/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Cap <~:/shapes/cap/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 80 gold
-   * - Weight
-     - 3
-   * - Defense
-     - 2
-   * - Enchantment capacity
-     - 750
+   id: 63108
+   quality: '`Elven <~:/qualities/elven/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Cap <~:/shapes/cap/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Mage'
+   baseValue: '80 gold'
+   weight: 3
+   defense: 2
+   enchantmentCapacity: 750
 
 See also
 --------

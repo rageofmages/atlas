@@ -7,37 +7,21 @@ Bronze Axe (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 4402
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Bronze <~:/materials/bronze/>`_
-   * - Shape
-     - `Axe <~:/shapes/axe/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - One-handed
-   * - Base value
-     - 350 gold
-   * - Weight
-     - 17
-   * - Attack type
-     - Axe
-   * - Physical damage
-     - 5–11
-   * - Enchantment capacity
-     - 6
-   * - Range
-     - 1
+   id: 4402
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Bronze <~:/materials/bronze/>`_'
+   shape: '`Axe <~:/shapes/axe/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'One-handed'
+   baseValue: '350 gold'
+   weight: 17
+   attackType: 'Axe'
+   physicalDamage: '5–11'
+   enchantmentCapacity: 6
+   range: 1
 
 See also
 --------

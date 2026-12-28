@@ -23,12 +23,12 @@ It occupies 2 × 2 cells on the map.
 Characteristics
 ---------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
 
 Hidden characteristics
 ----------------------
 
-.. monster-characteristics:: ./characteristics.yaml
+.. monster:: ./characteristics.yaml
    :type: hidden
 
 Behavior
@@ -39,19 +39,17 @@ At level 4, the ogre sometimes casts Haste on itself.
 Rewards
 -------
 
-.. list-table::
-   :header-rows: 1
+.. monster-loot::
 
-   * - Level
-     - 1
-     - 2
-     - 3
-     - 4
-   * - Gold collected from sack
-     - 0 or 50–300
-     - 0 or 550–3300
-     - 0 or 6050–36300
-     - 0 or 1017–132084
+   levels:
+     - level: 1
+       gold: '0 or 50–300'
+     - level: 2
+       gold: '0 or 550–3300'
+     - level: 3
+       gold: '0 or 6050–36300'
+     - level: 4
+       gold: '0 or 1017–132084'
 
 Campaign encounters
 -------------------

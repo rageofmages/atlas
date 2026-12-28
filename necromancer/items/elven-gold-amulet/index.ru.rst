@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 17794
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Золото <~:/materials/gold/>`_
-   * - Форма
-     - `Амулет <~:/shapes/amulet/>`_
-   * - Ячейка экипировки
-     - `Амулет <~:/equipment-slots/amulet/>`_
-   * - Требуемый класс
-     - Воин или маг
-   * - Базовая стоимость
-     - 4800 золотых
-   * - Вес
-     - 4
-   * - Защита
-     - 1
-   * - Магическая сила
-     - 500
+   id: 17794
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Золото <~:/materials/gold/>`_'
+   shape: '`Амулет <~:/shapes/amulet/>`_'
+   equipmentSlot: '`Амулет <~:/equipment-slots/amulet/>`_'
+   requiredClass: 'Воин или маг'
+   baseValue: '4800 золотых'
+   weight: 4
+   defense: 1
+   enchantmentCapacity: 500
 
 См. также
 ---------

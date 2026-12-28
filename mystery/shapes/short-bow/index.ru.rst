@@ -1,33 +1,19 @@
 Короткий лук
 ============
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 20
-   * - Категория
-     - Оружие
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Хват
-     - Двуручный
-   * - Базовая стоимость
-     - 800 золотых
-   * - Базовый вес
-     - 5
-   * - Базовый физический урон
-     - 18–36
-   * - Базовый бонус к атаке
-     - 8
-   * - Дистанция
-     - 4
-   * - Материалы
-     - `Дерево <~:/materials/wood/>`_, `волшебное дерево <~:/materials/magic-wood/>`_
+   id: 20
+   category: 'Оружие'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   handling: 'Двуручный'
+   baseValue: '800 золотых'
+   baseWeight: 5
+   basePhysicalDamage: '18–36'
+   baseAttackBonus: 8
+   range: 4
+   materials: '`Дерево <~:/materials/wood/>`_, `волшебное дерево <~:/materials/magic-wood/>`_'
 
 См. также
 ---------

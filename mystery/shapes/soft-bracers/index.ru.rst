@@ -1,27 +1,16 @@
 Кожаные наручи
 ==============
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор формы
-     - 21
-   * - Категория
-     - Доспех
-   * - Требуемый класс
-     - Воин
-   * - Ячейка экипировки
-     - `Наручи <~:/equipment-slots/bracers/>`_
-   * - Базовая стоимость
-     - 64 золотых
-   * - Базовый вес
-     - 15
-   * - Базовая защита
-     - 15
-   * - Материалы
-     - `Кожа <~:/materials/leather/>`_, `прочная кожа <~:/materials/hard-leather/>`_, `драконья кожа <~:/materials/dragon-leather/>`_
+   id: 21
+   category: 'Доспех'
+   requiredClass: 'Воин'
+   equipmentSlot: '`Наручи <~:/equipment-slots/bracers/>`_'
+   baseValue: '64 золотых'
+   baseWeight: 15
+   baseDefense: 15
+   materials: '`Кожа <~:/materials/leather/>`_, `прочная кожа <~:/materials/hard-leather/>`_, `драконья кожа <~:/materials/dragon-leather/>`_'
 
 См. также
 ---------

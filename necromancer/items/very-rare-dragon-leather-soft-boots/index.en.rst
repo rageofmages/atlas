@@ -7,31 +7,18 @@ Dragon Leather Boots
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 52348
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Dragon Leather <~:/materials/dragon-leather/>`_
-   * - Shape
-     - `Soft Boots <~:/shapes/soft-boots/>`_
-   * - Equipment slot
-     - `Feet <~:/equipment-slots/feet/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 300000 gold
-   * - Weight
-     - 20
-   * - Defense
-     - 26
-   * - Enchantment capacity
-     - 600
+   id: 52348
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Dragon Leather <~:/materials/dragon-leather/>`_'
+   shape: '`Soft Boots <~:/shapes/soft-boots/>`_'
+   equipmentSlot: '`Feet <~:/equipment-slots/feet/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '300000 gold'
+   weight: 20
+   defense: 26
+   enchantmentCapacity: 600
 
 See also
 --------

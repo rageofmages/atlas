@@ -7,37 +7,21 @@ Iron Two Handed Sword
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 262
-   * - Quality
-     - `Common <~:/qualities/common/>`_
-   * - Material
-     - `Iron <~:/materials/iron/>`_
-   * - Shape
-     - `Two-Handed Sword <~:/shapes/two-handed-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 800 gold
-   * - Weight
-     - 40
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 8–16
-   * - Attack bonus
-     - 3
-   * - Range
-     - 1
+   id: 262
+   quality: '`Common <~:/qualities/common/>`_'
+   material: '`Iron <~:/materials/iron/>`_'
+   shape: '`Two-Handed Sword <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '800 gold'
+   weight: 40
+   attackType: 'Blade'
+   physicalDamage: '8–16'
+   attackBonus: 3
+   range: 1
 
 See also
 --------

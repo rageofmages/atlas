@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 8483
-   * - Качество
-     - `Необычное <~:/qualities/uncommon/>`_
-   * - Материал
-     - `Сталь <~:/materials/steel/>`_
-   * - Форма
-     - `Короткий меч <~:/shapes/short-sword/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 1500 золотых
-   * - Вес
-     - 14
-   * - Тип атаки
-     - Меч
-   * - Физический урон
-     - 7–13
-   * - Бонус к атаке
-     - 6
-   * - Магическая сила
-     - 2
-   * - Дальность
-     - 1
+   id: 8483
+   quality: '`Необычное <~:/qualities/uncommon/>`_'
+   material: '`Сталь <~:/materials/steel/>`_'
+   shape: '`Короткий меч <~:/shapes/short-sword/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '1500 золотых'
+   weight: 14
+   attackType: 'Меч'
+   physicalDamage: '7–13'
+   attackBonus: 6
+   enchantmentCapacity: 2
+   range: 1
 
 См. также
 ---------

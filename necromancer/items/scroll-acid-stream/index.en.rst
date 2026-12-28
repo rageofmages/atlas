@@ -7,18 +7,10 @@ Scroll of Acid Stream
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3598
-   * - Base value
-     - 40000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Acid Stream
-   * - Spell power
-     - 50
+   id: 3598
+   baseValue: '40000 gold'
+   weight: 1
+   spell: 'Acid Stream'
+   spellPower: 50

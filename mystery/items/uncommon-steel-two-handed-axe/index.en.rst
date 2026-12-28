@@ -7,37 +7,21 @@ Steel Two Handed Axe
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 8499
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Two-Handed Axe <~:/shapes/two-handed-axe/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 5400 gold
-   * - Weight
-     - 86
-   * - Attack type
-     - Axe
-   * - Physical damage
-     - 15–31
-   * - Enchantment capacity
-     - 2
-   * - Range
-     - 1
+   id: 8499
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Two-Handed Axe <~:/shapes/two-handed-axe/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '5400 gold'
+   weight: 86
+   attackType: 'Axe'
+   physicalDamage: '15–31'
+   enchantmentCapacity: 2
+   range: 1
 
 See also
 --------

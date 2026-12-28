@@ -7,39 +7,22 @@ Adamantium Two Handed Sword (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 24902
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Adamantium <~:/materials/adamantium/>`_
-   * - Shape
-     - `Two-Handed Sword <~:/shapes/two-handed-sword/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 96000 gold
-   * - Weight
-     - 48
-   * - Attack type
-     - Blade
-   * - Physical damage
-     - 26–52
-   * - Attack bonus
-     - 9
-   * - Enchantment capacity
-     - 150
-   * - Range
-     - 1
+   id: 24902
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Adamantium <~:/materials/adamantium/>`_'
+   shape: '`Two-Handed Sword <~:/shapes/two-handed-sword/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '96000 gold'
+   weight: 48
+   attackType: 'Blade'
+   physicalDamage: '26–52'
+   attackBonus: 9
+   enchantmentCapacity: 150
+   range: 1
 
 See also
 --------

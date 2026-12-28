@@ -7,31 +7,18 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 63374
-   * - Качество
-     - `Эльфийское <~:/qualities/elven/>`_
-   * - Материал
-     - `Никакой <~:/materials/none/>`_
-   * - Форма
-     - `Облачение мага <~:/shapes/dress/>`_
-   * - Ячейка экипировки
-     - `Корпус <~:/equipment-slots/body/>`_
-   * - Требуемый класс
-     - Маг
-   * - Базовая стоимость
-     - 10000 золотых
-   * - Вес
-     - 12
-   * - Защита
-     - 15
-   * - Магическая сила
-     - 750
+   id: 63374
+   quality: '`Эльфийское <~:/qualities/elven/>`_'
+   material: '`Никакой <~:/materials/none/>`_'
+   shape: '`Облачение мага <~:/shapes/dress/>`_'
+   equipmentSlot: '`Корпус <~:/equipment-slots/body/>`_'
+   requiredClass: 'Маг'
+   baseValue: '10000 золотых'
+   weight: 12
+   defense: 15
+   enchantmentCapacity: 750
 
 См. также
 ---------

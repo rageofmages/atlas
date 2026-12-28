@@ -7,34 +7,18 @@ Crystal War Hammer
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 57708
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `Crystal <~:/materials/crystal/>`_
-   * - Shape
-     - `War Hammer <~:/shapes/war-hammer/>`_
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Required class
-     - Warrior
-   * - Handling
-     - Two-handed
-   * - Base value
-     - 7200000 gold
-   * - Weight
-     - 182
-   * - Attack type
-     - Bludgeon
-   * - Physical damage
-     - 41–108
-   * - Enchantment capacity
-     - 600
-   * - Range
-     - 1
+   id: 57708
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`Crystal <~:/materials/crystal/>`_'
+   shape: '`War Hammer <~:/shapes/war-hammer/>`_'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Warrior'
+   handling: 'Two-handed'
+   baseValue: '7200000 gold'
+   weight: 182
+   attackType: 'Bludgeon'
+   physicalDamage: '41–108'
+   enchantmentCapacity: 600
+   range: 1

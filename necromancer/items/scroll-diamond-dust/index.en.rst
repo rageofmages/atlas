@@ -7,18 +7,10 @@ Scroll of Stone Missile
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3605
-   * - Base value
-     - 100 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Stone Missile
-   * - Spell power
-     - 50
+   id: 3605
+   baseValue: '100 gold'
+   weight: 1
+   spell: 'Stone Missile'
+   spellPower: 50

@@ -7,31 +7,18 @@ Steel Chain Gauntlets
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 10809
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `Steel <~:/materials/steel/>`_
-   * - Shape
-     - `Chain Gauntlets <~:/shapes/chain-gauntlets/>`_
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 750 gold
-   * - Weight
-     - 11
-   * - Defense
-     - 4
-   * - Enchantment capacity
-     - 2
+   id: 10809
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`Steel <~:/materials/steel/>`_'
+   shape: '`Chain Gauntlets <~:/shapes/chain-gauntlets/>`_'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '750 gold'
+   weight: 11
+   defense: 4
+   enchantmentCapacity: 2
 
 See also
 --------

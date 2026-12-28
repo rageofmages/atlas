@@ -7,17 +7,11 @@ Book of Astral Magic
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3589
-   * - Weight
-     - 1
-   * - Magic school
-     - Astral
+   id: 3589
+   weight: 1
+   magicSchool: 'Astral'
 
 See also
 --------

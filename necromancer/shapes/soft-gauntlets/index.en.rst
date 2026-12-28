@@ -1,27 +1,16 @@
 Soft Gauntlets
 ==============
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 24
-   * - Category
-     - Armor
-   * - Required class
-     - Warrior
-   * - Equipment slot
-     - `Hands <~:/equipment-slots/hands/>`_
-   * - Base value
-     - 64 gold
-   * - Base weight
-     - 8
-   * - Base defense
-     - 10
-   * - Materials
-     - `Leather <~:/materials/leather/>`_, `Hard Leather <~:/materials/hard-leather/>`_, `Dragon Leather <~:/materials/dragon-leather/>`_
+   id: 24
+   category: 'Armor'
+   requiredClass: 'Warrior'
+   equipmentSlot: '`Hands <~:/equipment-slots/hands/>`_'
+   baseValue: '64 gold'
+   baseWeight: 8
+   baseDefense: 10
+   materials: '`Leather <~:/materials/leather/>`_, `Hard Leather <~:/materials/hard-leather/>`_, `Dragon Leather <~:/materials/dragon-leather/>`_'
 
 See also
 --------

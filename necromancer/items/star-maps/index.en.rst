@@ -9,15 +9,10 @@ The notes record where the Three Stars fell.
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3669
-   * - Weight
-     - 1
+   id: 3669
+   weight: 1
 
 See also
 --------

@@ -7,39 +7,22 @@
 Характеристики
 --------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Характеристика
-     - Значение
-   * - Идентификатор
-     - 24944
-   * - Качество
-     - `Очень редкое <~:/qualities/very-rare/>`_
-   * - Материал
-     - `Адамантин <~:/materials/adamantium/>`_
-   * - Форма
-     - `Алебарда <~:/shapes/halberd/>`_
-   * - Ячейка экипировки
-     - `Оружие <~:/equipment-slots/weapon/>`_
-   * - Требуемый класс
-     - Воин
-   * - Хват
-     - Одноручный
-   * - Базовая стоимость
-     - 128000 золотых
-   * - Вес
-     - 46
-   * - Тип атаки
-     - Копьё
-   * - Физический урон
-     - 22–44
-   * - Защита
-     - 9
-   * - Магическая сила
-     - 200
-   * - Дальность
-     - 1
+   id: 24944
+   quality: '`Очень редкое <~:/qualities/very-rare/>`_'
+   material: '`Адамантин <~:/materials/adamantium/>`_'
+   shape: '`Алебарда <~:/shapes/halberd/>`_'
+   equipmentSlot: '`Оружие <~:/equipment-slots/weapon/>`_'
+   requiredClass: 'Воин'
+   handling: 'Одноручный'
+   baseValue: '128000 золотых'
+   weight: 46
+   attackType: 'Копьё'
+   physicalDamage: '22–44'
+   defense: 9
+   enchantmentCapacity: 200
+   range: 1
 
 См. также
 ---------

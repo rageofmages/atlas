@@ -1,31 +1,18 @@
 Short Sword
 ===========
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 3
-   * - Category
-     - Weapon
-   * - Required class
-     - Warrior
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Handling
-     - One-handed
-   * - Base value
-     - 250 gold
-   * - Base weight
-     - 10
-   * - Base physical damage
-     - 23–40
-   * - Base attack bonus
-     - 5
-   * - Materials
-     - `Iron <~:/materials/iron/>`_, `Bronze <~:/materials/bronze/>`_, `Steel <~:/materials/steel/>`_, `Mithrill <~:/materials/mithrill/>`_, `Adamantium <~:/materials/adamantium/>`_, `Meteoric <~:/materials/meteoric/>`_
+   id: 3
+   category: 'Weapon'
+   requiredClass: 'Warrior'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   handling: 'One-handed'
+   baseValue: '250 gold'
+   baseWeight: 10
+   basePhysicalDamage: '23–40'
+   baseAttackBonus: 5
+   materials: '`Iron <~:/materials/iron/>`_, `Bronze <~:/materials/bronze/>`_, `Steel <~:/materials/steel/>`_, `Mithrill <~:/materials/mithrill/>`_, `Adamantium <~:/materials/adamantium/>`_, `Meteoric <~:/materials/meteoric/>`_'
 
 See also
 --------

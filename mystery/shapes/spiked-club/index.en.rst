@@ -1,31 +1,18 @@
 Spiked Club
 ===========
 
-.. list-table::
-   :header-rows: 1
+.. shape::
 
-   * - Characteristic
-     - Value
-   * - Shape identifier
-     - 8
-   * - Category
-     - Weapon
-   * - Required class
-     - Warrior
-   * - Equipment slot
-     - `Weapon <~:/equipment-slots/weapon/>`_
-   * - Handling
-     - One-handed
-   * - Base value
-     - 64 gold
-   * - Base weight
-     - 10
-   * - Base physical damage
-     - 17–35
-   * - Base attack bonus
-     - 1
-   * - Materials
-     - `Iron <~:/materials/iron/>`_, `Bronze <~:/materials/bronze/>`_, `Steel <~:/materials/steel/>`_
+   id: 8
+   category: 'Weapon'
+   requiredClass: 'Warrior'
+   equipmentSlot: '`Weapon <~:/equipment-slots/weapon/>`_'
+   handling: 'One-handed'
+   baseValue: '64 gold'
+   baseWeight: 10
+   basePhysicalDamage: '17–35'
+   baseAttackBonus: 1
+   materials: '`Iron <~:/materials/iron/>`_, `Bronze <~:/materials/bronze/>`_, `Steel <~:/materials/steel/>`_'
 
 See also
 --------

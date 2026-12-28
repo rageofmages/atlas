@@ -7,33 +7,19 @@ Magic Wood Large Shield (Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 37447
-   * - Quality
-     - `Rare <~:/qualities/rare/>`_
-   * - Material
-     - `Magic Wood <~:/materials/magic-wood/>`_
-   * - Shape
-     - `Wooden Large Shield <~:/shapes/wooden-large-shield/>`_
-   * - Equipment slot
-     - `Shield <~:/equipment-slots/shield/>`_
-   * - Required class
-     - Warrior
-   * - Base value
-     - 25200 gold
-   * - Weight
-     - 34
-   * - Defense
-     - 35
-   * - Absorption
-     - 1
-   * - Enchantment capacity
-     - 450
+   id: 37447
+   quality: '`Rare <~:/qualities/rare/>`_'
+   material: '`Magic Wood <~:/materials/magic-wood/>`_'
+   shape: '`Wooden Large Shield <~:/shapes/wooden-large-shield/>`_'
+   equipmentSlot: '`Shield <~:/equipment-slots/shield/>`_'
+   requiredClass: 'Warrior'
+   baseValue: '25200 gold'
+   weight: 34
+   defense: 35
+   absorption: 1
+   enchantmentCapacity: 450
 
 See also
 --------

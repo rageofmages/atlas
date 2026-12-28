@@ -7,31 +7,18 @@ Mage's Cap (Very Rare)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63076
-   * - Quality
-     - `Very Rare <~:/qualities/very-rare/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Cap <~:/shapes/cap/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 100 gold
-   * - Weight
-     - 4
-   * - Defense
-     - 2
-   * - Enchantment capacity
-     - 600
+   id: 63076
+   quality: '`Very Rare <~:/qualities/very-rare/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Cap <~:/shapes/cap/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Mage'
+   baseValue: '100 gold'
+   weight: 4
+   defense: 2
+   enchantmentCapacity: 600
 
 See also
 --------

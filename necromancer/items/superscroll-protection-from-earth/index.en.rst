@@ -7,18 +7,10 @@ Elven Scroll of Protection from Earth
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 3637
-   * - Base value
-     - 10000 gold
-   * - Weight
-     - 1
-   * - Spell
-     - Protection from Earth
-   * - Spell power
-     - 100
+   id: 3637
+   baseValue: '10000 gold'
+   weight: 1
+   spell: 'Protection from Earth'
+   spellPower: 100

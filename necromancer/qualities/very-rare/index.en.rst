@@ -4,7 +4,7 @@ Very Rare
 The game combines these quality multipliers with the material's multipliers
 when calculating an item's stats.
 
-.. quality-characteristics:: ./characteristics.yaml
+.. quality:: ./characteristics.yaml
 
 The `Magic Wood Staff <~:/items/magic-wood-staff/>`_ has this quality.
 

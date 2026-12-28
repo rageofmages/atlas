@@ -7,31 +7,18 @@ Mage's Hat (Uncommon)
 Characteristics
 ---------------
 
-.. list-table::
-   :header-rows: 1
+.. item::
 
-   * - Characteristic
-     - Value
-   * - Identifier
-     - 63011
-   * - Quality
-     - `Uncommon <~:/qualities/uncommon/>`_
-   * - Material
-     - `None <~:/materials/none/>`_
-   * - Shape
-     - `Hat <~:/shapes/hat/>`_
-   * - Equipment slot
-     - `Head <~:/equipment-slots/head/>`_
-   * - Required class
-     - Mage
-   * - Base value
-     - 3200 gold
-   * - Weight
-     - 6
-   * - Defense
-     - 6
-   * - Enchantment capacity
-     - 300
+   id: 63011
+   quality: '`Uncommon <~:/qualities/uncommon/>`_'
+   material: '`None <~:/materials/none/>`_'
+   shape: '`Hat <~:/shapes/hat/>`_'
+   equipmentSlot: '`Head <~:/equipment-slots/head/>`_'
+   requiredClass: 'Mage'
+   baseValue: '3200 gold'
+   weight: 6
+   defense: 6
+   enchantmentCapacity: 300
 
 See also
 --------
